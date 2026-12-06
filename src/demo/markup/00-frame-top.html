@@ -16,7 +16,10 @@ a{color:#7FE3EE}a:hover{color:#B8F2F8}
 <div ref="{{wrapRef}}" tabIndex="0" aria-label="Interactive TivEPG demo" onKeyDown="{{onKey}}" style="outline: none; width: 1280px; height: 880px; box-sizing: border-box; padding: 28px 40px 0; background: radial-gradient(60% 50% at 50% 35%, rgba(79,209,224,.14), rgba(6,8,11,0) 70%), #06080B; font-family: Inter, system-ui, sans-serif; color: #E9EEF2; display: flex; flex-direction: column; align-items: center">
 
   <!-- app tabs + steps -->
-  <div style="width: 1200px; display: flex; align-items: center; justify-content: center; margin: 0 0 16px">
+  <div style="position: relative; width: 1200px; height: 34px; display: flex; align-items: center; justify-content: center; margin: 0 0 16px">
+  <sc-if value="{{canBack}}" hint-placeholder-val="{{false}}">
+    <button class="tvbtn" onClick="{{goBack}}" aria-label="Back" style="position: absolute; left: 0; top: 0; height: 34px; padding: 0 16px 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.08); color: #F4F7F9; font: 600 14px Inter, sans-serif; display: flex; align-items: center; gap: 6px"><span style="font-size: 18px; line-height: 1">‹</span> Back</button>
+  </sc-if>
   <ol aria-label="Demo steps" style="list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; font-size: 13px">
     <sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
       <li style="{{s.style}}"><span style="font-family: 'JetBrains Mono', monospace; opacity: .7">{{s.n}}</span> {{s.label}}</li>
@@ -26,5 +29,5 @@ a{color:#7FE3EE}a:hover{color:#B8F2F8}
 
   <!-- TV -->
   <div style="width: 1200px; border-radius: 22px; padding: 10px; background: linear-gradient(#1A2128, #0C1014); border: 1px solid rgba(255,255,255,.09); box-shadow: 0 50px 100px -30px rgba(0,0,0,.9); box-sizing: border-box">
-    <div style="position: relative; width: 1180px; height: 664px; border-radius: 13px; overflow: hidden; background: #131E23">
+    <div data-td-screen="" style="position: relative; width: 1180px; height: 664px; border-radius: 13px; overflow: hidden; background: #131E23">
 

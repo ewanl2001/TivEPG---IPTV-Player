@@ -15,11 +15,20 @@
       end: 'Ready when you are.'
     }[s.screen];
 
+    // Touch screens (set by the website's boot on phones and tablets): tap wording, no remote keys.
+    if (typeof window !== 'undefined' && window.TivDemoTouch && hint) {
+      hint = hint.replace(' Press \u25C0 for Channels.', ' Tap Channels for categories.').replace(' Press \u25C0 for the app menu.', ' The app menu is on the left.')
+        .replace(' Press \u25C0 again for the app menu.', ' Tap the icons beside it to change tab.').replace('Press Back (Esc) or Minimise', 'Tap Minimise or Back').replace(' Esc closes.', ' Back closes it.')
+        .replace(/\bSelect\b/g, 'Tap').replace(/\bselect\b/g, 'tap').replace('press Replay', 'tap Replay').replace('with a click', 'with a tap');
+    }
+    const canBack = self.canBack();
+
     const tabs = [['guide', 'TV Guide'], ['sports', 'Sports Hub']].map(([m, label]) => ({ label, go: () => self.state.mode !== m && self.setMode(m),
       style: 'height: 34px; padding: 0 18px; border-radius: 999px; border: 0; cursor: pointer; font: 600 14px Inter, sans-serif; ' + (s.mode === m ? 'background: #F4F7F9; color: #06080B' : 'background: transparent; color: #A9B4BD') }));
 
     return Object.assign(guideVals, {
       hintPos: s.mode === 'guide' && (s.panel || s.drawer || s.railOpen || s.gScreen === 'full') ? 'top: 12px;' : 'bottom: 16px;',
+      canBack, goBack: () => self.goBack(),
       tabs, steps, fixtures, channels, pitch, benchHome, benchAway, scoreSpaced: s.goal ? '1 – 0' : '0 – 0', table, watchButtons, endButtons, hint, score, clockMin,
       clockShort: '15:' + (s.goal ? '18' : '17'),
       homeGoals: s.goal ? '1' : '0',
@@ -56,7 +65,7 @@
         if (['ArrowDown', 'ArrowRight'].includes(k)) { e.preventDefault(); self.setState({ focus: (self.state.focus + 1) % n, note: '' }); }
         else if (['ArrowUp', 'ArrowLeft'].includes(k)) { e.preventDefault(); self.setState({ focus: (self.state.focus - 1 + n) % n, note: '' }); }
         else if (k === 'Enter' || k === ' ') { e.preventDefault(); const it = list[Math.min(self.state.focus, n - 1)]; it && it.go(); }
-        else if (k === 'Escape' || k === 'Backspace') { e.preventDefault(); const back = { match: 'hub', watch: 'match', end: 'hub' }[self.state.screen]; back && self.go(back); }
+        else if (k === 'Escape' || k === 'Backspace') { e.preventDefault(); self.goBack(); }
       }
     });
   }

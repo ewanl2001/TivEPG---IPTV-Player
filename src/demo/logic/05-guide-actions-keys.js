@@ -13,6 +13,24 @@
     const g = this._guide; if (!g) return;
     this.guideSelect(g.row.num, g.row.progs.indexOf(g.fp), g.gRow);
   }
+  canBack() {
+    const s = this.state;
+    if (s.mode === 'guide') return s.gScreen === 'full' || !!s.panel || s.railOpen || s.drawer;
+    return s.hubRail || s.screen !== 'hub';
+  }
+  goBack() {
+    const s = this.state;
+    if (s.mode === 'guide') {
+      if (s.gScreen === 'full') this.setState({ gScreen: 'grid', note: '' });
+      else if (s.panel) this.setState({ panel: null, note: '' });
+      else if (s.railOpen) this.setState({ railOpen: false, drawer: true, note: '' });
+      else if (s.drawer) this.setState({ drawer: false, note: '' });
+      return;
+    }
+    if (s.hubRail) { this.setState({ hubRail: false, note: '' }); return; }
+    const back = { match: 'hub', watch: 'match', end: 'hub' }[s.screen];
+    if (back) this.go(back);
+  }
   guideKey(e) {
     const k0 = e.key, s = this.state, g = this._guide; if (!g) return;
     const nav = ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Enter', ' ', 'Escape', 'Backspace'];
@@ -21,7 +39,7 @@
     if (s.gScreen === 'full') { if (k0 !== 'ArrowUp' && k0 !== 'ArrowDown') this.setState({ gScreen: 'grid', note: '' }); return; }
     if (s.panel) {
       const p = this._panel; if (!p) return;
-      if (k0 === 'Escape' || k0 === 'Backspace') this.setState({ panel: null, note: '' });
+      if (k0 === 'Escape' || k0 === 'Backspace') this.goBack();
       else if (k0 === 'ArrowRight') this.setState({ pFocus: Math.min(p.total - 1, p.pf + 1) });
       else if (k0 === 'ArrowLeft') this.setState({ pFocus: Math.max(0, p.pf - 1) });
       else if (k0 === 'ArrowDown') { if (p.pf < p.nb && p.total > p.nb) this.setState({ pFocus: p.nb }); }
@@ -33,7 +51,7 @@
       if (k0 === 'ArrowDown') this.setState({ rFocus: Math.min(5, s.rFocus + 1), note: '' });
       else if (k0 === 'ArrowUp') this.setState({ rFocus: Math.max(0, s.rFocus - 1), note: '' });
       else if (k0 === 'ArrowRight') this.setState({ railOpen: false, drawer: true, note: '' });
-      else if (k0 === 'Escape' || k0 === 'Backspace') this.setState({ railOpen: false, drawer: false, note: '' });
+      else if (k0 === 'Escape' || k0 === 'Backspace') this.goBack();
       else if (k0 === 'Enter' || k0 === ' ') { const t = this._rail[s.rFocus]; t && t.go(); }
       return;
     }
