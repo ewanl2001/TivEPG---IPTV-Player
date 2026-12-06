@@ -1,0 +1,39 @@
+/* Shared by the guide pages (iphone-iptv-app, ipad-iptv-app, tivimate-alternative, ...). Loads after /site.css. */
+.lp-hero { position: relative; padding: 150px 0 30px; text-align: center; overflow: hidden; }
+.lp-hero::before { content: ""; position: absolute; inset: -20% -10% auto; height: 800px; pointer-events: none;
+  background: radial-gradient(50% 50% at 50% 0%, rgba(229,72,77,.14), transparent 70%); }
+.lp-hero .wrap { position: relative; }
+.lp-hero h1 { margin-top: 16px; }
+.lp-hero .lede { margin: 22px auto 0; }
+.lp-art { max-width: 1100px; margin: 56px auto 0; padding: 0 24px; display: grid; gap: 16px; }
+.lp-art.phones { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 900px; }
+.lp-art.wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.lp-art img { width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+.lp-body { max-width: 780px; margin: 0 auto; padding: 90px 24px 0; }
+.lp-body h2 { font-size: clamp(26px, 3vw, 36px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.12; margin-top: 64px; }
+.lp-body h2:first-child { margin-top: 0; }
+.lp-body h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; margin-top: 30px; }
+.lp-body p, .lp-body li { color: var(--text-2); font-size: 17px; line-height: 1.65; }
+.lp-body p { margin-top: 14px; }
+.lp-body ul, .lp-body ol { margin-top: 14px; padding-left: 22px; display: grid; gap: 8px; }
+.lp-body b, .lp-body strong { color: var(--text); }
+.lp-body a { color: var(--blue); }
+.lp-table { width: 100%; margin-top: 22px; border-collapse: collapse; font-size: 15px; }
+.lp-table th, .lp-table td { text-align: left; padding: 12px 10px; border-top: 1px solid var(--line); color: var(--text-2); vertical-align: top; }
+.lp-table th { color: var(--text); font-weight: 700; }
+.lp-table td:first-child { color: var(--text); font-weight: 600; }
+.lp-cta { margin-top: 40px; display: flex; gap: 12px; flex-wrap: wrap; }
+.lp-guides { margin-top: 70px; padding-top: 28px; border-top: 1px solid var(--line); }
+.lp-guides p { font-size: 14px; color: var(--text-3); text-transform: uppercase; letter-spacing: .14em; font-weight: 700; }
+.lp-guides nav { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+.lp-guides a { padding: 8px 14px; border-radius: 999px; font-size: 14px; color: var(--text-2); border: 1px solid var(--line-2); }
+.lp-guides a:hover { color: var(--text); }
+.lp-guides a.current { color: #0A0E15; background: #fff; border-color: #fff; }
+@media (max-width: 720px) {
+  .lp-hero { padding-top: 116px; }
+  .lp-art.phones { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 0 12px; }
+  .lp-art.wide { grid-template-columns: 1fr; }
+  .lp-body { padding-top: 64px; }
+  .lp-table { font-size: 14px; }
+}
+

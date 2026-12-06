@@ -1,0 +1,39 @@
+/* ---------- App-style home: cards ---------- */
+.home-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; margin-top: 6px; }
+.home-card {
+  position: relative; display: flex; align-items: center; gap: 14px; min-height: 92px; padding: 16px;
+  text-align: left; border-radius: 20px; border: 1px solid var(--line); cursor: pointer; color: var(--text);
+  background: linear-gradient(180deg, rgba(255,255,255,.055), rgba(255,255,255,.02)), var(--card);
+  font: inherit; transition: transform .18s var(--ease), border-color .18s var(--ease), background .18s var(--ease);
+}
+.home-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
+.home-card:active { transform: scale(.98); }
+.home-card.alert { border-color: rgba(229,72,77,.55); }
+.home-icon {
+  flex: 0 0 auto; width: 50px; height: 50px; border-radius: 14px; display: grid; place-items: center; color: #fff;
+  box-shadow: 0 10px 24px rgba(0,0,0,.35);
+}
+.home-icon svg { width: 26px; height: 26px; }
+.tint-blue .home-icon { background: linear-gradient(145deg, #2f8bff, #0b4fb8); }
+.tint-red .home-icon { background: linear-gradient(145deg, #ff6b6f, #b4262b); }
+.tint-purple .home-icon { background: linear-gradient(145deg, #a477ff, #5b2fc2); }
+.tint-teal .home-icon { background: linear-gradient(145deg, #34d1bd, #0f7d70); }
+.tint-green .home-icon { background: linear-gradient(145deg, #4cd384, #187a43); }
+.tint-gold .home-icon { background: linear-gradient(145deg, #ffcf5c, #c58a12); }
+.tint-grey .home-icon { background: linear-gradient(145deg, #7c889c, #3d4656); }
+.home-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.home-title { font-weight: 750; font-size: 18px; letter-spacing: -0.01em; }
+.home-sub { color: var(--text-3); font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.home-card.alert .home-sub { color: #ff8a8d; font-weight: 600; }
+.home-badge { position: absolute; top: 10px; right: 12px; min-width: 22px; height: 22px; padding: 0 7px; border-radius: 999px; background: var(--red); color: #fff; font-size: 12px; font-weight: 800; display: grid; place-items: center; }
+.home-chev { color: var(--text-3); font-size: 26px; line-height: 1; }
+
+.section-bar {
+  position: sticky; top: 0; z-index: 6; display: flex; align-items: center; gap: 12px;
+  margin: 0 -20px; padding: 10px 20px; background: rgba(10,14,21,.85);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--line);
+}
+.section-bar h2 { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+.back-btn { height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line-2); background: transparent; color: var(--blue); font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; }
+.back-btn:hover { background: rgba(95,183,230,.1); }
+

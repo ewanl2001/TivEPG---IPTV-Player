@@ -1,0 +1,40 @@
+/* ---------- Remote: artwork (device-sent data: thumbnails) ---------- */
+.art {
+  flex: none; position: relative; overflow: hidden; display: grid; place-items: center;
+  background: linear-gradient(145deg, var(--card-2), #0d131d); border: 1px solid var(--line);
+  color: var(--text-3); font-weight: 800;
+}
+.art img { width: 100%; height: 100%; display: block; animation: art-in .25s var(--ease); }
+@keyframes art-in { from { opacity: 0; } to { opacity: 1; } }
+.art-letter { font-size: 18px; }
+.art.has-img .art-letter { display: none; }
+.art-logo { width: 52px; height: 52px; border-radius: 12px; background: #1b2433; }
+.art-logo img { object-fit: contain; padding: 6px; }
+.art-poster { width: 58px; height: 87px; border-radius: 10px; }
+.art-poster img { object-fit: cover; }
+.art-poster .art-letter { font-size: 22px; }
+.art-still { width: 132px; height: 74px; border-radius: 10px; }
+.art-still img { object-fit: cover; }
+.art-still .prog { position: absolute; left: 6px; right: 6px; bottom: 6px; margin: 0; }
+.item.with-art { gap: 12px; align-items: center; }
+.item.chan.with-art { align-items: center; }
+.item.with-art .grow { min-width: 0; }
+.cat-line { color: var(--blue); font-size: 13px; font-weight: 600; margin-top: 1px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.item .title.clamp2 { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.25; }
+.vod-actions { margin-top: 8px; justify-content: flex-start; }
+
+/* Episodes: still, title, length, plot, play */
+.item.episode { align-items: flex-start; gap: 12px; padding: 10px; }
+.item.episode .plot { color: var(--text-2); font-size: 13px; margin-top: 4px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.item.episode .row-actions { margin-top: 8px; justify-content: flex-start; }
+.card.show-head { display: flex; flex-direction: row; gap: 14px; align-items: center; margin-bottom: 12px; }
+.card.show-head .grow { min-width: 0; }
+@media (max-width: 420px) { .art-still { width: 112px; height: 63px; } }
+
+/* One block per playlist */
+.group-stack { display: flex; flex-direction: column; gap: 6px; }
+.source-group { margin-top: 14px; }
+.source-group:first-child { margin-top: 4px; }
+.source-head { display: flex; align-items: center; gap: 8px; margin: 0 4px 8px; }
+.source-name { font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+

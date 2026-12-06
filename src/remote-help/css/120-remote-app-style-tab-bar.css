@@ -1,0 +1,13 @@
+/* ---------- Remote: app-style tab bar ---------- */
+.remote-modes {
+  position: sticky; top: 68px; z-index: 3; margin: 6px -4px 14px; padding: 5px; gap: 4px;
+  border-radius: 16px; background: rgba(18,26,39,.88); border: 1px solid var(--line-2);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+}
+.remote-modes .subtab {
+  flex: 1 0 auto; border: 0; background: transparent; color: var(--text-2);
+  border-radius: 12px; padding: 10px 14px; font-weight: 700; justify-content: center;
+}
+.remote-modes .subtab:hover { color: var(--text); background: rgba(255,255,255,.05); }
+.remote-modes .subtab.active { background: var(--brand-blue); color: #fff; box-shadow: 0 6px 18px rgba(30,124,255,.35); }
+

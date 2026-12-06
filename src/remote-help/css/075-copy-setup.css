@@ -1,0 +1,7 @@
+/* ---------- Copy Setup ---------- */
+.copy-steps { margin-top: 10px; grid-template-columns: 1fr !important; }
+.small-code { height: 64px; font-size: 34px; margin: 10px 0; }
+.copy-row { cursor: pointer; margin: 0; color: var(--text); font-size: 17px; font-weight: 400; }
+.copy-row input { width: 22px; height: 22px; flex: 0 0 auto; accent-color: var(--brand-blue); }
+.ok-banner { background: rgba(70,194,122,.1); border-color: rgba(70,194,122,.35); color: var(--green); margin-bottom: 12px; }
+

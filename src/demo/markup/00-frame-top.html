@@ -1,0 +1,30 @@
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#06080B}
+a{color:#7FE3EE}a:hover{color:#B8F2F8}
+.tvbtn{transition:transform .18s cubic-bezier(.2,.7,.2,1),background .18s,box-shadow .18s;cursor:pointer;font:inherit;color:inherit;text-align:left}
+.tvbtn:focus{outline:none}
+@keyframes pop{0%{transform:translateY(-14px) scale(.96);opacity:0}100%{transform:none;opacity:1}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.pop{animation:pop .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{0%{transform:translateY(74px);opacity:0}100%{transform:none;opacity:1}}.rise{animation:rise .42s cubic-bezier(.2,.85,.25,1) both}
+@keyframes slidein{0%{transform:translateX(-40px);opacity:0}100%{transform:none;opacity:1}}.slidein{animation:slidein .3s cubic-bezier(.2,.85,.25,1) both}.blink{animation:blink 1.2s ease-in-out infinite}
+</style>
+</helmet>
+
+<div ref="{{wrapRef}}" tabIndex="0" aria-label="Interactive TivEPG demo" onKeyDown="{{onKey}}" style="outline: none; width: 1280px; height: 880px; box-sizing: border-box; padding: 28px 40px 0; background: radial-gradient(60% 50% at 50% 35%, rgba(79,209,224,.14), rgba(6,8,11,0) 70%), #06080B; font-family: Inter, system-ui, sans-serif; color: #E9EEF2; display: flex; flex-direction: column; align-items: center">
+
+  <!-- app tabs + steps -->
+  <div style="width: 1200px; display: flex; align-items: center; justify-content: center; margin: 0 0 16px">
+  <ol aria-label="Demo steps" style="list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; font-size: 13px">
+    <sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+      <li style="{{s.style}}"><span style="font-family: 'JetBrains Mono', monospace; opacity: .7">{{s.n}}</span> {{s.label}}</li>
+    </sc-for>
+  </ol>
+  </div>
+
+  <!-- TV -->
+  <div style="width: 1200px; border-radius: 22px; padding: 10px; background: linear-gradient(#1A2128, #0C1014); border: 1px solid rgba(255,255,255,.09); box-shadow: 0 50px 100px -30px rgba(0,0,0,.9); box-sizing: border-box">
+    <div style="position: relative; width: 1180px; height: 664px; border-radius: 13px; overflow: hidden; background: #131E23">
+

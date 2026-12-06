@@ -1,0 +1,14 @@
+/* ---------- Check-up ---------- */
+.tab-badge { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; margin-left: 6px; border-radius: 999px; background: var(--red); color: #fff; font-size: 12px; font-weight: 800; }
+.health-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+.health-head .grow { flex: 1; }
+.health-head h3 { font-size: 22px; }
+.health-dot { flex: 0 0 auto; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 900; font-size: 15px; }
+.health-error .health-dot { background: rgba(229,72,77,.2); color: #ff8a8d; }
+.health-warn .health-dot { background: rgba(242,169,59,.2); color: var(--amber); }
+.health-info .health-dot { background: rgba(95,183,230,.18); color: var(--blue); }
+.health-ok .health-dot { background: rgba(70,194,122,.18); color: var(--green); }
+.title.wrap, .hub-row .title.wrap { white-space: normal; }
+.fix-note { max-width: 220px; text-align: right; }
+.small-spin { width: 30px; height: 30px; margin: 20px auto; border-width: 3px; }
+

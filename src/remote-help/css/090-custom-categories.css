@@ -1,0 +1,15 @@
+/* ---------- Custom categories ---------- */
+.check-row { display: flex; align-items: flex-start; gap: 10px; margin-top: 10px; color: var(--text-2); font-weight: 400; font-size: 15px; cursor: pointer; }
+.check-row input { width: 20px; height: 20px; flex: 0 0 auto; margin-top: 2px; accent-color: var(--brand-blue); }
+
+@media (max-width: 560px) {
+  .home-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .home-card { flex-direction: column; align-items: flex-start; min-height: 128px; padding: 14px; gap: 10px; }
+  .home-chev { display: none; }
+  .home-title { font-size: 16px; }
+  .home-sub { white-space: normal; font-size: 13px; }
+  .section-bar h2 { font-size: 19px; }
+}
+.copy-row.dim { opacity: .55; cursor: default; }
+.device-banner { margin-bottom: 12px; }
+

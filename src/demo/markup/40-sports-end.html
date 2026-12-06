@@ -1,0 +1,14 @@
+      <!-- ===== 5. END ===== -->
+      <sc-if value="{{isEnd}}" hint-placeholder-val="{{false}}">
+        <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: radial-gradient(55% 55% at 50% 40%, rgba(79,209,224,.2), rgba(6,8,11,0) 70%), #080B0F">
+          <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 14px; letter-spacing: .12em; color: #4FD1E0">THAT WAS THE DEMO LEAGUE</p>
+          <h2 style="margin: 18px 0 0; max-width: 820px; font-family: 'Inter', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; letter-spacing: -.045em; color: #F4F7F9">Now imagine it with your channels.</h2>
+          <p style="margin: 20px 0 0; max-width: 560px; font-size: 19px; color: #A9B4BD">Add your Xtream Codes or M3U playlist and every fixture finds its channel, the same way.</p>
+          <div style="margin-top: 34px; display: flex; gap: 14px">
+            <sc-for list="{{endButtons}}" as="b" hint-placeholder-count="2">
+              <button class="tvbtn" onClick="{{b.go}}" onFocus="{{b.focus}}" style="{{b.style}}">{{b.label}}</button>
+            </sc-for>
+          </div>
+        </div>
+      </sc-if>
+

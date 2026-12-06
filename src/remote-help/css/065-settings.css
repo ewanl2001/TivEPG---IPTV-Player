@@ -1,0 +1,9 @@
+/* ---------- Settings ---------- */
+.setting-wide { flex-wrap: wrap; }
+.setting-wide > .grow { flex: 1 1 260px; }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.setting-select { width: auto; min-width: 200px; height: 42px; }
+.stepper { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.setting-value { min-width: 78px; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }
+.stepper input[type=range] { width: 180px; height: 30px; padding: 0; border: 0; background: none; box-shadow: none; accent-color: var(--brand-blue); }
+

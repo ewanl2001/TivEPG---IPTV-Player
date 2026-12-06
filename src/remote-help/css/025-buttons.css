@@ -1,0 +1,18 @@
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  height: 46px; padding: 0 20px; border-radius: 14px; border: 1px solid var(--line-2);
+  background: transparent; color: var(--text); font: inherit; font-weight: 600; font-size: 16px; cursor: pointer;
+  transition: transform .2s var(--ease), background .2s var(--ease), border-color .2s var(--ease);
+}
+.btn:hover { border-color: rgba(255,255,255,.35); background: rgba(255,255,255,.04); }
+.btn:active { transform: scale(.97); }
+.btn:disabled { opacity: .45; cursor: default; transform: none; }
+.btn-white { background: #fff; border-color: #fff; color: #000; }
+.btn-white:hover { background: #E8ECF1; border-color: #E8ECF1; }
+.btn.danger { color: #ff8a8d; border-color: rgba(229,72,77,.45); }
+.btn.small { height: 36px; padding: 0 12px; font-size: 14px; border-radius: 10px; }
+.btn.icon { width: 36px; padding: 0; }
+.btn.wide { width: 100%; margin-top: 14px; height: 54px; font-size: 18px; }
+.row-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+

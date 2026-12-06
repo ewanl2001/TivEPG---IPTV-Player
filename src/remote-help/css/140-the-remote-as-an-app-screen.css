@@ -1,0 +1,48 @@
+/* ---------- The Remote as an app screen ----------
+   One slim sticky bar (back, the Remote's tabs, home); the Sports Hub's ticker, header and
+   shelf pinned under it; edge to edge on a phone. */
+body.remote-app { --appbar: 56px; }
+body.remote-app::before { display: none; }
+body.remote-app #screen-help { padding-top: 0; gap: 0; }
+body.remote-app #loading-banner { margin: 10px 0; }
+body.remote-app .section-bar { height: var(--appbar); padding-top: 0; padding-bottom: 0; gap: 8px; background: rgba(8,11,17,.92); }
+body.remote-app #section-title { display: none; }
+body.remote-app .back-btn { width: 38px; padding: 0; font-size: 0; flex: none; display: grid; place-items: center; }
+body.remote-app .back-btn::before { content: "‹"; font-size: 26px; line-height: 1; margin-top: -3px; }
+body.remote-app .home-btn { flex: none; width: 38px; height: 38px; }
+.remote-bar { flex: 1; min-width: 0; }
+.remote-bar .remote-modes { display: flex; gap: 4px; margin: 0; padding: 3px; overflow-x: auto; scrollbar-width: none;
+  background: rgba(255,255,255,.05); border: 1px solid var(--line); border-radius: 12px; width: max-content; max-width: 100%; margin: 0 auto; }
+.remote-bar .remote-modes::-webkit-scrollbar { display: none; }
+.remote-bar .subtab { height: 34px; padding: 0 14px; border: 0; border-radius: 9px; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.remote-bar .subtab.active { background: var(--brand-blue); color: #fff; box-shadow: 0 4px 14px rgba(36,121,255,.35); }
+body.remote-app #tab-remote { padding-top: 12px; }
+body.remote-app #tab-remote > .hub { margin-top: -12px; }
+
+/* Sports Hub: ticker + header + shelf pinned under the app bar. */
+.hub-top { position: sticky; top: var(--appbar, 0px); z-index: 5; background: var(--h-chrome); box-shadow: 0 8px 20px rgba(0,0,0,.35); }
+.hub-top .hub-shelf { background: var(--h-chrome); }
+.hub-top .hub-ticker { border-radius: 0; }
+
+@media (max-width: 699px) {
+  body.remote-app main { padding-left: 12px; padding-right: 12px; }
+  body.remote-app .section-bar { margin: 0 -12px; padding-left: 8px; padding-right: 8px; }
+  body.remote-app .remote-bar .remote-modes { margin: 0; }
+  body.remote-app .remote-bar .subtab { padding: 0 11px; font-size: 13.5px; }
+  body.remote-app .home-btn { display: none; }
+  /* The hub runs edge to edge like the app's screen. */
+  body.remote-app .hub-ios { margin-left: -12px; margin-right: -12px; border-radius: 0; border: 0; box-shadow: none; }
+  .hub-ios .hub-ticker { height: 36px; }
+  .hub-ios .hub-head { padding: 8px 12px; gap: 10px; }
+  .hub-ios .hub-crest.head, .hub-ios .hub-place-ico { width: 34px; height: 34px; }
+  .hub-ios .hub-place-ico svg { width: 18px; height: 18px; }
+  .hub-ios .hub-title { font-size: 19px; }
+  .hub-ios .hub-eyebrow { font-size: 9.5px; letter-spacing: .14em; }
+  .hub-ios .hub-shelf { height: 42px; }
+  .hub-ios .hub .hub-seg, .hub-ios .hub-seg { height: 32px; }
+}
+@media (min-width: 700px) {
+  body.remote-app .hub-tv .hub-top, body.remote-app .hub .hub-top { border-radius: 0; }
+}
+
+

@@ -1,0 +1,49 @@
+      <!-- ===== 1. HUB ===== -->
+      <sc-if value="{{isHub}}" hint-placeholder-val="{{false}}">
+        <div style="position: absolute; inset: 0; display: flex">
+          <nav aria-label="App menu" style="width: 72px; flex: none; background: #0D1418; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 0 12px; box-sizing: border-box">
+            <sc-for list="{{hubRailTabs}}" as="t" hint-placeholder-count="6">
+              <button class="tvbtn" onClick="{{t.go}}" aria-label="{{t.label}}" style="{{t.style}}"><span style="{{t.iconStyle}}"></span></button>
+            </sc-for>
+          </nav>
+          <div style="flex: 1; display: flex; flex-direction: column; min-width: 0">
+            <div style="height: 40px; display: flex; align-items: center; gap: 22px; padding: 0 20px; background: #0F171B; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden">
+              <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 15px; letter-spacing: .12em; color: #3FD08A">● DEMO LEAGUE</span>
+              <span>Riverside <b style="background: #2A1A1C; color: #FF6B6B; padding: 2px 8px; border-radius: 5px; font-family: 'JetBrains Mono', monospace">{{score}}</b> Hillport</span>
+              <span style="color: #8FA3AD">Kingsmere v Northbank · 15:00</span>
+              <span style="color: #8FA3AD">Oakvale v Eastfield · 17:30</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 16px; padding: 22px 34px 14px">
+              <img src="/media/demo/league.png" alt="" style="width: 54px; height: 54px; border-radius: 50%; background: #E9EEF2; object-fit: contain; padding: 6px; box-sizing: border-box">
+              <div>
+                <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 15px; letter-spacing: .16em; color: #4FC3D9; font-weight: 700">FOOTBALL · 1 LIVE</div>
+                <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 34px; font-weight: 800; letter-spacing: .01em; line-height: 1">DEMO LEAGUE</div>
+              </div>
+              <div style="margin-left: auto; text-align: right">
+                <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 800; line-height: 1">{{clockShort}}</div>
+                <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 13px; letter-spacing: .14em; color: #8FA3AD">SAT 13 DEC</div>
+              </div>
+            </div>
+            <div style="padding: 0 34px; display: flex; gap: 40px; border-bottom: 1px solid rgba(255,255,255,.06); font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: .16em; font-size: 15px">
+              <span style="padding: 10px 0; border-bottom: 3px solid #4FC3D9">FIXTURES</span><span style="padding: 10px 0; color: #6F8590">RESULTS</span><span style="padding: 10px 0; color: #6F8590">TABLE</span>
+            </div>
+            <div style="padding: 18px 34px 0; display: flex; flex-direction: column; gap: 14px">
+              <sc-for list="{{fixtures}}" as="f" hint-placeholder-count="3">
+                <button class="tvbtn" onClick="{{f.go}}" onFocus="{{f.focus}}" style="{{f.style}}">
+                  <span style="position: absolute; left: 50%; top: -1px; transform: translateX(-50%); background: #11171B; border: 1px solid rgba(255,255,255,.1); border-top: 0; border-radius: 0 0 8px 8px; padding: 3px 12px; font: 800 11px 'Barlow Condensed', sans-serif; letter-spacing: .18em; color: #C9D4DA">DEMO LEAGUE</span>
+                  <span style="flex: 1; text-align: right; font-size: 25px; font-weight: 700">{{f.home}}</span>
+                  <img src="{{f.homeCrest}}" alt="" style="width: 50px; height: 50px; object-fit: contain">
+                  <span style="width: 150px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 2px; padding-top: 14px">
+                    <span style="{{f.badgeStyle}}">{{f.badge}}</span>
+                    <span style="{{f.midStyle}}">{{f.mid}}</span>
+                  </span>
+                  <img src="{{f.awayCrest}}" alt="" style="width: 50px; height: 50px; object-fit: contain">
+                  <span style="flex: 1; font-size: 25px; font-weight: 700">{{f.away}}</span>
+                  <span style="width: 70px; align-self: stretch; margin-right: -28px; border-radius: 0 15px 15px 0; background: rgba(0,0,0,.18); display: flex; align-items: center; justify-content: center"><img src="/media/demo/league.png" alt="" style="width: 34px; height: 34px; object-fit: contain"></span>
+                </button>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+      </sc-if>
+

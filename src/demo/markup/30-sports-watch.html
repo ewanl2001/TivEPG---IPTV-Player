@@ -1,0 +1,40 @@
+      <!-- ===== 3/4. WATCH + REPLAY ===== -->
+      <sc-if value="{{isWatch}}" hint-placeholder-val="{{false}}">
+        <div style="position: absolute; inset: 0; display: flex; background: #0A1A2E">
+          <div style="width: 812px; display: flex; flex-direction: column">
+            <div style="position: relative; width: 812px; height: 457px; background: #000">
+              <video ref="{{videoRef}}" src="/media/demo/match.mp4" poster="/media/demo/match-poster.jpg" autoplay="" muted="" playsinline="" onTimeUpdate="{{onTime}}" onLoadedMetadata="{{onMeta}}" onEnded="{{onEnded}}" aria-label="Demo League: Riverside v Hillport on Sports 1" style="width: 812px; height: 457px; display: block; object-fit: cover"></video>
+              <sc-if value="{{isReplay}}" hint-placeholder-val="{{false}}">
+                <div class="pop" style="position: absolute; right: 18px; bottom: 18px; display: flex; align-items: center; gap: 10px; background: #0B1B33; border: 1px solid #2D5BA8; border-radius: 8px; padding: 8px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: .12em; font-size: 18px"><span style="color: #4F9BFF">REPLAY</span><span style="color: #fff">RIV 1–0 HIL</span><span style="color: #8FA3AD">18′</span></div>
+              </sc-if>
+              <sc-if value="{{showGoalToast}}" hint-placeholder-val="{{false}}">
+                <div class="pop" style="position: absolute; left: 18px; top: 18px; display: flex; align-items: center; gap: 12px; background: rgba(8,12,15,.88); border: 1px solid rgba(255,255,255,.12); border-radius: 12px; padding: 10px 16px 10px 10px">
+                  <img src="/media/demo/riverside.png" alt="" style="width: 38px; height: 38px; object-fit: contain">
+                  <div><div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: .12em; color: #3FD08A; font-size: 15px">GOAL · 18′</div><div style="font-weight: 700">Max Dawson · Riverside 1–0</div></div>
+                </div>
+              </sc-if>
+            </div>
+            <div style="flex: 1; display: flex; background: #0D2140; border-top: 1px solid #1C3A66">
+              <div style="width: 180px; display: flex; flex-direction: column; justify-content: center; padding-left: 18px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: .04em">SPORTSHUB<span style="display: inline-block; width: max-content; margin-top: 4px; background: #CC3838; padding: 0 8px; border-radius: 4px; font-size: 14px; letter-spacing: .14em">LIVE</span></div>
+              <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 6px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .04em">
+                <div style="display: flex; gap: 14px"><span style="color: #E8C33A; width: 44px">{{clockMin}}</span><span style="flex: 1">RIVERSIDE {{score}} HILLPORT</span><span style="color: #3FD08A">DEMO</span></div>
+                <div style="display: flex; gap: 14px; color: #9BB3CF"><span style="width: 44px">15:00</span><span style="flex: 1">KINGSMERE V NORTHBANK</span><span>DEMO</span></div>
+                <div style="display: flex; gap: 14px; color: #9BB3CF"><span style="width: 44px">17:30</span><span style="flex: 1">OAKVALE V EASTFIELD</span><span>DEMO</span></div>
+              </div>
+            </div>
+          </div>
+          <div style="flex: 1; background: #0E2340; border-left: 1px solid #1C3A66; padding: 18px 18px 0; font-family: 'Barlow Condensed', sans-serif; letter-spacing: .05em">
+            <div style="display: flex; gap: 18px; font-weight: 800; font-size: 18px"><span style="border-bottom: 3px solid #4F9BFF; padding-bottom: 6px">LIVE TABLE</span><span style="color: #6F8BAA">RESULTS</span></div>
+            <div style="margin-top: 14px; display: flex; font-weight: 700; font-size: 14px; color: #4FC3D9"><span style="width: 34px">POS</span><span style="flex: 1">TEAM</span><span style="width: 44px; text-align: right">GD</span><span style="width: 44px; text-align: right">PTS</span></div>
+            <sc-for list="{{table}}" as="r" hint-placeholder-count="8">
+              <div style="{{r.style}}"><span style="width: 34px">{{r.pos}}</span><span style="flex: 1">{{r.name}}</span><span style="width: 44px; text-align: right">{{r.gd}}</span><span style="width: 44px; text-align: right; color: #E8C33A">{{r.pts}}</span></div>
+            </sc-for>
+            <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px">
+              <sc-for list="{{watchButtons}}" as="b" hint-placeholder-count="1">
+                <button class="tvbtn" onClick="{{b.go}}" onFocus="{{b.focus}}" style="{{b.style}}">{{b.label}}</button>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+      </sc-if>
+

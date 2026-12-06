@@ -1,0 +1,45 @@
+          <!-- PROGRAMME PAGE: ProgrammeDetailView tvOS panel (x0.6146) -->
+          <sc-if value="{{isPanel}}" hint-placeholder-val="{{false}}">
+            <div onClick="{{closePanel}}" style="position: absolute; left: 0; right: 0; top: 270px; bottom: 0; background: linear-gradient(rgba(0,0,0,.30), rgba(0,0,0,.62), rgba(0,0,0,.80))"></div>
+            <div class="rise" style="position: absolute; left: 34px; right: 34px; bottom: 17px">
+              <div style="position: relative; border-radius: 21px; overflow: hidden; background: radial-gradient(553px circle at 0 0, rgba(77,204,255,.16), rgba(77,204,255,0)), linear-gradient(rgba(13,20,38,.97), rgba(20,31,51,.97), rgba(13,22,42,.97)); border: 1.5px solid rgba(77,204,255,.26); box-shadow: 0 11px 27px rgba(0,0,0,.55)">
+                <div style="{{pStrip}}"></div>
+                <div style="display: flex; align-items: flex-start; gap: 22px; padding: 20px 25px 14px">
+                  <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; flex: none">
+                    <div style="{{pTileStyle}}"><img src="{{pLogo}}" alt="" style="width: 100px; height: 52px; object-fit: contain"></div>
+                    <div style="width: 129px; text-align: center; font-size: 13.5px; font-weight: 600; color: #AEB8C8">{{pChannel}}</div>
+                  </div>
+                  <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+                    <div style="display: flex; align-items: center; gap: 7px"><span style="{{pKickerStyle}}">{{pKicker}}</span>
+                      <sc-for list="{{pChips}}" as="c" hint-placeholder-count="1"><span style="font-size: 9.8px; font-weight: 800; letter-spacing: .6px; padding: 3px 7px; border-radius: 999px; {{c.style}}">{{c.text}}</span></sc-for>
+                    </div>
+                    <div style="font-size: 27px; font-weight: 700; color: #fff; line-height: 1.15; letter-spacing: -.01em">{{pTitle}}</div>
+                    <div style="display: flex; align-items: center; gap: 9px; font-size: 14.8px; font-weight: 500"><span style="color: #C9D2E0; font-variant-numeric: tabular-nums">{{pTimes}}</span><span style="width: 4px; height: 4px; border-radius: 50%; background: #6B7891"></span><span style="color: #AEB8C8">{{pDur}}</span></div>
+                    <div style="{{pProgStyle}}"><div style="width: 283px; height: 4px; border-radius: 2px; background: rgba(107,120,145,.28)"><div style="{{pFillStyle}}"></div></div><span style="font-size: 12.3px; font-weight: 600; color: #AEB8C8">{{pRem}}</span></div>
+                    <div style="font-size: 13.5px; line-height: 1.45; color: #A9B4C6; max-width: 676px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden">{{pDesc}}</div>
+                    <div style="display: flex; gap: 13.5px; margin-top: 6px; flex-wrap: wrap">
+                      <sc-for list="{{pButtons}}" as="b" hint-placeholder-count="4"><button class="tvbtn" onClick="{{b.go}}" style="{{b.style}}"><span>{{b.icon}}</span><span>{{b.label}}</span></button></sc-for>
+                    </div>
+                  </div>
+                </div>
+                <sc-if value="{{pHasShelf}}" hint-placeholder-val="{{true}}">
+                  <div style="height: 1px; margin: 0 25px; background: rgba(77,204,255,.16)"></div>
+                  <div style="padding: 10px 25px 14px">
+                    <div style="font-size: 10.5px; font-weight: 800; letter-spacing: 1.2px; color: #AEB8C8">OTHER AIRINGS</div>
+                    <div style="display: flex; gap: 13.5px; padding: 7px 4px 0">
+                      <sc-for list="{{pAirings}}" as="a" hint-placeholder-count="2">
+                        <button class="tvbtn" onClick="{{a.go}}" style="{{a.style}}">
+                          <span style="display: flex; justify-content: space-between; font-size: 10.5px; font-weight: 800; letter-spacing: .9px; opacity: .85"><span>{{a.kicker}}</span><span>{{a.bell}}</span></span>
+                          <span style="display: block; margin-top: 3px; font-size: 16.6px; font-weight: 700; font-variant-numeric: tabular-nums">{{a.time}}</span>
+                          <span style="display: block; margin-top: 2px; font-size: 11.7px; font-weight: 500; opacity: .75">{{a.ch}}</span>
+                        </button>
+                      </sc-for>
+                    </div>
+                  </div>
+                </sc-if>
+              </div>
+            </div>
+          </sc-if>
+        </div>
+      </sc-if>
+

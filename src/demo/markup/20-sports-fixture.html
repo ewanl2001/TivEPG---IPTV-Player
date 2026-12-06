@@ -1,0 +1,69 @@
+      <!-- ===== 2. FIXTURE DETAIL: TVFixtureLayout values x0.6146 (1920pt -> 1180px) ===== -->
+      <sc-if value="{{isMatch}}" hint-placeholder-val="{{false}}">
+        <div style="position: absolute; inset: 0; background: linear-gradient(#131922, #0E1219 55%, #080B11); font-family: -apple-system, 'SF Pro Rounded', Inter, sans-serif; color: #ECEAE7">
+          <div style="position: absolute; left: 10px; top: 12px; width: 577px; height: 325px; border-radius: 10px; overflow: hidden; background: #000; box-shadow: 0 6px 12px rgba(0,0,0,.4)">
+            <video src="/media/demo/match.mp4" poster="/media/demo/match-poster.jpg" autoplay="" muted="" playsinline="" onLoadedMetadata="{{onPreviewMeta}}" onTimeUpdate="{{onPreviewTime}}" aria-label="Sports 1 preview" style="width: 577px; height: 325px; display: block; object-fit: cover"></video>
+          </div>
+          <div style="position: absolute; left: 10px; top: 347px; width: 577px; height: 305px; border-radius: 10px; background: rgba(0,0,0,.3); padding: 10px; box-sizing: border-box">
+            <div style="display: flex; align-items: center; gap: 6px; padding: 5px 5px 0; font-size: 18px; font-weight: 900; letter-spacing: .01em; color: #ECEAE7">
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFD60A" stroke-width="2.4" stroke-linecap="round"><path d="M12 13v8M8.5 9.5a5 5 0 0 1 7 0M5.5 6.5a9 9 0 0 1 13 0"/><circle cx="12" cy="12" r="1.4" fill="#FFD60A"/></svg>LIVE CHANNELS
+            </div>
+            <div style="margin-top: 7px; display: flex; flex-direction: column; gap: 7px">
+              <sc-for list="{{channels}}" as="c" hint-placeholder-count="1">
+                <button class="tvbtn" onClick="{{c.go}}" onFocus="{{c.focus}}" style="{{c.style}}">
+                  <span style="{{c.railStyle}}"></span>
+                  <span style="width: 57px; height: 37px; border-radius: 7px; background: rgba(0,0,0,.3); display: flex; align-items: center; justify-content: center; flex: none"><img src="{{c.logo}}" alt="" style="width: 46px; height: 30px; object-fit: contain"></span>
+                  <span style="flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0">
+                    <span style="font-size: 14px; font-weight: 700">{{c.name}}</span>
+                    <span style="display: flex; align-items: center; gap: 4px; font-size: 8px; font-weight: 800; letter-spacing: .5px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #E6B84A"></span><span style="color: #E6B84A">OFFICIAL</span><span style="{{c.subStyle}}">{{c.sub}}</span><span style="{{c.chipStyle}}"><b>1080p</b><span style="opacity: .35; margin: 0 3px">|</span><span style="font-weight: 600; opacity: .7">50fps</span></span></span>
+                  </span>
+                  <span style="{{c.watchStyle}}"><span style="width: 4px; height: 4px; border-radius: 50%; background: #fff"></span>WATCHING</span>
+                  <span aria-hidden="true" style="{{c.chevStyle}}"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
+                </button>
+              </sc-for>
+            </div>
+          </div>
+
+          <!-- FixtureHeroBand, 108pt -->
+          <div style="position: absolute; left: 594px; top: 12px; width: 576px; height: 66px; border-radius: 10px 10px 0 0; overflow: hidden; background: linear-gradient(102deg, rgba(31,111,235,.42) 0%, rgba(31,111,235,.06) 38%, rgba(215,58,73,.06) 62%, rgba(215,58,73,.42) 100%); padding: 7px 13px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 5px">
+            <div style="font-size: 8px; font-weight: 800; letter-spacing: 1.5px; color: #B8BDC7">MATCHDAY 14 · DEMO LEAGUE</div>
+            <div style="width: 100%; display: flex; align-items: center; gap: 9px">
+              <div style="flex: 1; display: flex; align-items: center; gap: 7px"><img src="/media/demo/riverside.png" alt="" style="width: 33px; height: 33px; object-fit: contain"><span style="font-size: 15px; font-weight: 900">Riverside</span></div>
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 3px">
+                <div style="display: flex; align-items: center; gap: 5px; font-weight: 900; font-size: 25px; line-height: 1"><span>{{homeGoals}}</span><span style="font-size: 16px; color: #8B909C">–</span><span>0</span></div>
+                <div style="background: #CC3838; color: #ECEAE7; border-radius: 999px; padding: 2px 7px; font-size: 9px; font-weight: 800; line-height: 1">{{clockMin}}</div>
+              </div>
+              <div style="flex: 1; display: flex; align-items: center; justify-content: flex-end; gap: 7px"><span style="font-size: 15px; font-weight: 900">Hillport</span><img src="/media/demo/hillport.png" alt="" style="width: 33px; height: 33px; object-fit: contain"></div>
+            </div>
+          </div>
+          <!-- TVFixtureContentHub tab bar -->
+          <div style="position: absolute; left: 594px; top: 78px; width: 576px; padding: 5px 5px 0; box-sizing: border-box; background: rgba(255,255,255,.05); border-bottom: 1px solid rgba(255,255,255,.10); display: flex; align-items: center; font-size: 8.6px; font-weight: 800; letter-spacing: .8px; color: #8B909C">
+            <span style="padding: 6px; display: flex; align-items: center; gap: 3px"><svg aria-hidden="true" width="7" height="7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><path d="M15 5l-7 7 7 7"/></svg>CHANNELS</span>
+            <span style="flex: 1; display: flex; justify-content: center; gap: 5px">
+              <span style="padding: 6px">SUMMARY</span><span style="padding: 6px">LIVE</span><span style="padding: 6px; color: #ECEAE7; position: relative">LINEUPS<span style="position: absolute; left: 50%; bottom: 0; width: 37px; margin-left: -18.5px; height: 1px; background: #ECEAE7"></span></span><span style="padding: 6px">TABLE</span><span style="padding: 6px">H2H &amp; FORM</span><span style="padding: 6px">SCORES</span>
+            </span>
+          </div>
+          <!-- SummaryPanel / TEAM SHEET -->
+          <div style="position: absolute; left: 594px; top: 117px; width: 576px; height: 535px; border-radius: 11px; background: rgba(0,0,0,.28); padding: 10px 12px; box-sizing: border-box; display: flex; flex-direction: column">
+            <div style="display: flex; align-items: center; gap: 5px; font-size: 9px; font-weight: 800; letter-spacing: 1.35px; color: #8B909C"><span style="width: 2px; height: 11px; border-radius: 1px; background: #6E86A8"></span>TEAM SHEET<span style="margin-left: auto; font-size: 8.5px; letter-spacing: .7px; color: #666B77">LIVE</span></div>
+            <div style="position: relative; margin-top: 8px; flex: 1; border-radius: 9px; overflow: hidden; border: 1px solid rgba(255,255,255,.07); background: linear-gradient(rgb(14,32,22), rgb(9,22,15))">
+              <div aria-hidden="true" style="position: absolute; inset: 3%; border: 1.2px solid rgba(255,255,255,.13)"></div>
+              <div aria-hidden="true" style="position: absolute; left: 3%; right: 3%; top: 50%; border-top: 1.2px solid rgba(255,255,255,.13)"></div>
+              <div aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 76px; height: 76px; margin: -38px 0 0 -38px; border: 1.2px solid rgba(255,255,255,.13); border-radius: 50%"></div>
+              <div aria-hidden="true" style="position: absolute; left: 26%; right: 26%; top: 3%; height: 13%; border: 1.2px solid rgba(255,255,255,.13); border-top: 0"></div>
+              <div aria-hidden="true" style="position: absolute; left: 26%; right: 26%; bottom: 3%; height: 13%; border: 1.2px solid rgba(255,255,255,.13); border-bottom: 0"></div>
+              <div style="position: absolute; left: 9px; top: 9px; display: flex; align-items: center; gap: 5px; background: rgba(0,0,0,.45); border-radius: 999px; padding: 3.7px 7px; box-shadow: 0 1px 3px rgba(0,0,0,.5)"><span style="width: 2.5px; height: 10.5px; border-radius: 1px; background: #D73A49"></span><img src="/media/demo/hillport.png" alt="" style="width: 16px; height: 16px; object-fit: contain"><span style="font-size: 9px; font-weight: 800; color: #B8BDC7">Hillport</span><span style="font-size: 9px; font-weight: 900; color: #D73A49">4-2-3-1</span></div>
+              <div style="position: absolute; right: 9px; bottom: 9px; display: flex; align-items: center; gap: 5px; background: rgba(0,0,0,.45); border-radius: 999px; padding: 3.7px 7px; box-shadow: 0 1px 3px rgba(0,0,0,.5)"><span style="width: 2.5px; height: 10.5px; border-radius: 1px; background: #1F6FEB"></span><img src="/media/demo/riverside.png" alt="" style="width: 16px; height: 16px; object-fit: contain"><span style="font-size: 9px; font-weight: 800; color: #B8BDC7">Riverside</span><span style="font-size: 9px; font-weight: 900; color: #4F8DF0">4-2-3-1</span></div>
+              <sc-for list="{{pitch}}" as="p" hint-placeholder-count="22">
+                <div style="{{p.pos}}"><span style="{{p.dot}}">{{p.num}}</span><span style="font-size: 11px; font-weight: 700; color: #ECEAE7; white-space: nowrap; text-shadow: 0 1px 3px rgba(0,0,0,.85)">{{p.name}}</span></div>
+              </sc-for>
+            </div>
+            <div style="margin-top: 8px; display: flex; align-items: center; gap: 7px; font-size: 7.7px; font-weight: 800; letter-spacing: 1.3px; color: #8B909C"><span style="flex: 1; height: 1px; background: rgba(102,107,119,.22)"></span>SUBSTITUTES<span style="flex: 1; height: 1px; background: rgba(102,107,119,.22)"></span></div>
+            <div style="margin-top: 7px; display: flex; justify-content: space-between; gap: 14px">
+              <div style="display: flex; flex-wrap: wrap; gap: 4px; max-width: 260px"><sc-for list="{{benchHome}}" as="b" hint-placeholder-count="6"><span style="background: rgba(236,234,231,.06); border-radius: 999px; padding: 2px 7px; font-size: 8.5px; font-weight: 600; color: #B8BDC7"><b style="color: #4F8DF0; margin-right: 4px">{{b.n}}</b>{{b.name}}</span></sc-for></div>
+              <div style="display: flex; flex-wrap: wrap; gap: 4px; max-width: 260px; justify-content: flex-end"><sc-for list="{{benchAway}}" as="b" hint-placeholder-count="6"><span style="background: rgba(236,234,231,.06); border-radius: 999px; padding: 2px 7px; font-size: 8.5px; font-weight: 600; color: #B8BDC7"><b style="color: #E0606C; margin-right: 4px">{{b.n}}</b>{{b.name}}</span></sc-for></div>
+            </div>
+          </div>
+        </div>
+      </sc-if>
+

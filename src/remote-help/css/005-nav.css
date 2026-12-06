@@ -1,0 +1,15 @@
+/* ---------- Nav ---------- */
+.nav {
+  position: sticky; top: 0; z-index: 5; height: 60px;
+  background: rgba(10,14,21,.72); backdrop-filter: saturate(160%) blur(18px); -webkit-backdrop-filter: saturate(160%) blur(18px);
+  border-bottom: 1px solid var(--line);
+}
+.nav .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; letter-spacing: -0.01em; }
+.brand img { width: 30px; height: 30px; border-radius: 8px; }
+.nav-get {
+  height: 36px; padding: 0 16px; border-radius: 999px; background: #fff; color: #000;
+  font-weight: 600; font-size: 14px; display: inline-flex; align-items: center;
+}
+.nav-get:hover { background: #E8ECF1; }
+

@@ -1,0 +1,14 @@
+/* ---------- Reordering ---------- */
+.handle {
+  flex: 0 0 auto; width: 30px; height: 40px; display: grid; place-items: center;
+  color: var(--text-3); font-size: 20px; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none;
+}
+.handle:active { cursor: grabbing; color: var(--text); }
+.item, .hub-row { transition: transform .18s var(--ease); }
+.dragging { transition: none !important; position: relative; z-index: 3; box-shadow: 0 16px 40px rgba(0,0,0,.55); background: var(--card-2) !important; border-color: var(--brand-blue) !important; }
+@media (max-width: 560px) {
+  .btn.fine { display: none; }
+  .item { gap: 6px; padding: 8px 8px 8px 4px; }
+  .item .btn.small { padding: 0 9px; }
+}
+

@@ -1,0 +1,15 @@
+      <!-- ===== GUIDE: full screen on a non-sports channel ===== -->
+      <sc-if value="{{isGuideFull}}" hint-placeholder-val="{{false}}">
+        <div style="position: absolute; inset: 0; background: #000">
+          <img src="{{gStillFull}}" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block">
+          <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 200px; background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,.85))"></div>
+          <div style="position: absolute; left: 34px; bottom: 30px; display: flex; align-items: center; gap: 16px">
+            <span style="width: 72px; height: 48px; border-radius: 8px; background: rgba(255,255,255,.1); display: flex; align-items: center; justify-content: center"><img src="{{gFullLogo}}" alt="" style="width: 60px; height: 40px; object-fit: contain"></span>
+            <div><div style="font-size: 12px; font-weight: 700; color: #FF4D4D; letter-spacing: .1em">● LIVE · {{gFullName}}</div><div style="font-size: 24px; font-weight: 700; color: #fff">{{gFullTitle}}</div></div>
+          </div>
+          <div style="position: absolute; right: 30px; bottom: 34px">
+            <sc-for list="{{gFullButtons}}" as="b" hint-placeholder-count="1"><button class="tvbtn" onClick="{{b.go}}" style="{{b.style}}">{{b.label}}</button></sc-for>
+          </div>
+        </div>
+      </sc-if>
+

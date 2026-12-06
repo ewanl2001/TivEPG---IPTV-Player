@@ -1,0 +1,32 @@
+/* ---------- Category pills (the app's Display Order / per-playlist bar) ---------- */
+.subtabs { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 12px; scrollbar-width: none; }
+.subtabs::-webkit-scrollbar { display: none; }
+.subtab {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px;
+  border-radius: 999px; border: 1px solid var(--line-2); background: transparent; color: var(--text-2);
+  font: inherit; font-weight: 650; font-size: 14px; cursor: pointer;
+}
+.subtab:hover { color: var(--text); }
+.subtab.active { background: var(--brand-blue); border-color: var(--brand-blue); color: #fff; }
+.subtab-badge { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: rgba(255,255,255,.12); font-size: 12px; display: inline-grid; place-items: center; }
+.subtab.active .subtab-badge { background: rgba(255,255,255,.25); }
+.source-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.source-tools .search { flex: 1 1 220px; margin: 0; }
+.row-actions.tight { margin-top: 0; }
+.sort-row { display: flex; align-items: center; gap: 8px; margin: 12px 0; flex-wrap: wrap; }
+.small-label { font-size: 13px; font-weight: 650; }
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; }
+.cat-tile {
+  display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 10px 12px; text-align: left;
+  border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--text-2);
+  font: inherit; font-size: 15px; font-weight: 600; cursor: pointer;
+}
+.cat-tile:hover { border-color: var(--line-2); }
+.cat-tile.on { background: rgba(30,124,255,.16); border-color: rgba(30,124,255,.6); color: var(--text); }
+.cat-tile .tick {
+  flex: 0 0 auto; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
+  border: 1.5px solid var(--line-2); font-size: 13px; font-weight: 800;
+}
+.cat-tile.on .tick { background: var(--brand-blue); border-color: var(--brand-blue); color: #fff; }
+.cat-name { overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+

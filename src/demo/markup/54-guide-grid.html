@@ -1,0 +1,39 @@
+          <!-- GRID: slides right as the drawer and rail open -->
+          <div style="{{gPaneStyle}}">
+          <div style="position: absolute; left: 0; right: 0; top: 0; height: 44px; background: linear-gradient(rgba(13,20,38,.98), rgba(20,31,51,.99), rgba(13,22,42,.98)); border-bottom: 1px solid rgba(255,255,255,.10)">
+            <button class="tvbtn" onClick="{{openDrawer}}" aria-label="Channels: open categories" style="{{gCornerStyle}}">
+              <span style="width: 26px; height: 26px; border-radius: 7px; background: rgba(77,204,255,.16); color: #4DCCFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+              <span style="display: flex; flex-direction: column; min-width: 0"><span style="font-size: 12px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{gHeaderTitle}}</span><span style="font-size: 9px; font-weight: 700; color: #4DCCFF; margin-top: 2px; letter-spacing: .04em">CHANNELS ›</span></span>
+            </button>
+            <div style="position: absolute; left: 252px; top: 5px; font-size: 7px; font-weight: 700; letter-spacing: .08em; color: #8E9AB0">SAT 13 DEC</div>
+            <sc-for list="{{gTicks}}" as="t" hint-placeholder-count="6">
+              <div style="{{t.style}}"><span style="font-size: 12px; font-weight: 500; color: {{t.color}}">{{t.label}}</span></div>
+            </sc-for>
+            <div style="position: absolute; left: 368px; top: 26px; background: #4DCCFF; color: #06223A; border-radius: 4px; padding: 1px 5px; font-size: 8px; font-weight: 800">20:52</div>
+          </div>
+
+
+          <!-- rows (100pt) -->
+          <div style="position: absolute; left: 0; right: 0; top: 44px; bottom: 0; overflow: hidden">
+            <div style="{{gRowsStyle}}">
+              <sc-for list="{{gRows}}" as="r" hint-placeholder-count="8">
+                <div style="position: relative; height: 61px; border-bottom: 1px solid rgba(255,255,255,.05)">
+                  <div style="{{r.chStyle}}">
+                    <span style="width: 52px; height: 36px; border-radius: 6px; background: rgba(255,255,255,.06); display: flex; align-items: center; justify-content: center; flex: none"><img src="{{r.logo}}" alt="" style="width: 44px; height: 28px; object-fit: contain"></span>
+                    <span style="display: flex; flex-direction: column; min-width: 0"><span style="font-size: 8px; color: #8E9AB0">{{r.num}} <span style="{{r.favStyle}}">♥</span></span><span style="font-size: 13.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.name}}</span></span>
+                  </div>
+                  <sc-for list="{{r.cells}}" as="c" hint-placeholder-count="4">
+                    <button class="tvbtn" onClick="{{c.go}}" style="{{c.style}}" aria-label="{{c.aria}}">
+                      <span style="display: block; font-size: 13.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis"><span style="{{c.bellStyle}}">🔔</span>{{c.title}}</span>
+                      <span style="display: block; margin-top: 3px; font-size: 9.5px; font-weight: 500; opacity: .78; white-space: nowrap">{{c.time}}</span>
+                      <span style="{{c.barStyle}}"><span style="{{c.fillStyle}}"></span></span>
+                    </button>
+                  </sc-for>
+                </div>
+              </sc-for>
+            </div>
+            <div aria-hidden="true" style="position: absolute; left: 381px; top: 0; bottom: 0; width: 2px; background: #4DCCFF; box-shadow: 0 0 8px rgba(77,204,255,.6)"></div>
+          </div>
+
+          </div>
+

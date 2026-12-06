@@ -1,0 +1,25 @@
+/* ---------- Match centre on big screens ---------- */
+body.mc-open #tab-remote { width: 100%; max-width: 1240px; margin: 0 auto; }
+.mc-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
+.mc-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.mc-grid { display: grid; grid-template-columns: 1fr; gap: 12px; align-items: start; }
+@media (min-width: 900px) { .mc-grid { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); } }
+/* A pitch is tall: keep it a size you can see whole on a laptop. */
+.mc-pitch { width: min(100%, 440px, calc((100vh - 240px) * 0.739)); margin: 0 auto; }
+@media (min-width: 900px) { .mc-pitch-card .mc-card-title { text-align: center; justify-content: center; } }
+.mc-highlights .mc-card-title svg { width: 18px; height: 18px; vertical-align: -3px; color: var(--blue); }
+.mc-hl-body { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 10px; }
+.mc-hl-body .hl-art { max-width: 420px; }
+@media (min-width: 700px) { .mc-hl-body { grid-template-columns: 220px 1fr; align-items: center; } }
+.mc-hl-sources { display: flex; flex-direction: column; gap: 8px; }
+.mc-hl-sources .hl-src-label { color: var(--text-2); }
+@media (max-width: 699px) {
+  .mc-hl-body .hl-art { display: none; }
+  .mc-hl-sources .hl-src { display: grid; grid-template-columns: 1fr auto auto; gap: 6px; align-items: center; }
+  .mc-hl-sources .hl-src-label { font-size: 13px; }
+}
+
+/* League view: the table gets a real share of a wide screen (W/D/L shown from 1300px). */
+.hub-body.with-table { grid-template-columns: minmax(0, 1fr) clamp(340px, 38%, 640px) !important; }
+.hub-body.with-table .hub-list { max-width: none; }
+

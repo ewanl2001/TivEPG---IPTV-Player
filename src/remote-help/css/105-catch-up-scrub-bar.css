@@ -1,0 +1,24 @@
+/* ---------- Catch-up scrub bar ---------- */
+.scrub { margin-top: 14px; padding: 12px; border-radius: 16px; background: rgba(255,255,255,0.03); border: 1px solid var(--line); }
+.scrub-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.scrub-title { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 14px; }
+.seg.small .subtab { padding: 4px 10px; font-size: 13px; }
+.scrub-label { min-height: 44px; margin-bottom: 6px; }
+.scrub-label strong { font-size: 20px; letter-spacing: -0.01em; }
+.scrub-prog-now { color: var(--text-2); font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.scrub-track { position: relative; height: 44px; border-radius: 10px; background: #0d131d; overflow: hidden; touch-action: none; }
+.scrub-prog { position: absolute; top: 0; bottom: 0; background: rgba(30,124,255,0.18); border-right: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; overflow: hidden; }
+.scrub-prog.alt { background: rgba(30,124,255,0.28); }
+.scrub-prog-title { font-size: 11px; color: var(--text-2); padding: 0 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.scrub-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; background: transparent; -webkit-appearance: none; appearance: none; cursor: pointer; }
+.scrub-range::-webkit-slider-runnable-track { height: 100%; background: transparent; }
+.scrub-range::-moz-range-track { height: 100%; background: transparent; }
+.scrub-range::-webkit-slider-thumb { -webkit-appearance: none; width: 4px; height: 44px; border-radius: 2px; background: #fff; box-shadow: 0 0 0 3px rgba(30,124,255,0.55), 0 0 14px rgba(30,124,255,0.6); }
+.scrub-range::-moz-range-thumb { width: 4px; height: 44px; border: 0; border-radius: 2px; background: #fff; box-shadow: 0 0 0 3px rgba(30,124,255,0.55); }
+.scrub-live { color: var(--red); font-weight: 800; letter-spacing: .06em; }
+/* Channel names wrap to two lines beside a logo: "Sky Sports Main Event FHD" must read whole. */
+.item.with-art .chan-name { align-items: flex-start; }
+.item.with-art .chan-text { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.25; }
+.item.with-art .chan-name .catchup-ico { margin-top: 2px; }
+@media (max-width: 420px) { .item.chan.with-art .btn.small { padding-left: 12px; padding-right: 12px; } }
+
