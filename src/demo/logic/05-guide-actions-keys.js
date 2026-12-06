@@ -1,6 +1,5 @@
   guideWatch(num) {
-    if (num === 2) this.setState({ mode: 'sports', screen: 'watch', focus: 0, goal: false, replay: false, replayDone: false, panel: null, note: '' });
-    else this.setState({ gScreen: 'full', gFull: num, panel: null, note: '' });
+    this.setState({ gScreen: 'full', gFull: num, gPlay: num, panel: null, drawer: false, railOpen: false, note: '' });
   }
   guideSelect(num, k, r) {
     const g = this._guide; if (!g) return;

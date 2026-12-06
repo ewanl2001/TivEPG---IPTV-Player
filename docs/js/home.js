@@ -40,7 +40,7 @@
   if (tryBox) {
     const go = () => {
       const sc = document.createElement('script');
-      sc.src = '/try/demo.js?v=2';
+      sc.src = '/try/demo.js?v=4';
       sc.onload = () => window.TivDemo && window.TivDemo.start(tryBox);
       document.body.appendChild(sc);
     };

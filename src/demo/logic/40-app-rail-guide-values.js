@@ -55,7 +55,7 @@
       gProgressStyle: 'height: 2px; border-radius: 1px; background: #298FFF; width: ' + (flive ? Math.round((NOW - fp.start) / (fp.end - fp.start) * 100) : 0) + '%',
       gRemaining: flive ? (fp.end - NOW) + 'm rem' : (fp.start > NOW ? 'in ' + (fp.start - NOW) + 'm' : ''),
       gPreviewVideo: !!byNum[s.gPlay].video, gPreviewStill: !byNum[s.gPlay].video && !!byNum[s.gPlay].still, gPreviewNone: !byNum[s.gPlay].video && !byNum[s.gPlay].still,
-      gStill: byNum[s.gPlay].still || '', gStillFull: fullCh.still || '', gLogo: byNum[s.gPlay].logo, gFullLogo: fullCh.logo, gFullName: fullCh.name, gFullTitle: (fullCh.progs.find(isLiveP) || fullCh.progs[0]).title,
+      gStill: byNum[s.gPlay].still || '', gStillFull: fullCh.still || '', gFullVideo: !!fullCh.video, gFullStill: !fullCh.video, gLogo: byNum[s.gPlay].logo, gFullLogo: fullCh.logo, gFullName: fullCh.name, gFullTitle: (fullCh.progs.find(isLiveP) || fullCh.progs[0]).title,
       isGuide: s.mode === 'guide' && s.gScreen !== 'full', isGuideFull: s.mode === 'guide' && s.gScreen === 'full'
     });
     this._rail = railTabs; this._hubRail = hubRailTabs;

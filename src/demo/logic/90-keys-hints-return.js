@@ -19,7 +19,7 @@
       style: 'height: 34px; padding: 0 18px; border-radius: 999px; border: 0; cursor: pointer; font: 600 14px Inter, sans-serif; ' + (s.mode === m ? 'background: #F4F7F9; color: #06080B' : 'background: transparent; color: #A9B4BD') }));
 
     return Object.assign(guideVals, {
-      hintPos: s.mode === 'guide' && (s.panel || s.drawer || s.railOpen) && s.gScreen !== 'full' ? 'top: 12px;' : 'bottom: 16px;',
+      hintPos: s.mode === 'guide' && (s.panel || s.drawer || s.railOpen || s.gScreen === 'full') ? 'top: 12px;' : 'bottom: 16px;',
       tabs, steps, fixtures, channels, pitch, benchHome, benchAway, scoreSpaced: s.goal ? '1 – 0' : '0 – 0', table, watchButtons, endButtons, hint, score, clockMin,
       clockShort: '15:' + (s.goal ? '18' : '17'),
       homeGoals: s.goal ? '1' : '0',

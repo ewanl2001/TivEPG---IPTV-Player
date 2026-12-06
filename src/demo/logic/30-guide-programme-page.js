@@ -40,11 +40,11 @@
       this._panel = { total, nb: btns.length, pf, acts: btns.map((b) => b.act).concat(air.map((x) => () => self.setState({ panel: { num: pc.num, k: x.k }, pFocus: 0, note: '' }))) };
     } else this._panel = null;
 
-    const guideHint = s.note || (s.gScreen === 'full' ? 'Press Back (Esc) or the button to return to the guide.'
+    const guideHint = s.note || (s.gScreen === 'full' ? 'Press Back (Esc) or Minimise to return to the guide.'
       : s.panel ? 'Set a reminder, add it to Multiview or favourite the channel. Esc closes.'
       : s.railOpen ? 'The app\u2019s menu. Pick Sports Hub to find the live game.' : s.drawer ? 'Favourites, Pinned and Custom Categories sit above every playlist. Press \u25C0 again for the app menu.'
       : flive ? (row.num === s.gPlay ? (row.video ? 'Riverside v Hillport is playing on Sports 1. Select it for full screen. Press ◀ for Channels.' : row.name + ' is playing. Select it again for full screen.') : 'Select a live show to switch the picture to ' + row.name + '. The guide stays put.')
       : 'Coming up later. Select it to open its programme page.');
-    const gFullButtons = [{ label: '← Back to guide', go: () => self.setState({ gScreen: 'grid', note: '' }), style: 'height: 44px; padding: 0 20px; border-radius: 10px; border: 0; background: #ECEAE7; color: #08090C; font: 600 15px Inter, sans-serif' }];
+    const gFullButtons = [{ label: 'Minimise', go: () => self.setState({ gScreen: 'grid', note: '' }), style: 'height: 44px; padding: 0 20px; border-radius: 10px; border: 0; background: #ECEAE7; color: #08090C; font: 600 15px Inter, sans-serif' }];
     const fullCh = byNum[s.gFull || 1];
 
