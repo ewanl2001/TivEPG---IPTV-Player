@@ -8,7 +8,7 @@
   <meta name="keywords" content="iptv app iphone, iptv app ipad, iptv apple tv, iptv player ios, tvos iptv, tivimate alternative ios, tivimate apple tv, xtream codes player, m3u player iphone, iptv epg app, sports hub iptv, multiview iptv" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://tivepg.com/" />
-  <meta name="theme-color" content="#0A0E15" />
+  <meta name="theme-color" content="#06080B" />
   <meta name="apple-itunes-app" content="app-id=6755161632" />
 
   <meta property="og:type" content="website" />
@@ -26,7 +26,7 @@
 
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="preload" as="image" href="media/hero-2400.webp" imagesrcset="media/hero-1200.webp 1200w, media/hero-2400.webp 2400w" imagesizes="100vw" />
+  <link rel="preload" as="image" href="media/tv-preview-poster.jpg" />
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1RVT0SKV1F"></script>
@@ -43,7 +43,7 @@
     "@type": "SoftwareApplication",
     "name": "TivEPG - IPTV Player & Sports Hub",
     "applicationCategory": "EntertainmentApplication",
-    "operatingSystem": "iOS, iPadOS, tvOS",
+    "operatingSystem": "iOS, iPadOS, tvOS, macOS",
     "description": "IPTV player and Sports Hub for iPhone, iPad and Apple TV with a full TV guide, fixtures and live scores, channel matching, Multiview and live match stats. Works with Xtream Codes and M3U playlists.",
     "url": "https://tivepg.com/",
     "image": "https://tivepg.com/og-image.jpg",
@@ -93,7 +93,7 @@
         "name": "Which devices does TivEPG run on?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "iPhone, iPad and Apple TV, with a native app on each."
+          "text": "iPhone, iPad and Apple TV, with a native app on each. It also runs on Macs with Apple silicon through the iPad app."
         }
       },
       {
@@ -115,461 +115,486 @@
     ]
   }
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root{--ink:#06080B;--card:#0B0F13;--line:rgba(255,255,255,.07);--fg:#F4F7F9;--body:#E9EEF2;--mut:#A9B4BD;--mut2:#8C97A0;--dim:#76828C;--teal:#4FD1E0;--teal2:#7FE3EE;--red:#FF4655;--star:#FFC94D;
+      --disp:'Inter Tight',Inter,system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:80px}
+    body{margin:0;background:var(--ink);color:var(--body);font:17px/1.55 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+    a{color:var(--teal2);text-decoration:none}a:hover{color:#B8F2F8}
+    img,video{display:block;max-width:100%;height:auto}
+    h1,h2,h3,p,figure,blockquote{margin:0}
+    .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+    .skip{position:absolute;left:-999px;top:8px;background:var(--fg);color:var(--ink);padding:8px 14px;border-radius:8px;z-index:100}.skip:focus{left:8px}
+    :focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
 
-  <link rel="stylesheet" href="site.css?v=20261116" />
+    /* nav */
+    .navwrap{position:sticky;top:0;z-index:50;background:rgba(6,8,11,.6);-webkit-backdrop-filter:saturate(170%) blur(22px);backdrop-filter:saturate(170%) blur(22px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--fg);font:700 19px/1 var(--disp);letter-spacing:-.01em}.brand img{border-radius:8px}
+    .nav nav{display:flex;align-items:center;gap:28px;font-size:15px;flex-wrap:wrap}
+    .nav nav a{color:var(--mut)}.nav nav a:hover{color:var(--fg)}
+    .nav .pill-outline{display:inline-flex;align-items:center;gap:8px;color:var(--body);padding:9px 16px;border-radius:999px;border:1px solid rgba(127,227,238,.35);font-size:14px;font-weight:500;min-height:40px}
+    .nav .pill-solid{background:var(--fg);color:var(--ink);font-weight:600;padding:10px 18px;border-radius:999px;font-size:14px;min-height:40px;display:inline-flex;align-items:center}
+    .nav .pill-solid:hover{color:var(--ink);background:#fff}
+
+    /* hero */
+    .glow-a{background:radial-gradient(60% 55% at 50% 30%,rgba(79,209,224,.2),rgba(6,8,11,0) 70%)}
+    .glow-b{background:radial-gradient(50% 60% at 50% 100%,rgba(79,209,224,.15),rgba(6,8,11,0) 70%)}
+    .hero{padding:72px 24px 0;text-align:center}
+    .eyebrow-pill{display:inline-flex;align-items:center;gap:10px;font:600 13px/1.3 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);border:1px solid rgba(127,227,238,.28);padding:8px 16px;border-radius:999px;margin-bottom:26px}
+    .live-dot{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 12px var(--red);flex:none}
+    .display{max-width:980px;margin:0 auto;font:800 clamp(52px,9vw,124px)/.92 var(--disp);letter-spacing:-.045em;color:var(--fg)}
+    .teal{color:var(--teal)}.red{color:var(--red)}.muted{color:var(--mut2);font-weight:500}
+    .lede{margin:28px auto 0;max-width:600px;font-size:clamp(17px,1.6vw,20px);color:var(--mut)}
+    .ctas{margin-top:38px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    .appstore{display:inline-flex;align-items:center;gap:12px;background:var(--fg);color:var(--ink);padding:14px 26px 14px 22px;border-radius:14px;min-height:56px;box-shadow:0 10px 40px rgba(79,209,224,.25);transition:transform .2s,box-shadow .2s}
+    .appstore:hover{color:var(--ink);transform:translateY(-2px);box-shadow:0 16px 50px rgba(79,209,224,.35)}
+    .appstore span{text-align:left;line-height:1.1}.appstore small{display:block;font-size:11px;font-weight:500}.appstore b{display:block;font:700 20px/1.1 var(--disp);letter-spacing:-.01em}
+    .ghost{display:inline-flex;align-items:center;gap:10px;color:var(--body);padding:14px 22px;border-radius:14px;border:1px solid rgba(233,238,242,.18);background:transparent;font:500 16px Inter,sans-serif;cursor:pointer;min-height:56px}
+    .ghost:hover{border-color:rgba(233,238,242,.4)}
+    .proof-line{margin-top:22px;display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--mut2)}
+    .proof-line b{color:var(--fg);font-weight:600;margin:0 4px 0 8px}
+    .stars{color:var(--star);letter-spacing:2px}
+    .dot{width:4px;height:4px;border-radius:50%;background:#3A444C}
+    .switch{margin:64px auto 28px;display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08)}
+    .switch button{border:0;cursor:pointer;font:500 14px Inter,sans-serif;padding:10px 20px;border-radius:999px;min-height:40px;background:transparent;color:var(--mut)}
+    .switch button[aria-selected=true]{background:var(--fg);color:var(--ink)}
+    .stage{position:relative;max-width:1160px;margin:0 auto}
+    .tv-frame{border-radius:22px;padding:10px;background:linear-gradient(#1A2128,#0C1014);border:1px solid rgba(255,255,255,.09);box-shadow:0 60px 120px -30px rgba(0,0,0,.9)}
+    .tv-frame video{width:100%;border-radius:13px;aspect-ratio:16/9;object-fit:cover;background:var(--card)}
+    .tv-stand{width:220px;height:14px;margin:0 auto;background:linear-gradient(#11161B,var(--ink));border-radius:0 0 10px 10px}
+    .phone-float{position:absolute;right:-34px;bottom:-70px;width:214px;border-radius:38px;padding:8px;background:#10151A;border:1px solid rgba(255,255,255,.14);box-shadow:0 40px 80px rgba(0,0,0,.85)}
+    .phone-float img{border-radius:30px;height:400px;width:100%;object-fit:cover;object-position:top}
+    .pad-frame{max-width:900px;margin:0 auto;border-radius:34px;padding:16px;background:#10151A;border:1px solid rgba(255,255,255,.1);box-shadow:0 60px 120px -30px rgba(0,0,0,.9)}
+    .pad-frame video,.pad-frame img{width:100%;border-radius:20px;aspect-ratio:4/3;object-fit:cover;background:var(--card)}
+    .pad-frame.wide{max-width:1000px;margin-top:60px}
+    .phone-frame{width:340px;max-width:100%;margin:0 auto;border-radius:52px;padding:12px;background:#10151A;border:1px solid rgba(255,255,255,.12);box-shadow:0 60px 120px -30px rgba(0,0,0,.9)}
+    .phone-frame video{width:100%;border-radius:40px;aspect-ratio:590/1278;object-fit:cover;background:var(--card)}
+
+    /* stats */
+    .glance{margin-top:130px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+    .stats div{background:#0A0D11;padding:26px 28px}
+    .stats b{display:block;font:700 34px/1.2 var(--disp);letter-spacing:-.03em;color:var(--fg)}.stats span{font-size:14px;color:var(--mut2)}
+
+    /* story */
+    .kicker{font:500 13px/1.4 var(--mono);letter-spacing:.1em;color:var(--teal);margin-bottom:18px}.kicker.red{color:#FF6B76}.kicker.grey{color:var(--mut2)}
+    .story{margin-top:160px;display:flex;flex-wrap:wrap;gap:64px;align-items:center}
+    .story.flip{flex-wrap:wrap-reverse;flex-direction:row-reverse}
+    .story-text{flex:1 1 360px;min-width:0}
+    .story h2{font:800 clamp(38px,4.6vw,62px)/1 var(--disp);letter-spacing:-.04em;color:var(--fg)}
+    .story-text>p:last-child{margin-top:22px;max-width:440px;color:var(--mut)}
+    .story-shot{flex:1.6 1 520px;min-width:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 50px 100px -40px rgba(0,0,0,.9)}
+    .story-shot img{width:100%}
+
+    /* multiview */
+    .multi{margin-top:170px;padding:110px 24px 0;text-align:center}
+    .big{max-width:900px;margin:0 auto;font:800 clamp(42px,6.4vw,88px)/.95 var(--disp);letter-spacing:-.045em;color:var(--fg)}
+    .multi .lede{margin-top:22px;max-width:520px}
+
+    /* bento */
+    #features{margin-top:170px}
+    .sec{margin-bottom:48px;max-width:640px;font:800 clamp(34px,3.8vw,50px)/1.02 var(--disp);letter-spacing:-.035em;color:var(--fg)}
+    .bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(240px,auto);gap:16px}
+    .tile{padding:28px;border-radius:24px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+    .tile h3{font:700 20px/1.2 var(--disp);color:var(--fg);margin-bottom:6px}.tile p{font-size:14px;color:var(--mut2)}
+    .s2{grid-column:span 2}.r2{grid-row:span 2}
+    .hero-tile{padding:34px;gap:32px;border-color:rgba(79,209,224,.18);background:radial-gradient(90% 70% at 100% 0%,rgba(79,209,224,.16),rgba(11,15,19,0) 60%),var(--card)}
+    .hero-tile p:not(.kicker){font-size:16px;color:var(--mut);max-width:420px}
+    .tile-big{font:800 clamp(28px,3vw,40px)/1.02 var(--disp)!important;letter-spacing:-.035em;margin:0 0 12px!important}
+    .tile-mid{font:800 26px/1.1 var(--disp)!important;letter-spacing:-.03em;margin:0 0 8px!important}
+    .tile .kicker{font-size:12px;margin-bottom:12px}
+    .sync{display:flex;flex-direction:column;gap:10px;font:500 14px var(--mono)}
+    .sync div{display:flex;justify-content:space-between;gap:12px;padding:14px 18px;border-radius:12px;background:rgba(255,255,255,.04);color:var(--mut2)}
+    .sync .mine{background:#0E1A22;border:1px solid rgba(79,209,224,.3);color:var(--fg);align-items:center}
+    .sync .pulse{color:var(--teal);font-size:12px;letter-spacing:.12em}
+    .track{height:6px;border-radius:3px;background:rgba(255,255,255,.08)}.rw{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--teal),var(--red));width:86%}
+    .track-labels{margin-top:10px;display:flex;justify-content:space-between;font:500 12px var(--mono);color:var(--dim)}
+    .island{align-self:center;display:flex;align-items:center;gap:10px;background:#000;border-radius:999px;padding:9px 16px;font:700 14px var(--disp);color:var(--fg);box-shadow:0 10px 30px rgba(0,0,0,.6)}
+    .code{display:flex;gap:6px;justify-content:center}
+    .code span{width:30px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:rgba(79,209,224,.1);border:1px solid rgba(79,209,224,.25);font:500 20px var(--mono);color:var(--fg)}
+    .ticker-tile{padding:30px 0;overflow:hidden}.ticker-tile .pad{padding:0 30px}
+    .ticker{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#08131A}
+    .tick{display:flex;width:max-content;font:500 13px var(--mono);color:#CFE9EE}
+    .tick span{padding:12px 22px;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap}
+    .play{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--fg)}
+    .blurscore{align-self:flex-start;padding:10px 16px;border-radius:12px;background:rgba(255,255,255,.05);font:800 24px var(--disp);color:var(--fg);letter-spacing:.04em}
+    .blurscore span{filter:blur(7px)}
+    .also{margin-top:30px;font-size:14px;color:var(--dim)}
+    @media (max-width:900px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.r2{grid-row:auto}}
+    @media (max-width:560px){.bento{grid-template-columns:1fr}.s2{grid-column:auto}}
+
+    /* devices */
+    .devices{margin-top:170px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+    .dcard{padding:36px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+    .dcard.tvcard{background:linear-gradient(160deg,#10202A,#0A0D11 60%);border-color:rgba(79,209,224,.18)}
+    .dcard .kicker{font-size:12px;margin-bottom:14px}
+    .dcard h3{font:800 28px/1.1 var(--disp);letter-spacing:-.03em;color:var(--fg);margin-bottom:10px}
+    .dcard p:last-child{font-size:15px;color:var(--mut)}
+
+    /* reviews */
+    .reviews{margin-top:170px}
+    .rev-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px;margin-bottom:40px}
+    .rev-head .sec{margin:0}.rev-head p{font-size:14px;color:var(--mut2)}.rev-head b{color:var(--fg)}
+    .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+    .rev-grid figure{padding:32px;border-radius:24px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+    .rev-grid blockquote{font:600 22px/1.3 var(--disp);letter-spacing:-.015em;color:var(--fg)}
+    .rev-grid figcaption{font-size:14px;color:var(--mut2)}
+
+    /* faq */
+    .faq{max-width:860px;margin:170px auto 0;padding:0 32px}.faq .sec{margin-bottom:32px}
+    .faq details{border-top:1px solid rgba(255,255,255,.1);padding:22px 0}.faq details:last-child{border-bottom:1px solid rgba(255,255,255,.1)}
+    .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font:600 20px/1.35 var(--disp);color:var(--fg)}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary span{color:var(--teal);font-weight:400;transition:transform .2s}.faq details[open] summary span{transform:rotate(45deg)}
+    .faq details p{margin-top:12px;color:var(--mut);font-size:16px}
+
+    /* final + footer */
+    .final{margin-top:170px;padding:120px 24px 140px;text-align:center;border-top:1px solid rgba(255,255,255,.06)}
+    .final img{margin:0 auto;border-radius:22px;box-shadow:0 20px 60px rgba(30,120,255,.35)}
+    .final .big{margin-top:34px}.final .lede{margin-top:24px;max-width:520px}.final .appstore{margin-top:38px}
+    .foot{border-top:1px solid var(--line)}
+    .foot-inner{padding-top:48px;padding-bottom:56px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between}
+    .foot-brand{flex:1 1 280px;max-width:360px}.foot-brand .brand{font-size:16px}.foot-brand .brand img{border-radius:7px}
+    .foot-brand p{margin-top:14px;font-size:13px;color:var(--dim)}
+    .foot nav{display:flex;flex-direction:column;gap:8px;font-size:14px}.foot nav b{color:var(--fg);font-weight:600;margin-bottom:4px}.foot nav a{color:var(--mut2)}.foot nav a:hover{color:var(--fg)}
+
+    /* film */
+    #film{padding:0;border:0;background:transparent;max-width:min(1100px,94vw);width:100%;overflow:visible}
+    #film::backdrop{background:rgba(3,4,6,.86);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+    #film video{width:100%;border-radius:16px;background:#000}
+    .film-close{position:absolute;top:-52px;right:0;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+
+    /* motion */
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+    @keyframes rewind{0%,15%{width:86%}55%,80%{width:58%}100%{width:86%}}
+    @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    @keyframes rise{from{opacity:0;transform:translateY(56px) scale(.98)}to{opacity:1;transform:none}}
+    .pulse{animation:pulse 1.6s ease-in-out infinite}.rw{animation:rewind 5s cubic-bezier(.6,0,.3,1) infinite}.tick{animation:tick 22s linear infinite}
+    @supports (animation-timeline:view()){.reveal{animation:rise both cubic-bezier(.2,.7,.2,1);animation-timeline:view();animation-range:entry 0% cover 28%}}
+    .reveal.js{opacity:0;transform:translateY(40px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.js.in{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal.js{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+    @media (max-width:860px){.hide-sm{display:none}.nav nav{gap:10px}}
+    @media (max-width:760px){.phone-float{display:none}.wrap{padding:0 20px}.story,.multi,.devices,.reviews,.faq,.final,#features{margin-top:110px}.glance{margin-top:90px}}
+    @media (max-width:420px){.nav .pill-outline{padding:9px 12px}.nav .pill-solid{padding:10px 14px}}
+  </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></symbol>
-  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.24-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14z"/></symbol>
-  <symbol id="i-muted" viewBox="0 0 24 24"><path fill="currentColor" d="M11 5 6 9H3v6h3l5 4V5z"/><path d="m16 9 5 6m0-6-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
-  <symbol id="i-sound" viewBox="0 0 24 24"><path fill="currentColor" d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
-  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-iphone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-  <symbol id="i-ipad" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-  <symbol id="i-tv" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 20.5h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
-</svg>
-
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a href="#top" class="brand"><img src="apple-touch-icon.png" alt="" width="30" height="30" />TivEPG</a>
-    <ul class="nav-links">
-      <li><a href="#iphone">iPhone</a></li>
-      <li><a href="#ipad">iPad</a></li>
-      <li><a href="#apple-tv">Apple TV</a></li>
-      <li><a href="#key-features">Features</a></li>
-      <li><a href="/sportshub">Sports Hub</a></li>
-      <li><a href="/help/">Remote</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a class="nav-get" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Download</a></li>
-    </ul>
-  </div>
-</header>
-
-<main id="top">
-
-  <!-- ============ HERO ============ -->
-  <section class="hero">
-    <div class="wrap">
-      <img class="icon" src="apple-touch-icon.png" alt="TivEPG app icon" width="84" height="84" />
-      <h1 class="eyebrow">IPTV Player for iPhone, iPad &amp; Apple TV</h1>
-      <p class="display" style="margin-top:16px">Your TV. Every sport.<br /><span class="accent">One app.</span></p>
-      <p class="lede">A proper TV guide, every fixture and score, and the channel showing it. The IPTV app for iPhone, iPad and Apple TV, for your Xtream Codes or M3U playlist.</p>
-      <div class="hero-cta">
-        <a class="btn btn-store" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
-          <svg><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span>
-        </a>
-        <button class="btn btn-ghost" type="button" data-film><svg><use href="#i-play"/></svg>Watch the film</button>
-      </div>
-      <div class="pick">
-        <span>See it on</span>
-        <a href="#iphone" data-target="iphone"><svg><use href="#i-iphone"/></svg>iPhone</a>
-        <a href="#ipad" data-target="ipad"><svg><use href="#i-ipad"/></svg>iPad</a>
-        <a href="#apple-tv" data-target="apple-tv"><svg><use href="#i-tv"/></svg>Apple TV</a>
-      </div>
-    </div>
-    <div class="hero-art">
-      <img src="media/hero-2400.webp" srcset="media/hero-1200.webp 1200w, media/hero-2400.webp 2400w" sizes="100vw"
-           alt="TivEPG on iPhone, iPad and Apple TV: TV guide, Sports Hub fixtures, live channels, line-ups and highlights" width="2400" height="1029" fetchpriority="high" />
-    </div>
-    <div class="chips">
-      <span class="chip">Xtream Codes &amp; M3U</span>
-      <span class="chip">Catch-up &amp; Replay</span>
-      <span class="chip">Multiview</span>
-      <span class="chip">Live match stats</span>
-      <span class="chip">AirPlay &amp; Google Cast</span>
-      <span class="chip">Trakt</span>
-    </div>
-  </section>
-
-  <div class="devices" id="devices">
-    <nav class="switch-bar" aria-label="Choose your device">
-      <div class="switch" role="tablist">
-        <a href="#iphone" data-target="iphone" role="tab"><svg><use href="#i-iphone"/></svg>iPhone</a>
-        <a href="#ipad" data-target="ipad" role="tab"><svg><use href="#i-ipad"/></svg>iPad</a>
-        <a href="#apple-tv" data-target="apple-tv" role="tab"><svg><use href="#i-tv"/></svg>Apple TV</a>
-        <span class="switch-thumb" aria-hidden="true"></span>
-      </div>
+<div class="navwrap">
+  <header class="nav wrap">
+    <a class="brand" href="/" aria-label="TivEPG home">
+      <img src="apple-touch-icon.png" alt="" width="32" height="32" />
+      <span>TivEPG</span>
+    </a>
+    <nav aria-label="Main">
+      <a class="hide-sm" href="#sports">Sports Hub</a>
+      <a class="hide-sm" href="#guide">TV Guide</a>
+      <a class="hide-sm" href="#devices">Apple TV</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+      <a class="pill-outline" href="/help/">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4FD1E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+        TivEPG Remote
+      </a>
+      <a class="pill-solid" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Get the app</a>
     </nav>
+  </header>
+</div>
 
-  <!-- ============ iPHONE ============ -->
-  <section class="platform" id="iphone">
-    <div class="wrap platform-head reveal">
-      <p class="eyebrow">iPhone</p>
-      <h2 class="headline">Every fixture. Every score. <span class="accent">Live.</span></h2>
-      <p class="lede">Football, cricket, basketball, F1 and more, with the channel showing it one tap away.</p>
-    </div>
+<main id="main">
 
-    <div class="wrap flush reveal">
-      <div class="stage phone-stage">
-        <div class="phone">
-          <video data-auto muted loop playsinline preload="none" poster="media/iphone-preview-poster.jpg" aria-label="TivEPG on iPhone, App Store preview">
-            <source src="media/iphone-preview.mp4#t=3" type="video/mp4" />
-          </video>
-          <button class="sound" type="button" aria-label="Sound" aria-pressed="false"><svg class="off"><use href="#i-muted"/></svg><svg class="on"><use href="#i-sound"/></svg></button>
-        </div>
-        <ul class="points">
-          <li><b>Tap a game. <em>We find the channel.</em></b><span>Your whole playlist searched, official broadcasters first.</span></li>
-          <li><b>Your TV guide, <em>done properly.</em></b><span>Watch while you browse, catch up and set reminders.</span></li>
-          <li><b>Missed the game? <em>Watch it back.</em></b><span>Spoiler-free highlights for every sport you follow.</span></li>
-          <li><b>Team news, <em>the moment it lands.</em></b><span>Line-ups, stats and head-to-head for every game.</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="rail-wrap reveal">
-      <div class="rail" data-rail>
-        <button class="shot p" type="button"><img src="screens/iphone/01-hub.webp" alt="Sports Hub on iPhone: every fixture and score, live" loading="lazy" decoding="async" /></button>
-        <button class="shot p" type="button"><img src="screens/iphone/02-channels.webp" alt="Channel matching: tap a game and TivEPG finds the channel" loading="lazy" decoding="async" /></button>
-        <button class="shot p" type="button"><img src="screens/iphone/03-watch.webp" alt="Full-screen player and Multiview on iPhone" loading="lazy" decoding="async" /></button>
-        <button class="shot p" type="button"><img src="screens/iphone/04-guide.webp" alt="TV guide on iPhone with mini-player" loading="lazy" decoding="async" /></button>
-        <button class="shot p" type="button"><img src="screens/iphone/05-highlights.webp" alt="Spoiler-free highlights on iPhone" loading="lazy" decoding="async" /></button>
-        <button class="shot p" type="button"><img src="screens/iphone/06-upcoming.webp" alt="Upcoming games with alerts before kick-off" loading="lazy" decoding="async" /></button>
-        <button class="shot p" type="button"><img src="screens/iphone/07-live.webp" alt="SportsHub Live: tables, scorecards and fixtures beside the picture" loading="lazy" decoding="async" /></button>
-        <button class="shot p" type="button"><img src="screens/iphone/08-lineups.webp" alt="Match Centre line-ups on iPhone" loading="lazy" decoding="async" /></button>
-      </div>
-      <div class="rail-nav"><button type="button" data-dir="-1" aria-label="Previous"><svg><use href="#i-left"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg><use href="#i-right"/></svg></button></div>
-    </div>
-  </section>
-
-  <!-- ============ iPAD ============ -->
-  <section class="platform" id="ipad">
-    <div class="wrap platform-head reveal">
-      <p class="eyebrow">iPad</p>
-      <h2 class="headline">Watch the game. <span class="accent">Follow every stat.</span></h2>
-      <p class="lede">Live stats, tables and line-ups beside the picture. Or four games on one screen.</p>
-    </div>
-
-    <div class="wrap flush reveal">
-      <div class="stage wide-stage">
-        <div class="tablet" style="position:relative">
-          <video data-auto muted loop playsinline preload="none" poster="media/ipad-preview-poster.jpg" aria-label="TivEPG on iPad, App Store preview">
-            <source src="media/ipad-preview.mp4#t=3" type="video/mp4" />
-          </video>
-          <button class="sound" type="button" aria-label="Sound" aria-pressed="false"><svg class="off"><use href="#i-muted"/></svg><svg class="on"><use href="#i-sound"/></svg></button>
-        </div>
-      </div>
-    </div>
-
-    <div class="rail-wrap reveal">
-      <div class="rail" data-rail>
-        <button class="shot l" type="button"><img src="screens/ipad/01-hub.webp" alt="Sports Hub on iPad: every fixture, every table, live" loading="lazy" decoding="async" /></button>
-        <button class="shot l" type="button"><img src="screens/ipad/09-channels.webp" alt="Channel matching on iPad" loading="lazy" decoding="async" /></button>
-        <button class="shot l" type="button"><img src="screens/ipad/05-live-stats.webp" alt="SportsHub Live stats beside the picture on iPad" loading="lazy" decoding="async" /></button>
-        <button class="shot l" type="button"><img src="screens/ipad/10-multiview.webp" alt="Multiview: four games, one screen" loading="lazy" decoding="async" /></button>
-        <button class="shot l" type="button"><img src="screens/ipad/02-guide.webp" alt="TV guide on iPad" loading="lazy" decoding="async" /></button>
-        <button class="shot l" type="button"><img src="screens/ipad/08-player.webp" alt="Player controls on iPad" loading="lazy" decoding="async" /></button>
-        <button class="shot l" type="button"><img src="screens/ipad/03-highlights.webp" alt="Highlights on iPad" loading="lazy" decoding="async" /></button>
-        <button class="shot l" type="button"><img src="screens/ipad/06-live-tables.webp" alt="Live scores and live table beside the game" loading="lazy" decoding="async" /></button>
-        <button class="shot l" type="button"><img src="screens/ipad/04-upcoming.webp" alt="Upcoming games on iPad" loading="lazy" decoding="async" /></button>
-      </div>
-      <div class="rail-nav"><button type="button" data-dir="-1" aria-label="Previous"><svg><use href="#i-left"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg><use href="#i-right"/></svg></button></div>
-    </div>
-  </section>
-
-  <!-- ============ APPLE TV ============ -->
-  <section class="platform" id="apple-tv">
-    <div class="wrap platform-head reveal">
-      <p class="eyebrow">Apple TV</p>
-      <h2 class="headline">Made for the <span class="accent">big screen.</span></h2>
-      <p class="lede">A guide that feels like TV, a Sports Hub built for the remote, and the match centre right beside the game.</p>
-    </div>
-
-    <div class="wrap flush reveal">
-      <div class="stage tv-stage">
-        <div class="tv">
-          <div class="tv-screen" style="position:relative">
-            <video data-auto muted loop playsinline preload="none" poster="media/tv-preview-poster.jpg" aria-label="TivEPG on Apple TV, App Store preview">
-              <source src="media/tv-preview.mp4#t=3" type="video/mp4" />
-            </video>
-            <button class="sound" type="button" aria-label="Sound" aria-pressed="false"><svg class="off"><use href="#i-muted"/></svg><svg class="on"><use href="#i-sound"/></svg></button>
-          </div>
-          <div class="tv-foot"></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="wrap">
-      <div class="tv-grid reveal">
-        <figure data-full="screens/tv/hub.webp"><div class="frame"><img src="screens/tv/hub.webp" alt="Sports Hub on Apple TV" loading="lazy" decoding="async" /></div><figcaption>Sports Hub<span>Live scores across every league you follow.</span></figcaption></figure>
-        <figure data-full="screens/tv/guide.webp"><div class="frame"><img src="screens/tv/guide.webp" alt="TV guide on Apple TV with mini-player" loading="lazy" decoding="async" /></div><figcaption>TV Guide<span>Browse with the picture still playing.</span></figcaption></figure>
-        <figure data-full="screens/tv/fixture.webp"><div class="frame"><img src="screens/tv/fixture.webp" alt="Fixture page on Apple TV with live channels and line-ups" loading="lazy" decoding="async" /></div><figcaption>Match Centre<span>Live channels, line-ups and stats.</span></figcaption></figure>
-        <figure data-full="screens/tv/live.webp"><div class="frame"><img src="screens/tv/live.webp" alt="SportsHub Live league table beside the game on Apple TV" loading="lazy" decoding="async" /></div><figcaption>SportsHub Live<span>The table moves as the goals go in.</span></figcaption></figure>
-        <figure data-full="screens/tv/live_scorecard.webp"><div class="frame"><img src="screens/tv/live_scorecard.webp" alt="Live cricket scorecard beside the game on Apple TV" loading="lazy" decoding="async" /></div><figcaption>Live scorecards<span>Ball-by-ball, beside the picture.</span></figcaption></figure>
-        <figure data-full="screens/tv/live_today.webp"><div class="frame"><img src="screens/tv/live_today.webp" alt="Today's fixtures beside the game on Apple TV" loading="lazy" decoding="async" /></div><figcaption>Today<span>Every kick-off, without leaving the game.</span></figcaption></figure>
-      </div>
-      <div class="film-cta reveal">
-        <button class="btn btn-ghost" type="button" data-film><svg><use href="#i-play"/></svg>Watch the full tour</button>
-      </div>
-    </div>
-  </section>
-
+<section class="hero glow-a">
+  <h1 class="eyebrow-pill"><span class="live-dot" aria-hidden="true"></span>IPTV player for iPhone, iPad &amp; Apple TV</h1>
+  <p class="display">Your TV.<br /><span class="teal">Every sport.</span></p>
+  <p class="lede">A proper TV guide, every fixture and live score, and the channel showing the game, one press away. Bring your Xtream Codes or M3U playlist.</p>
+  <div class="ctas">
+    <a class="appstore" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
+      <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
+      <span><small>Download on the</small><b>App Store</b></span>
+    </a>
+    <button class="ghost" type="button" data-film>
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg>
+      Watch the 30s film
+    </button>
+  </div>
+  <div class="proof-line">
+    <span><span class="stars" aria-hidden="true">★★★★★</span><b>5.0</b> on the UK App Store</span>
+    <span class="dot" aria-hidden="true"></span>
+    <span>Free to download · No account needed</span>
   </div>
 
-  <!-- ============ KEY FEATURES ============ -->
-  <section class="platform" id="key-features">
-    <div class="wrap">
-      <div class="kf-head reveal">
-        <p class="eyebrow">Key features</p>
-        <h2 class="headline">Easy to miss. <span class="accent">Hard to live without.</span></h2>
-        <p class="lede">The best bits of TivEPG don't shout about themselves. Here's what they do and where to find them.</p>
+  <div class="switch" role="tablist" aria-label="See it on">
+    <button role="tab" aria-selected="true" data-dev="tv">Apple TV</button>
+    <button role="tab" aria-selected="false" data-dev="ipad">iPad</button>
+    <button role="tab" aria-selected="false" data-dev="iphone">iPhone</button>
+  </div>
+
+  <div class="stage">
+    <div class="dev dev-tv" data-panel="tv">
+      <div class="tv-frame">
+        <video src="media/tv-preview.mp4#t=3" poster="media/tv-preview-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="TivEPG on Apple TV: live guide, Sports Hub and match centre" width="1280" height="720"></video>
       </div>
-      <ul class="kf-grid reveal">
-        <li class="kf-card"><span class="kf-num">01</span><h3>Replay</h3><p>Missed the goal? Press it and TivEPG rewinds your channel's catch-up to just before it, then takes you back to live.</p><p class="kf-find"><span>Find it</span><b>SportsHub Live</b> → <b>Replays</b>, or the <b>Replay</b> tab on a match page</p></li>
-        <li class="kf-card"><span class="kf-num">02</span><h3>No spoilers</h3><p>IPTV runs up to a couple of minutes behind. TivEPG reads the clock on your picture and holds every goal until it happens on your screen.</p><p class="kf-find"><span>Find it</span>Happens by itself when you watch a match. Look for <b>SYNCING</b></p></li>
-        <li class="kf-card"><span class="kf-num">03</span><h3>SportsHub Live</h3><p>The picture slides into the corner and live tables, stats, line-ups and every other score wrap around it.</p><p class="kf-find"><span>Find it</span>Player controls → <b>SportsHub Live</b>, on any channel</p></li>
-        <li class="kf-card"><span class="kf-num">04</span><h3>Multiview</h3><p>Up to four games on one screen. Pick which one you hear.</p><p class="kf-find"><span>Find it</span>Hold a channel in the guide → <b>Add to Multiview</b></p></li>
-        <li class="kf-card"><span class="kf-num">05</span><h3>Full Match</h3><p>Missed the whole game? If it went out on a channel with catch-up, TivEPG plays it from kick-off.</p><p class="kf-find"><span>Find it</span>Sports Hub → <b>Highlights</b> → a finished game</p></li>
-        <li class="kf-card"><span class="kf-num">06</span><h3>Spoiler-free highlights</h3><p>Scores stay hidden until you've watched the game.</p><p class="kf-find"><span>Find it</span>Highlights → <b>Hide scores</b></p></li>
-        <li class="kf-card"><span class="kf-num">07</span><h3>Live Activities</h3><p>Follow your team's score on the iPhone Lock Screen and Dynamic Island, even with the app closed.</p><p class="kf-find"><span>Find it</span>Turn on <b>Live</b> beside a team in your Sports Hub favourites</p></li>
-        <li class="kf-card"><span class="kf-num">08</span><h3>TivEPG Remote</h3><p>Set up a family member's TV from your browser. They read you a 6-digit number and you do the rest.</p><p class="kf-find"><span>Find it</span>Settings → <b>TivEPG Remote</b>, then <a href="/help/">tivepg.com/help</a></p></li>
-      </ul>
+      <div class="tv-stand" aria-hidden="true"></div>
+      <div class="phone-float" aria-hidden="true"><img src="screens/web/iphone-hub.webp" alt="" width="500" height="1030" /></div>
     </div>
-  </section>
-
-  <!-- ============ SPORTS HUB TEASER ============ -->
-  <section class="platform" id="sports-hub-teaser">
-    <div class="wrap reveal">
-      <a class="teaser" href="/sportshub">
-        <img src="screens/tv/live-tables.webp" alt="SportsHub Live on Apple TV" width="2000" height="1125" loading="lazy" decoding="async" />
-        <div>
-          <p class="eyebrow">Sports Hub</p>
-          <h2 class="headline">Every goal, <span class="accent">one press away.</span></h2>
-          <p class="lede">Live tables that move as the goals go in, every other score beside your game, and Replay that rewinds your channel to the moment. There's a lot in here.</p>
-          <span class="btn btn-ghost" style="margin-top:28px">See everything the Sports Hub does</span>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <!-- ============ TIVEPG REMOTE ============ -->
-  <section class="platform" id="remote">
-    <div class="wrap reveal">
-      <a class="teaser teaser-remote" href="/help/">
-        <div>
-          <p class="eyebrow">TivEPG Remote</p>
-          <h2 class="headline">Set it up for them, <span class="accent">from anywhere.</span></h2>
-          <p class="lede">Sort out someone's playlists, channels, movies, series and Sports Hub from your browser. They read you a 6-digit number and you take it from there. Typing a playlist login is much easier on a keyboard than on a TV remote.</p>
-          <span class="btn btn-ghost" style="margin-top:28px">Open TivEPG Remote</span>
-        </div>
-        <ol class="remote-steps">
-          <li><span>1</span><div><b>On their iPhone, iPad or Apple TV</b><p>They open <b>Settings</b> and choose <b>TivEPG Remote</b>.</p></div></li>
-          <li><span>2</span><div><b>They tell you the number</b><p>6 digits, shown on their screen.</p></div></li>
-          <li><span>3</span><div><b>You make the changes</b><p>Everything appears on their screen straight away.</p></div></li>
-          <li class="remote-trust">Encrypted end to end &middot; No accounts &middot; They can press Stop at any time</li>
-        </ol>
-      </a>
-    </div>
-  </section>
-
-  <!-- ============ FAQ ============ -->
-  <!-- ============ GUIDES ============ -->
-  <section class="platform" id="guides">
-    <div class="wrap kf-head reveal">
-      <p class="eyebrow">Guides</p>
-      <h2 class="headline">IPTV on Apple, <span class="accent">explained.</span></h2>
-    </div>
-    <div class="wrap reveal">
-      <ul class="kf-grid">
-        <li class="kf-card"><h3><a href="/iphone-iptv-app">IPTV app for iPhone</a></h3><p>What you get on iOS and how to add your playlist.</p></li>
-        <li class="kf-card"><h3><a href="/apple-tv-iptv-app">IPTV app for Apple TV</a></h3><p>A full-screen guide built for the Siri Remote.</p></li>
-        <li class="kf-card"><h3><a href="/ipad-iptv-app">IPTV app for iPad</a></h3><p>Multiview and live stats on the bigger screen.</p></li>
-        <li class="kf-card"><h3><a href="/tivimate-alternative">TiviMate alternative for Apple TV</a></h3><p>TiviMate is Android only. Here's the alternative for Apple TV, iPhone and iPad.</p></li>
-        <li class="kf-card"><h3><a href="/how-to-watch-iptv-on-iphone">How to watch IPTV on iPhone</a></h3><p>Xtream Codes and M3U set-up, step by step.</p></li>
-        <li class="kf-card"><h3><a href="/best-iptv-player-for-iphone">Best IPTV players</a></h3><p>The popular iPhone and Apple TV players compared.</p></li>
-        <li class="kf-card"><h3><a href="/iptv-player-with-epg">IPTV player with EPG</a></h3><p>Where the guide comes from and how to fill the gaps.</p></li>
-        <li class="kf-card"><h3><a href="/m3u-player-for-iphone">M3U player for iPhone</a></h3><p>Turn an M3U link into a full TV guide.</p></li>
-        <li class="kf-card"><h3><a href="/xtream-codes-player-ios">Xtream Codes player</a></h3><p>One login for live TV, catch-up, movies and series.</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="faq" id="faq">
-    <div class="wrap faq-grid">
-      <div class="reveal">
-        <p class="eyebrow">FAQ</p>
-        <h2 class="headline" style="margin-top:14px">Good to know.</h2>
-      </div>
-      <div class="reveal">
-        <details open><summary>Which sports does TivEPG cover?</summary>
-          <p>Football, cricket, tennis, golf, Formula 1, NFL, NBA, NHL, MLB, rugby, AFL, darts, snooker, cycling, MotoGP, UFC and boxing. Every one gets fixtures, results and the channels showing it in your playlist.</p>
-        </details>
-        <details><summary>Which sports have live data I can use while I watch?</summary>
-          <ul class="sport-data">
-            <li><b>Football</b><span>Live stats, line-ups and formations, match timeline, live league tables, form and head-to-head, knockout brackets, highlights</span></li>
-            <li><b>Cricket</b><span>Live scorecards, batting and bowling figures, session-by-session state, Tests, ODIs, T20s and franchise leagues</span></li>
-            <li><b>NFL, NBA, NHL, MLB</b><span>Box scores, team and player stats, live standings, playoff brackets and series state</span></li>
-            <li><b>Formula 1</b><span>Live running order and gaps, session results for practice, qualifying and the race</span></li>
-            <li><b>Tennis</b><span>Live scores and the full tournament draw for ATP and WTA events</span></li>
-            <li><b>Golf</b><span>Live tournament leaderboards across the PGA Tour, DP World Tour and LIV</span></li>
-            <li><b>Basketball</b><span>NBA, WNBA, EuroLeague and more, with live box scores</span></li>
-          </ul>
-          <p>It all sits beside the picture in SportsHub Live and the Match Centre, so you never leave the game to check a score.</p>
-        </details>
-        <details><summary>What can I do while a game is on?</summary><p>Open live stats, tables and line-ups beside the picture, follow every other score on the ticker, jump back to key moments with Replay, or put up to four games on screen with Multiview.</p></details>
-        <details><summary>Does TivEPG include channels?</summary><p>No. TivEPG is a player. Add your own Xtream Codes login or M3U playlist and it builds your guide, channels, movies and series from that.</p></details>
-        <details><summary>Which devices does it run on?</summary><p>iPhone, iPad and Apple TV, with a native app on each.</p></details>
-        <details><summary>How does channel matching work?</summary><p>Pick a fixture in the Sports Hub and TivEPG searches your whole playlist and guide for the channels showing it, putting the official broadcasters first.</p></details>
-        <details><summary>Is it a TiviMate alternative for Apple TV?</summary><p>Yes. TiviMate is Android only. TivEPG gives iPhone, iPad and Apple TV a full EPG guide, catch-up, Multiview and a built-in Sports Hub.</p></details>
-        <details><summary>Can I set up TivEPG for someone else?</summary><p>Yes. They open Settings and choose TivEPG Remote, then read you the 6-digit number. Go to <a href="/help/" style="color:var(--blue)">tivepg.com/help</a>, enter it, and you can sort out their playlists, channels and Sports Hub from your browser. It's encrypted end to end and needs no accounts.</p></details>
-        <details><summary>Where do I get help?</summary><p>Join the <a href="https://discord.gg/CvKnmsVUdM" style="color:var(--blue)">Discord community</a> or visit <a href="/support" style="color:var(--blue)">Support</a>.</p></details>
+    <div class="dev dev-ipad" data-panel="ipad" hidden>
+      <div class="pad-frame">
+        <video data-src="media/ipad-preview.mp4#t=3" poster="media/ipad-preview-poster.jpg" muted loop playsinline preload="none" aria-label="TivEPG on iPad" width="1200" height="900"></video>
       </div>
     </div>
-  </section>
-
-  <!-- ============ FINAL CTA ============ -->
-  <section class="final">
-    <div class="wrap reveal">
-      <img class="icon" src="apple-touch-icon.png" alt="" width="96" height="96" loading="lazy" />
-      <h2 class="headline">Kick-off is waiting.</h2>
-      <div class="hero-cta">
-        <a class="btn btn-store" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
-          <svg><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span>
-        </a>
-        <a class="btn btn-ghost" href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Join the Discord</a>
+    <div class="dev dev-iphone" data-panel="iphone" hidden>
+      <div class="phone-frame">
+        <video data-src="media/iphone-preview.mp4#t=3" poster="media/iphone-preview-poster.jpg" muted loop playsinline preload="none" aria-label="TivEPG on iPhone" width="590" height="1278"></video>
       </div>
-      <p class="fine">TivEPG is a player only. No channels, streams or subscriptions are included.</p>
     </div>
-  </section>
+  </div>
+</section>
+
+<section class="wrap glance" aria-label="At a glance"><div class="stats">
+  <div><b>17 sports</b><span>Fixtures, results and live scores</span></div>
+  <div><b>4 games</b><span>On one screen with Multiview</span></div>
+  <div><b>0 spoilers</b><span>Goals wait for your picture</span></div>
+  <div><b>4 devices</b><span>iPhone, iPad, Apple TV and Mac</span></div>
+</div></section>
+
+<section id="sports" class="wrap story reveal">
+  <div class="story-text">
+    <p class="kicker">01 — SPORTS HUB</p>
+    <h2>Tap a game.<br />We find the channel.</h2>
+    <p>Pick any fixture and TivEPG searches your whole playlist and guide for the channels showing it, official broadcasters first. Football, cricket, F1, NFL, NBA and more.</p>
+  </div>
+  <figure class="story-shot"><img src="screens/web/tv-hub.webp" alt="Sports Hub on Apple TV showing live fixtures and scores" width="1600" height="900" loading="lazy" /></figure>
+</section>
+
+<section id="guide" class="wrap story flip reveal">
+  <div class="story-text">
+    <p class="kicker">02 — TV GUIDE</p>
+    <h2>A guide that feels like TV.</h2>
+    <p>Browse with the picture still playing. Catch up on what you missed, set reminders, and keep your favourites one press away.</p>
+  </div>
+  <figure class="story-shot"><img src="screens/web/tv-guide.webp" alt="TivEPG TV guide on Apple TV with the channel still playing in the preview" width="1600" height="900" loading="lazy" /></figure>
+</section>
+
+<section class="wrap story reveal">
+  <div class="story-text">
+    <p class="kicker">03 — REPLAY</p>
+    <h2>Missed the goal?<br /><span class="red">Press Replay.</span></h2>
+    <p>TivEPG rewinds your channel's catch-up to just before the moment, then takes you back to live. And because it reads the clock on your picture, scores never arrive before the goal does.</p>
+  </div>
+  <figure class="story-shot"><img src="screens/web/replay.webp" alt="Replay rewinding to a goal while the live game continues in the corner" width="1600" height="900" loading="lazy" /></figure>
+</section>
+
+<section class="multi glow-b reveal">
+  <p class="kicker">MULTIVIEW</p>
+  <h2 class="big">Four games. One screen.</h2>
+  <p class="lede">Super Sunday, sorted. Pick which one you hear.</p>
+  <div class="pad-frame wide"><img src="screens/web/ipad-multiview.webp" alt="Four live games at once on iPad" width="1018" height="762" loading="lazy" /></div>
+</section>
+
+<section id="features" class="wrap reveal">
+  <h2 class="sec">The details that make it feel finished.</h2>
+  <div class="bento">
+    <div class="tile hero-tile s2 r2">
+      <div>
+        <p class="kicker">NO SPOILERS</p>
+        <h3 class="tile-big">The goal arrives when you see it. Not before.</h3>
+        <p>IPTV runs up to a couple of minutes behind. TivEPG reads the clock on your picture and holds every score until it happens on your screen.</p>
+      </div>
+      <div class="sync" aria-hidden="true">
+        <div><span>Live feed</span><span>68:40 · GOAL</span></div>
+        <div class="mine"><span>Your picture · 67:12</span><span class="pulse">● SYNCING</span></div>
+      </div>
+    </div>
+    <div class="tile s2">
+      <div>
+        <p class="kicker red">REPLAY</p>
+        <h3 class="tile-mid">Back to the moment. Back to live.</h3>
+        <p>One press rewinds your channel's catch-up to just before the goal.</p>
+      </div>
+      <div aria-hidden="true">
+        <div class="track"><div class="rw"></div></div>
+        <div class="track-labels"><span>KICK-OFF</span><span>LIVE</span></div>
+      </div>
+    </div>
+    <div class="tile">
+      <div class="island" aria-hidden="true"><span class="red">●</span>ARS 1–0 CHE<span class="muted">67′</span></div>
+      <div><h3>Live Activities</h3><p>Your team on the Lock Screen and Dynamic Island.</p></div>
+    </div>
+    <div class="tile">
+      <div class="code" aria-hidden="true"><span>4</span><span>8</span><span>2</span><span>9</span><span>1</span><span>3</span></div>
+      <div><h3>TivEPG Remote</h3><p>Set up a family member's TV from your browser with a 6-digit code. <a href="/help/">Open Remote</a></p></div>
+    </div>
+    <div class="tile s2 ticker-tile">
+      <div class="pad">
+        <p class="kicker">SPORTSHUB LIVE</p>
+        <h3 class="tile-mid">Every other score, around your game.</h3>
+        <p>Live tables, stats and line-ups wrap around the picture.</p>
+      </div>
+      <div class="ticker" aria-hidden="true"><div class="tick">
+        <span>ARS 2–1 CHE 74′</span><span>LIV 0–0 MCI HT</span><span>LAL 88–91 BOS Q4</span><span>IND 287/4 41 ov</span><span>NOR P1 +0.0s</span><span>NYR 2–2 BOS P3</span><span>RMA 1–0 BAR 58′</span><span>KC 17–14 BUF Q3</span>
+        <span>ARS 2–1 CHE 74′</span><span>LIV 0–0 MCI HT</span><span>LAL 88–91 BOS Q4</span><span>IND 287/4 41 ov</span><span>NOR P1 +0.0s</span><span>NYR 2–2 BOS P3</span><span>RMA 1–0 BAR 58′</span><span>KC 17–14 BUF Q3</span>
+      </div></div>
+    </div>
+    <div class="tile">
+      <div class="play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#06080B"><path d="M7 4l13 8-13 8z"/></svg></div>
+      <div><h3>Full Match</h3><p>Missed the whole game? Play it from kick-off on catch-up.</p></div>
+    </div>
+    <div class="tile">
+      <div class="blurscore" aria-hidden="true">LIV <span>2–1</span> MCI</div>
+      <div><h3>Spoiler-free highlights</h3><p>Scores stay hidden until you've watched.</p></div>
+    </div>
+  </div>
+  <p class="also">Also: Xtream Codes &amp; M3U · Catch-up · AirPlay &amp; Google Cast · Trakt · Movies &amp; series · <a href="/sportshub">Everything in the Sports Hub</a></p>
+</section>
+
+<section id="devices" class="wrap devices reveal">
+  <div class="dcard tvcard">
+    <p class="kicker">APPLE TV</p>
+    <h3>Made for the big screen.</h3>
+    <p>A guide built for the Siri Remote and the match centre right beside the game. The <a href="/tivimate-alternative">TiviMate alternative</a> Apple TV never had.</p>
+  </div>
+  <div class="dcard">
+    <p class="kicker grey">IPAD</p>
+    <h3>Watch and follow every stat.</h3>
+    <p>Live stats, tables and line-ups beside the picture, or four games at once.</p>
+  </div>
+  <div class="dcard">
+    <p class="kicker grey">IPHONE</p>
+    <h3>Every score in your pocket.</h3>
+    <p>Live Activities on the Lock Screen and Dynamic Island, even with the app closed.</p>
+  </div>
+  <div class="dcard">
+    <p class="kicker grey">MAC</p>
+    <h3>The game at your desk.</h3>
+    <p>The iPad app runs on any Mac with Apple silicon. Same guide, same Sports Hub.</p>
+  </div>
+</section>
+
+<section class="wrap reviews reveal" aria-labelledby="rev-h">
+  <div class="rev-head">
+    <h2 id="rev-h" class="sec">Sports fans, sorted.</h2>
+    <p><span class="stars" aria-hidden="true">★★★★★</span> <b>5.0</b> · UK App Store reviews</p>
+  </div>
+  <div class="rev-grid">
+    <figure><blockquote>“The new replay feature is insane for sports watchers.”</blockquote><figcaption><span class="stars" aria-hidden="true">★★★★★</span> · AppStore5829</figcaption></figure>
+    <figure><blockquote>“Looking for an IPTV player with a dedicated Sports centre on tvOS for a while, and I have now found it.”</blockquote><figcaption><span class="stars" aria-hidden="true">★★★★★</span> · The balf</figcaption></figure>
+    <figure><blockquote>“Finally a good IPTV app for iOS. Works perfectly.”</blockquote><figcaption><span class="stars" aria-hidden="true">★★★★★</span> · KalB321</figcaption></figure>
+  </div>
+</section>
+
+<section id="faq" class="faq reveal">
+  <h2 class="sec">Good to know.</h2>
+  <details><summary>Does TivEPG include channels?<span aria-hidden="true">+</span></summary><p>No. TivEPG is a player. Add your own Xtream Codes login or M3U playlist and it builds your guide, channels, movies and series from that.</p></details>
+  <details><summary>Which sports does TivEPG cover?<span aria-hidden="true">+</span></summary><p>Football, cricket, tennis, golf, Formula 1, NFL, NBA, NHL, MLB, rugby, AFL, darts, snooker, cycling, MotoGP, UFC and boxing, each with fixtures, results and the channels showing it in your playlist.</p></details>
+  <details><summary>Which sports have live data I can use while I watch?<span aria-hidden="true">+</span></summary><p>Football: live stats, line-ups and formations, match timeline, live league tables, form and head-to-head, knockout brackets, highlights. Cricket: live scorecards, batting and bowling figures, session-by-session state, Tests, ODIs, T20s and franchise leagues. NFL, NBA, NHL, MLB: box scores, team and player stats, live standings, playoff brackets and series state. Formula 1: live running order and gaps, session results for practice, qualifying and the race. Tennis: live scores and the full tournament draw for ATP and WTA events. Golf: live tournament leaderboards across the PGA Tour, DP World Tour and LIV. Basketball: NBA, WNBA, EuroLeague and more, with live box scores. It sits beside the picture in SportsHub Live and the Match Centre.</p></details>
+  <details><summary>What can I do while a game is on?<span aria-hidden="true">+</span></summary><p>Open live stats, tables and line-ups beside the picture, follow every other score on the ticker, jump back to key moments with Replay, or put up to four games on screen with Multiview.</p></details>
+  <details><summary>How does channel matching work?<span aria-hidden="true">+</span></summary><p>Pick a fixture in the Sports Hub and TivEPG searches your whole playlist and guide for the channels showing it, putting the official broadcasters first.</p></details>
+  <details><summary>Which devices does TivEPG run on?<span aria-hidden="true">+</span></summary><p>iPhone, iPad and Apple TV, with a native app on each. It also runs on Macs with Apple silicon through the iPad app.</p></details>
+  <details><summary>Is TivEPG a TiviMate alternative for Apple TV?<span aria-hidden="true">+</span></summary><p>Yes. TiviMate is Android only. TivEPG gives iPhone, iPad and Apple TV a full EPG guide, catch-up, Multiview and a built-in Sports Hub. <a href="/tivimate-alternative">Read the comparison</a>.</p></details>
+</section>
+
+<section class="final glow-a">
+  <img src="apple-touch-icon.png" alt="" width="88" height="88" />
+  <h2 class="big">Kick-off is closer than you think.</h2>
+  <p class="lede">Free on iPhone, iPad, Apple TV and Mac. Add your playlist and you're watching in a minute.</p>
+  <a class="appstore" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
+    <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
+    <span><small>Download on the</small><b>App Store</b></span>
+  </a>
+</section>
+
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>&copy; 2026 TivEPG</span>
-    <nav>
-      <a href="/sportshub">Sports Hub</a>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <div class="brand"><img src="apple-touch-icon.png" alt="" width="26" height="26" /><span>TivEPG</span></div>
+      <p>TivEPG is a player and doesn't include channels. Add your own Xtream Codes login or M3U playlist.</p>
+    </div>
+    <nav aria-label="Guides">
+      <b>Guides</b>
       <a href="/iphone-iptv-app">IPTV app for iPhone</a>
-      <a href="/apple-tv-iptv-app">IPTV for Apple TV</a>
-      <a href="/tivimate-alternative">TiviMate alternative for Apple TV</a>
+      <a href="/ipad-iptv-app">IPTV app for iPad</a>
+      <a href="/apple-tv-iptv-app">TiviMate alternative for Apple TV</a>
+      <a href="/tivimate-alternative">TiviMate alternative for iOS</a>
+      <a href="/how-to-watch-iptv-on-iphone">How to watch IPTV on iPhone</a>
       <a href="/best-iptv-player-for-iphone">Best IPTV players</a>
+      <a href="/iptv-player-with-epg">IPTV player with EPG</a>
+      <a href="/m3u-player-for-iphone">M3U player for iPhone</a>
+      <a href="/xtream-codes-player-ios">Xtream Codes player</a>
+    </nav>
+    <nav aria-label="TivEPG">
+      <b>TivEPG</b>
+      <a href="/sportshub">Sports Hub</a>
       <a href="/help/">TivEPG Remote</a>
+      <a href="/support">Support</a>
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
-      <a href="/support">Support</a>
-      <a href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Discord</a>
     </nav>
   </div>
 </footer>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Preview">
-  <button class="lightbox-close" type="button" aria-label="Close"><svg><use href="#i-close"/></svg></button>
-  <div class="lightbox-body"></div>
-</div>
+<dialog id="film" aria-label="TivEPG film">
+  <button class="film-close" type="button" aria-label="Close">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <video controls playsinline preload="none" poster="media/film-poster.jpg" width="1280" height="720"></video>
+</dialog>
 
 <script>
 (() => {
-  // Nav background once scrolled
-  const nav = document.getElementById('nav');
-  const onScroll = () => nav.classList.toggle('solid', window.scrollY > 24);
-  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
-
-  // Reveal on scroll
-  const io = new IntersectionObserver(entries => entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }), { rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-  // Preview videos: play only while on screen
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const vids = document.querySelectorAll('video[data-auto]');
-  const vio = new IntersectionObserver(entries => entries.forEach(e => {
-    const v = e.target;
-    if (e.isIntersecting && !reduce) { v.preload = 'auto'; v.play().catch(() => {}); }
-    else v.pause();
-  }), { threshold: 0.35 });
-  vids.forEach(v => vio.observe(v));
 
-  document.querySelectorAll('.sound').forEach(btn => btn.addEventListener('click', () => {
-    const v = btn.parentElement.querySelector('video');
-    const on = v.muted;
-    vids.forEach(o => { o.muted = true; });
-    document.querySelectorAll('.sound').forEach(b => b.setAttribute('aria-pressed', 'false'));
-    v.muted = !on;
-    btn.setAttribute('aria-pressed', String(on));
-    if (on) v.play().catch(() => {});
-  }));
-
-  // Device switcher: jump to a platform, highlight the one in view
-  const sw = document.querySelector('.switch');
-  const thumb = sw.querySelector('.switch-thumb');
-  const tabs = [...sw.querySelectorAll('a')];
-  const sections = tabs.map(t => document.getElementById(t.dataset.target));
-  const setActive = id => {
-    tabs.forEach(t => {
-      const on = t.dataset.target === id;
-      t.classList.toggle('active', on);
-      t.setAttribute('aria-selected', String(on));
-      if (on) { thumb.style.width = t.offsetWidth + 'px'; thumb.style.transform = `translateX(${t.offsetLeft}px)`; }
+  // Device switch
+  const tabs = document.querySelectorAll('.switch [data-dev]');
+  const panels = document.querySelectorAll('[data-panel]');
+  tabs.forEach(t => t.addEventListener('click', () => {
+    tabs.forEach(x => x.setAttribute('aria-selected', x === t ? 'true' : 'false'));
+    panels.forEach(p => {
+      const on = p.dataset.panel === t.dataset.dev;
+      p.hidden = !on;
+      const v = p.querySelector('video');
+      if (!v) return;
+      if (on) { if (v.dataset.src && !v.src) v.src = v.dataset.src; if (!reduce) v.play().catch(() => {}); }
+      else v.pause();
     });
-    thumb.classList.toggle('on', !!id);
-  };
-  let current = null;
-  const spy = () => {
-    const line = innerHeight * 0.45;
-    let id = null;
-    sections.forEach(sec => { if (sec.getBoundingClientRect().top <= line) id = sec.id; });
-    const last = sections[sections.length - 1].getBoundingClientRect();
-    if (last.bottom < line * 0.5) id = null;
-    if (id !== current) { current = id; setActive(id); }
-  };
-  window.addEventListener('scroll', spy, { passive: true });
-  window.addEventListener('resize', () => setActive(current));
-  spy();
-  document.querySelectorAll('a[data-target]').forEach(a => a.addEventListener('click', e => {
-    const sec = document.getElementById(a.dataset.target);
-    if (!sec) return;
-    e.preventDefault();
-    sec.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-    history.replaceState(null, '', '#' + sec.id);
-    if (typeof gtag === 'function') gtag('event', 'pick_device', { device: sec.id });
+    if (typeof gtag === 'function') gtag('event', 'device_switch', { device: t.dataset.dev });
   }));
 
-  // Screenshot rails
-  document.querySelectorAll('.rail-wrap').forEach(wrap => {
-    const rail = wrap.querySelector('[data-rail]');
-    const [prev, next] = wrap.querySelectorAll('.rail-nav button');
-    const update = () => {
-      prev.disabled = rail.scrollLeft < 8;
-      next.disabled = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 8;
-    };
-    [prev, next].forEach(b => b.addEventListener('click', () =>
-      rail.scrollBy({ left: Number(b.dataset.dir) * rail.clientWidth * 0.8, behavior: 'smooth' })));
-    rail.addEventListener('scroll', update, { passive: true });
-    window.addEventListener('resize', update);
-    update();
-  });
+  // Hero videos only play while on screen
+  const vio = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target;
+    if (v.closest('[hidden]')) return;
+    if (e.isIntersecting && !reduce) v.play().catch(() => {}); else v.pause();
+  }), { threshold: 0.15 });
+  document.querySelectorAll('.stage video').forEach(v => vio.observe(v));
+  if (reduce) document.querySelectorAll('.stage video').forEach(v => { v.autoplay = false; v.pause(); });
 
-  // Lightbox (screenshots + full tour film)
-  const box = document.getElementById('lightbox');
-  const body = box.querySelector('.lightbox-body');
-  const open = node => {
-    body.replaceChildren(node);
-    box.classList.add('open');
-    document.body.style.overflow = 'hidden';
-    vids.forEach(v => v.pause());
-  };
-  const close = () => {
-    box.classList.remove('open');
-    document.body.style.overflow = '';
-    setTimeout(() => body.replaceChildren(), 250);
-  };
-  document.querySelectorAll('.shot, .tv-grid figure').forEach(el => el.addEventListener('click', () => {
-    const src = el.dataset.full || el.querySelector('img').src;
-    const img = new Image(); img.src = src; img.alt = el.querySelector('img').alt;
-    open(img);
-  }));
-  document.querySelectorAll('[data-film]').forEach(btn => btn.addEventListener('click', () => {
-    const v = document.createElement('video');
-    v.src = 'media/film.mp4'; v.poster = 'media/film-poster.jpg';
-    v.controls = true; v.autoplay = true; v.playsInline = true;
-    open(v);
+  // Scroll reveal fallback (browsers without scroll-driven animations)
+  if (!CSS.supports('animation-timeline: view()')) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal').forEach(el => { el.classList.add('js'); io.observe(el); });
+  }
+
+  // Film
+  const dlg = document.getElementById('film');
+  const fv = dlg.querySelector('video');
+  document.querySelectorAll('[data-film]').forEach(b => b.addEventListener('click', () => {
+    if (!fv.src) fv.src = 'media/film.mp4';
+    dlg.showModal(); fv.play().catch(() => {});
     if (typeof gtag === 'function') gtag('event', 'play_film');
   }));
-  box.addEventListener('click', e => { if (e.target === box || e.target.closest('.lightbox-close')) close(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && box.classList.contains('open')) close(); });
+  const closeFilm = () => { fv.pause(); dlg.close(); };
+  dlg.querySelector('.film-close').addEventListener('click', closeFilm);
+  dlg.addEventListener('click', e => { if (e.target === dlg) closeFilm(); });
+  dlg.addEventListener('close', () => fv.pause());
 })();
 </script>
 </body>
