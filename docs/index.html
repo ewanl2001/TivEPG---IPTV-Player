@@ -278,6 +278,10 @@
     .reveal.js{opacity:0;transform:translateY(40px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.js.in{opacity:1;transform:none}
     @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal.js{opacity:1;transform:none}html{scroll-behavior:auto}}
 
+    .try{margin-top:150px}.try-head{text-align:center}.try-head .sec{margin:0 auto 18px}.try-sub{max-width:680px;margin:0 auto;color:var(--mut)}
+    .try-box{margin:40px auto 0;max-width:1280px;width:100%;min-height:200px;border-radius:24px;overflow:hidden;background:#06080B;border:1px solid var(--line)}
+    .try-small{display:none;margin-top:14px;text-align:center;font-size:14px;color:var(--dim)}
+    @media (max-width:760px){.try{margin-top:110px}.try-small{display:block}.try-box{border-radius:14px}}
     @media (max-width:860px){.hide-sm{display:none}.nav nav{gap:10px}}
     @media (max-width:760px){.phone-float{display:none}.wrap{padding:0 20px}.story,.multi,.devices,.reviews,.faq,.final,#features{margin-top:110px}.glance{margin-top:90px}}
     @media (max-width:420px){.nav .pill-outline{padding:9px 12px}.nav .pill-solid{padding:10px 14px}}
@@ -293,6 +297,7 @@
       <span>TivEPG</span>
     </a>
     <nav aria-label="Main">
+      <a class="hide-sm" href="#try">Try it</a>
       <a class="hide-sm" href="#sports">Sports Hub</a>
       <a class="hide-sm" href="#guide">TV Guide</a>
       <a class="hide-sm" href="#devices">Apple TV</a>
@@ -361,6 +366,18 @@
   <div><b>0 spoilers</b><span>Goals wait for your picture</span></div>
   <div><b>4 devices</b><span>iPhone, iPad, Apple TV and Mac</span></div>
 </div></section>
+
+<section id="try" class="wrap try" aria-labelledby="try-h">
+  <div class="try-head">
+    <p class="kicker">TRY IT HERE</p>
+    <h2 id="try-h" class="sec">Have a go before you download.</h2>
+    <p class="try-sub">This is TivEPG on Apple TV, running in your browser. Browse the TV guide, open Channels, set a reminder, then find the live game in the Sports Hub and watch the goal go in. Click, or use your arrow keys and Enter like a Siri Remote.</p>
+  </div>
+  <div class="try-box" data-tivdemo>
+    <noscript><p class="try-sub">Turn on JavaScript to try the demo.</p></noscript>
+  </div>
+  <p class="try-small">Best on a bigger screen. Demo channels, teams and match are made up.</p>
+</section>
 
 <section id="sports" class="wrap story reveal">
   <div class="story-text">
@@ -581,6 +598,19 @@
       if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
     }), { rootMargin: '0px 0px -8% 0px' });
     document.querySelectorAll('.reveal').forEach(el => { el.classList.add('js'); io.observe(el); });
+  }
+
+  // Interactive demo: load its script when it nears the screen
+  const tryBox = document.querySelector('[data-tivdemo]');
+  if (tryBox) {
+    const go = () => {
+      const sc = document.createElement('script');
+      sc.src = '/try/demo.js?v=1';
+      sc.onload = () => window.TivDemo && window.TivDemo.start(tryBox);
+      document.body.appendChild(sc);
+    };
+    const tio = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { tio.disconnect(); go(); } }, { rootMargin: '600px 0px' });
+    tio.observe(tryBox);
   }
 
   // Film
