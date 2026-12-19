@@ -205,7 +205,16 @@
     return box;
   }
 
-  $("add-server-toggle").addEventListener("click", () => { $("add-server").hidden = !$("add-server").hidden; });
+  // The form sits right under the button; open it in view with the cursor in the first field,
+  // so the click always visibly does something (it used to open below the guide tools, off-screen).
+  function openAddServer() {
+    $("add-server").hidden = false;
+    $("add-server").scrollIntoView({ behavior: "smooth", block: "start" });
+    setTimeout(() => $("add-url").focus({ preventScroll: true }), 300);
+  }
+  $("add-server-toggle").addEventListener("click", () => {
+    if ($("add-server").hidden) openAddServer(); else $("add-server").hidden = true;
+  });
   $("add-cancel").addEventListener("click", () => { $("add-server").hidden = true; });
   $("add-kind").addEventListener("change", () => {
     const m3u = $("add-kind").value === "m3u";
@@ -218,7 +227,10 @@
       kind: $("add-kind").value, name: $("add-name").value, url: $("add-url").value,
       username: $("add-user").value, password: $("add-pass").value, epgURL: $("add-epg").value,
     };
-    toast("Checking the login on their device. This can take up to a minute…");
+    const m3u = fields.kind === "m3u";
+    if (!fields.url.trim()) { toast(m3u ? "Enter the playlist link." : "Enter the server address.", true); $("add-url").focus(); return; }
+    if (!m3u && (!fields.username.trim() || !fields.password.trim())) { toast("Enter the username and password.", true); return; }
+    toast(m3u ? "Adding it on their device…" : "Checking the login on their device. This can take up to a minute…");
     const r = await run("addServer", fields, $("add-save"));
     if (r.ok) {
       for (const id of ["add-name", "add-url", "add-user", "add-pass", "add-epg"]) $(id).value = "";

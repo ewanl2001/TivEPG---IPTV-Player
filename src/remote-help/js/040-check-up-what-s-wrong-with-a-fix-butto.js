@@ -15,8 +15,7 @@
     switch (fix.type) {
       case "addServer":
         showTab("playlists");
-        $("add-server").hidden = false;
-        $("add-server").scrollIntoView({ behavior: "smooth", block: "center" });
+        openAddServer();
         return;
       case "editServer":
         openEditors.add(fix.id);
