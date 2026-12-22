@@ -12,36 +12,51 @@
 </head>
 <body>
   <h1>Privacy Policy — TivEPG - IPTV Player</h1>
-  <p>Last Updated: November 9, 2026</p>
+  <p>Last Updated: December 22, 2026</p>
 
   <p>"TivEPG - IPTV Player" ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we handle and treat your data when you use our application.</p>
 
   <h2>Our fundamental privacy principle</h2>
-  <p>Your data is yours. We do not collect, store, or transmit any of your personal information to our servers. The application is designed to be a private client for your existing IPTV services, and all data remains on your device or is communicated directly between your device and your IPTV provider.</p>
+  <p>Your playlists, logins and viewing are yours. There are no TivEPG accounts, we show no ads, and we never sell your data or track you across other apps and websites. We do collect limited, anonymous information about how the app is used and what is bought in it, so we can fix and improve it. This page lists exactly what that is, and which other services the app connects to.</p>
 
   <h2>Data We Do Not Collect</h2>
   <p>To be clear, we do not collect any of the following:</p>
   <ul>
-    <li><strong>Personal Information:</strong> We do not collect your name, email address, phone number, location, or any other personally identifiable information.</li>
-    <li><strong>Analytics and Usage Data:</strong> We do not use any third-party analytics services and do not track how you use the app, which channels you watch, or what content you access.</li>
+    <li><strong>Personal Information:</strong> We do not collect your name, email address, phone number or precise location. If you email us, we see what you choose to send.</li>
+    <li><strong>What You Watch:</strong> We do not collect the names of the channels, programmes, movies or series you watch, or your playlist's address, name or login.</li>
+    <li><strong>Advertising Data:</strong> The app contains no advertising and does not use Apple's advertising identifier.</li>
     <li><strong>Crash Reports:</strong> The app does not contain third-party crash reporting tools. Any crash logs are managed by Apple's system and are only made available to us in an anonymized and aggregated form if you opt in to share them.</li>
+  </ul>
+
+  <h2>Anonymous Data We Collect</h2>
+  <ul>
+    <li><strong>App usage (TelemetryDeck):</strong> We use <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> to see which features are used. It receives events such as which tab was opened, that a playlist was added (its type and how many you have, never its address, name or login), that playback started (for example live TV or a movie, never the title), the sport of a match you play, and purchase steps. With these it receives your device model, system version, app version, language and region, whether you subscribe, and an identifier that is scrambled (hashed) before it leaves your device, so we cannot tell who you are.</li>
+    <li><strong>Purchases (RevenueCat):</strong> Apple handles your payment, and we never see your card details or Apple Account. We use <a href="https://www.revenuecat.com/privacy/">RevenueCat</a> to understand trials, subscriptions, renewals and refunds. It receives your TivEPG purchase history, basic device and app details, your country, a random customer number and the scrambled TelemetryDeck identifier.</li>
+    <li><strong>App Store notifications:</strong> Apple tells our server when a TivEPG purchase, renewal or refund happens. We keep the product, price, date, country and Apple's transaction number. This does not include your name or email address.</li>
+    <li><strong>Installs:</strong> The first time you open the app after installing it, it sends our server one message with the type of device, the app version and whether it is a new install or a reinstall. Our server adds the country. There is no identifier in it, and we do not store your IP address.</li>
   </ul>
 
   <h2>Data You Provide and How It Is Handled</h2>
   <p>The app requires you to provide information to function. This data is handled as follows:</p>
   <ul>
     <li><strong>IPTV Server Credentials:</strong> You may enter your IPTV server details, which can include a server name, URL, username, and password.</li>
-    <li><strong>Storage:</strong> This information is stored securely in a private, local database on your device only.</li>
+    <li><strong>Storage:</strong> This information is stored in the app's private database on your device. If you turn on iCloud Backup in the app, a copy is also kept in your own iCloud account, as described below.</li>
     <li><strong>Usage:</strong> These credentials are used exclusively to authenticate with your IPTV provider to fetch channel lists, EPG data, and stream content.</li>
-    <li><strong>Transmission:</strong> This data is sent directly to your IPTV provider's server for authentication and is never sent to our servers or any other third party. The only exception is Remote Help, described below, which you start yourself.</li>
+    <li><strong>Transmission:</strong> This data is sent directly to your IPTV provider's server for authentication and is never sent to our servers. Otherwise it leaves the app only when you choose: if you turn on iCloud Backup, start Remote Help, cast to a device, or open a stream in another app such as VLC or Infuse. When you cast or open a stream elsewhere, that device or app receives the stream's address, which can contain your login.</li>
   </ul>
+
+  <h2>iCloud Backup</h2>
+  <p>iCloud Backup is optional and off until you turn it on. It saves your playlists (including their logins), favorites, categories, recently played items and Sports Hub choices to your own iCloud account, so your other devices can use them. Apple stores this data under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>, and we cannot see it.</p>
 
   <h2>User-Generated Content and Preferences</h2>
   <p>This includes favorites, custom categories, channel ordering, and custom names or EPG mappings for channels.</p>
   <ul>
-    <li><strong>Storage:</strong> All such information is stored locally on your device only, either in the local database or in the app's standard user preferences.</li>
+    <li><strong>Storage:</strong> This information is stored on your device, and in your own iCloud account if you turn on iCloud Backup.</li>
     <li><strong>Usage:</strong> This data is used solely within the app to customize your user experience.</li>
   </ul>
+
+  <h2>Sports and Live Activities</h2>
+  <p>Fixtures, scores and tables come from our own servers, hosted by Cloudflare. On iPhone and iPad, showing match scores as Live Activities also needs our server to reach your device. For that we store a random installation number, the notification token Apple gives the app, and the matches being followed. The token is deleted 45 days after the app last refreshed it, and each match's details expire within about two days.</p>
 
   <h2>Remote Help</h2>
   <p>Remote Help lets someone you trust change the app's settings for you from tivepg.com/help. It only runs when you open it and stays on until you press Stop.</p>
@@ -62,17 +77,31 @@
   </ul>
 
   <h2>Data Security</h2>
-  <p>We take the security of your locally stored data seriously. The app stores your server credentials and cached data in its private, sandboxed container on your device, which is protected by the operating system's security features.</p>
-  <p>You have full control over your data and can delete it at any time using the "Reset All Data" option within the app's settings. This action will permanently remove all stored server details, cached channels, EPG data, and preferences from your device.</p>
+  <p>The app stores your server credentials and cached data in its private, sandboxed container on your device, which is protected by the operating system's security features.</p>
+  <p>You can remove a playlist at any time in the app's settings, and deleting the app deletes the data it stored on that device. Data saved by iCloud Backup stays in your iCloud account until you delete it there.</p>
 
   <h2>Third-Party Services</h2>
-  <p>The app utilizes the VLCKit library for media playback. VLCKit is an open-source framework developed by the VideoLAN organization. Its privacy policy is available on the VideoLAN website. We do not use other third-party services for analytics, advertising, or data collection by default.</p>
+  <p>As well as TelemetryDeck and RevenueCat, the app connects to these services when you use the features that need them. Like any internet service, they can see your IP address, and their own privacy policies apply.</p>
+  <ul>
+    <li><strong>Movie and series details:</strong> To find artwork, descriptions and related titles, the app sends the title or its public ID to Stremio's Cinemeta and Metahub services and to Trakt.</li>
+    <li><strong><a href="https://trakt.tv/privacy">Trakt</a>:</strong> If you connect a Trakt account, the app sends what you watch and your watchlist changes to that account. You can disconnect it in settings.</li>
+    <li><strong>YouTube:</strong> Match highlights play in YouTube's player, under YouTube's <a href="https://www.youtube.com/t/terms">Terms of Service</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+    <li><strong>Google Cast:</strong> On iPhone and iPad, casting uses Google's software to find and control your Cast devices, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+    <li><strong>Cloudflare:</strong> Our servers run on Cloudflare, which processes your IP address to deliver each request.</li>
+  </ul>
+  <p>Playback uses open-source media players, including VLCKit, that run on your device.</p>
+
+  <h2>Our Website</h2>
+  <p>Some pages on tivepg.com use Google Analytics to count visits and clicks through to the App Store. It uses cookies and is separate from the app. The Remote Help page does not use it.</p>
+
+  <h2>Your Choices</h2>
+  <p>You can ask us what we hold, ask us to delete it, or object to our use of it by emailing the address below. Because most of it is anonymous, we may not be able to tell which records are yours. If you are in the UK or EU, you can also complain to your data protection authority.</p>
 
   <h2>Children's Privacy</h2>
   <p>We do not knowingly collect any personal information from children under the age of 13. If you believe we have inadvertently collected such information, please contact us so we can promptly delete it.</p>
 
   <h2>Changes to This Privacy Policy</h2>
-  <p>We may update this Privacy Policy from time to time. We will notify you of changes by posting the new Privacy Policy within the app and on our App Store page. You are advised to review this Privacy Policy periodically for any changes.</p>
+  <p>We may update this Privacy Policy from time to time. We will post any new version on this page, which is linked from the app and our App Store page. You are advised to review this Privacy Policy periodically for any changes.</p>
 
   <h2>Contact Us</h2>
   <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:tivepgapp@yahoo.com">tivepgapp@yahoo.com</a>.</p>
