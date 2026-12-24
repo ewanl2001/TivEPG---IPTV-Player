@@ -116,7 +116,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="/css/home.css?v=10" />
+  <link rel="stylesheet" href="/css/home.css?v=11" />
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -131,7 +131,6 @@
       <a href="#hub">Sports Hub</a>
       <a href="#guide">TV Guide</a>
       <a href="#devices">Apple TV</a>
-      <a href="#try">Try it</a>
       <a href="#faq">FAQ</a>
       <a href="/help/">TivEPG Remote</a>
     </nav>
@@ -176,7 +175,18 @@
     <h2 class="shout">Every fixture. <br />Every score. <em>Live.</em></h2>
     <p class="say">Your Sports Hub. Fixtures, results and live tables for every competition you follow.</p>
   </div>
-  <div class="screen tv" data-d="tv"><img src="/media/feature/hub-split-tv-1800.webp" srcset="/media/feature/hub-split-tv-900.webp 900w, /media/feature/hub-split-tv-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="TivEPG Sports Hub on Apple TV with Premier League fixtures beside the live table" width="1800" height="1012" loading="lazy" /></div>
+  <div class="views" data-d="tv">
+    <div class="view-tabs" role="group" aria-label="Choose a competition">
+      <button type="button" aria-current="true">Premier League</button>
+      <button type="button">NHL</button>
+      <button type="button" aria-label="Champions League">UCL</button>
+    </div>
+    <ul class="view-track" tabindex="0" aria-label="Sports Hub competitions">
+      <li class="screen land"><img src="/media/feature/hub-split-tv-1800.webp" srcset="/media/feature/hub-split-tv-900.webp 900w, /media/feature/hub-split-tv-1800.webp 1800w" sizes="(max-width: 760px) 92vw, 1140px" alt="TivEPG Sports Hub on Apple TV with Premier League fixtures beside the live table" width="1800" height="1012" loading="lazy" /></li>
+      <li class="screen land"><img src="/media/feature/hub-nhl-tv-1800.webp" srcset="/media/feature/hub-nhl-tv-900.webp 900w, /media/feature/hub-nhl-tv-1800.webp 1800w" sizes="(max-width: 760px) 92vw, 1140px" alt="TivEPG Sports Hub on Apple TV with the NHL schedule beside the Eastern Conference standings" width="1800" height="1012" loading="lazy" /></li>
+      <li class="screen land"><img src="/media/feature/hub-ucl-tv-1800.webp" srcset="/media/feature/hub-ucl-tv-900.webp 900w, /media/feature/hub-ucl-tv-1800.webp 1800w" sizes="(max-width: 760px) 92vw, 1140px" alt="TivEPG Sports Hub on Apple TV with Champions League fixtures beside the league phase table" width="1800" height="1012" loading="lazy" /></li>
+    </ul>
+  </div>
   <div class="screen pad" data-d="ipad"><img src="/media/feature/hub-pad-1800.webp" srcset="/media/feature/hub-pad-900.webp 900w, /media/feature/hub-pad-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="TivEPG Sports Hub on iPad showing Premier League fixtures and the live table" width="1800" height="1175" loading="lazy" /></div>
   <div class="screen phone" data-d="iphone"><img src="/media/feature/hub-phone.webp" alt="TivEPG Sports Hub on iPhone showing Premier League fixtures" width="780" height="1520" loading="lazy" /></div>
 </section>
@@ -276,7 +286,17 @@
   <p class="also wrap">Also: Xtream Codes &amp; M3U · Catch-up · AirPlay &amp; Google Cast · Trakt · Movies &amp; series · <a href="/sportshub">Everything in the Sports Hub</a></p>
 </section>
 
-<section id="try" class="wrap try" aria-labelledby="try-h">
+<section id="recording" class="rec" aria-labelledby="rec-h">
+  <div class="wrap">
+    <p class="rec-tag"><i aria-hidden="true"></i>Coming soon</p>
+    <h2 id="rec-h" class="shout">Record it. <br /><em>Watch it later.</em></h2>
+    <p class="say">Recording is the next big feature in TivEPG. Set it from the guide and it records with the app closed. Start watching before it&rsquo;s even finished, on iPhone, iPad or Apple TV.</p>
+    <p class="rec-note">Records to your own computer, or to a server you rent. 1TB can cost as little as $3 a month.</p>
+  </div>
+</section>
+
+<!-- Hidden for now, kept so it can come back: remove "hidden" and put the Try it link back in the menus -->
+<section id="try" hidden class="wrap try" aria-labelledby="try-h">
   <div class="try-head">
     <h2 id="try-h" class="sec">Have a go before you download.</h2>
     <p class="try-sub">This is TivEPG on Apple TV, running in your browser. Browse the TV guide, open Channels, set a reminder, then find the live game in the Sports Hub and watch the goal go in. Click, or use your arrow keys and Enter like a Siri Remote.</p>
