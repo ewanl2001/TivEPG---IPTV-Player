@@ -12,6 +12,7 @@ Clean URLs: link pages without `.html` (`/iphone-iptv-app`, not `/iphone-iptv-ap
 | 9 guide pages (iPhone, iPad, Apple TV, TiviMate, M3U, Xtream, EPG, best players, how to watch) | `<name>.html` | `css/home.css` + `css/page.css` | `js/page.js` |
 | Sports Hub page | `sportshub.html` | `css/home.css` + `css/page.css` | `js/page.js` |
 | Privacy / Terms / Support | `privacy.html`, `terms.html`, `support.html` | `css/home.css` + `css/page.css` | `js/page.js` |
+| Page not found | `404.html` (noindex) | `css/home.css` + `css/page.css` | `js/page.js` |
 | TivEPG Remote | `help/index.html` | `help/remote-help.css` (GENERATED) | `js/page.js` (header only) + `help/remote-help.js` (GENERATED) |
 | Try it demo (homepage `#try`) | loaded by `js/home.js` | inside the script | `try/demo.js` (GENERATED) |
 
@@ -42,5 +43,9 @@ After changing a CSS/JS file, bump its `?v=` where it's linked: `css/home.css` i
 Launch config `site-preview` (app repo `.claude/launch.json`) serves `docs/` on :8788.
 
 ## Rules
+- "18 sports" and "90+ leagues" (homepage `#hub`) were counted from the app repo's workers on 24 Dec 2026: 79 enabled in `thesportsdb-worker.js` `STANDARD_LEAGUES` plus 13 more in `fixtures-api-worker.js`. Recount before changing them.
+- Never say TivEPG is free, or show prices or trial wording for it, in copy, titles or JSON-LD (it needs a subscription). Say "Download now". `terms.html` keeps its subscription wording.
+- App Store links use `apps.apple.com/app/...` with no country, so each visitor gets their own store.
+- Reviews are quoted word for word with name and country. The 5.0 rating is the UK store only, always label it.
 - No em dashes in copy (plain hyphen or a middle dot).
 - Remote relay URL `wss://remote-help.ewan-laww.workers.dev/ws` is hard-coded in the app, the page JS and its CSP: keep in sync.
