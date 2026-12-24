@@ -4,6 +4,7 @@ body:has(#screen-join:not([hidden])) .rh-nav,
 body:has(#screen-ended:not([hidden])) .rh-nav { display: block; }
 .rh-nav-in { max-width: 1200px; margin: 0 auto; padding: 0 24px; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .rh-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--text); }
+.rh-brand .epg { color: #FF4A5E; margin-left: -10px; }
 .rh-brand img { width: 28px; height: 28px; border-radius: 8px; }
 .rh-links { list-style: none; display: flex; align-items: center; gap: 26px; font-size: 15px; }
 .rh-links a { color: var(--text-2); transition: color .2s var(--ease); }

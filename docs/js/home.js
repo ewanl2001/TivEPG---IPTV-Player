@@ -60,7 +60,7 @@
   const dlg = document.getElementById('film');
   const fv = dlg.querySelector('video');
   document.querySelectorAll('[data-film]').forEach(b => b.addEventListener('click', () => {
-    if (!fv.src) fv.src = 'media/film.mp4';
+    if (!fv.src) fv.src = 'media/film.mp4?v=2';
     dlg.showModal(); fv.play().catch(() => {});
     if (typeof gtag === 'function') gtag('event', 'play_film');
   }));

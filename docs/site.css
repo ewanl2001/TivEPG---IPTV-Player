@@ -71,6 +71,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .nav .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; letter-spacing: -0.01em; }
+.brand .epg { color: #FF4A5E; margin-left: -10px; }
 .brand img { width: 30px; height: 30px; border-radius: 8px; }
 .nav-links { display: flex; align-items: center; gap: 30px; list-style: none; font-size: 15px; color: var(--text-2); }
 .nav-links a:hover { color: var(--text); }
