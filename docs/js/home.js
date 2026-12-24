@@ -1,4 +1,4 @@
-/* tivepg.com homepage: phone menu, screens that slide in, SportsHub Live views, feature gallery, Try it demo loader, film dialog. */
+/* tivepg.com homepage: phone menu, screens that slide in, device picker, SportsHub Live views, feature gallery, Try it demo loader, film dialog. */
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -25,22 +25,32 @@
   // The big screens slide in once, the first time you reach them
   if (!reduce) {
     const show = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) { e.target.parentElement.classList.add('in'); show.unobserve(e.target); }
+      if (e.isIntersecting) { e.target.classList.add('in'); show.unobserve(e.target); }
     }), { rootMargin: '0px 0px -22% 0px' });
-    document.querySelectorAll('.stagey:not(.hero) > .screen').forEach(s => { s.parentElement.classList.add('slide-in'); show.observe(s); });
+    document.querySelectorAll('.stagey:not(.hero) > .screen').forEach(s => { s.classList.add('slide-in'); show.observe(s); });
   }
 
+  // Device picker: every screen on the page follows it
+  const picks = [...document.querySelectorAll('[data-pick]')];
+  picks.forEach(b => b.addEventListener('click', () => {
+    root.dataset.device = b.dataset.pick;
+    root.classList.add('switched');
+    picks.forEach(p => p.setAttribute('aria-pressed', p === b));
+  }));
+
   // SportsHub Live views: native swipe, tabs follow along
-  const track = document.querySelector('.view-track');
-  const views = [...track.children];
-  const tabs = [...document.querySelectorAll('.view-tabs button')];
-  const leftOf = v => v.offsetLeft - (track.clientWidth - v.offsetWidth) / 2;
-  tabs.forEach((t, i) => t.addEventListener('click', () => track.scrollTo({ left: leftOf(views[i]), behavior: reduce ? 'instant' : 'smooth' })));
-  track.addEventListener('scroll', () => {
-    const near = views.map(v => Math.abs(leftOf(v) - track.scrollLeft));
-    const at = near.indexOf(Math.min(...near));
-    tabs.forEach((t, i) => i === at ? t.setAttribute('aria-current', 'true') : t.removeAttribute('aria-current'));
-  }, { passive: true });
+  document.querySelectorAll('.views').forEach(box => {
+    const track = box.querySelector('.view-track');
+    const views = [...track.children];
+    const tabs = [...box.querySelectorAll('.view-tabs button')];
+    const leftOf = v => v.offsetLeft - (track.clientWidth - v.offsetWidth) / 2;
+    tabs.forEach((t, i) => t.addEventListener('click', () => track.scrollTo({ left: leftOf(views[i]), behavior: reduce ? 'instant' : 'smooth' })));
+    track.addEventListener('scroll', () => {
+      const near = views.map(v => Math.abs(leftOf(v) - track.scrollLeft));
+      const at = near.indexOf(Math.min(...near));
+      tabs.forEach((t, i) => i === at ? t.setAttribute('aria-current', 'true') : t.removeAttribute('aria-current'));
+    }, { passive: true });
+  });
 
   // Feature gallery arrows
   const rail = document.querySelector('[data-rail]');

@@ -26,8 +26,7 @@
 
   <link rel="icon" type="image/png" href="favicon.png?v=2" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
-  <link rel="preload" as="image" type="image/webp" href="/media/feature/hub-phone.webp" media="(max-width: 760px)" fetchpriority="high" />
-  <link rel="preload" as="image" type="image/webp" href="/media/feature/hub-pad.webp" media="(min-width: 760.1px)" fetchpriority="high" />
+  <link rel="preload" as="image" type="image/webp" href="/media/feature/hub-tv-1800.webp" imagesrcset="/media/feature/hub-tv-900.webp 900w, /media/feature/hub-tv-1800.webp 1800w" imagesizes="(max-width: 760px) 95vw, 1060px" fetchpriority="high" />
   <link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-condensed-800.woff2" crossorigin />
 
   <!-- Google tag (gtag.js) -->
@@ -120,7 +119,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/home.css?v=7" />
+  <link rel="stylesheet" href="/css/home.css?v=8" />
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -163,11 +162,15 @@
           <span>Free to download · No account needed</span>
         </div>
     </div>
+    <div class="picker" role="group" aria-label="See TivEPG on">
+      <button type="button" data-pick="tv" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2.5" y="4.5" width="19" height="12.5" rx="2"/><path d="M8 20.5h8"/></svg>Apple TV</button>
+      <button type="button" data-pick="ipad" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4.5" y="2.5" width="15" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>iPad</button>
+      <button type="button" data-pick="iphone" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M11 5h2"/></svg>iPhone</button>
+    </div>
   </div>
-  <div class="screen"><picture>
-      <source media="(max-width: 760px)" srcset="/media/feature/hub-phone.webp" width="780" height="1520" type="image/webp" />
-      <img src="/media/feature/hub-pad.webp" alt="TivEPG Sports Hub showing Premier League fixtures and the live table" width="1800" height="1175" fetchpriority="high" />
-    </picture></div>
+  <div class="screen tv" data-d="tv"><img src="/media/feature/hub-tv-1800.webp" srcset="/media/feature/hub-tv-900.webp 900w, /media/feature/hub-tv-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="TivEPG Sports Hub on Apple TV with live scores from Serie A, Ligue 1 and La Liga" width="1800" height="852" fetchpriority="high" /></div>
+  <div class="screen pad" data-d="ipad"><img src="/media/feature/hub-pad-1800.webp" srcset="/media/feature/hub-pad-900.webp 900w, /media/feature/hub-pad-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="TivEPG Sports Hub on iPad showing Premier League fixtures and the live table" width="1800" height="1175" loading="lazy" /></div>
+  <div class="screen phone" data-d="iphone"><img src="/media/feature/hub-phone.webp" alt="TivEPG Sports Hub on iPhone showing Premier League fixtures" width="780" height="1520" loading="lazy" /></div>
 </section>
 
 <section id="guide" class="stagey dark">
@@ -175,10 +178,9 @@
     <h2 class="shout">Your TV guide, <br /><em>done properly.</em></h2>
     <p class="say">A guide that feels like TV. Browse with the picture still playing. Catch up on what you missed, set reminders, and keep your favourites one press away.</p>
   </div>
-  <div class="screen"><picture>
-      <source media="(max-width: 760px)" srcset="/media/feature/guide-phone.webp?v=5" width="780" height="1543" type="image/webp" />
-      <img src="/media/feature/guide-pad.webp" alt="TivEPG TV guide with the channel still playing while you browse" width="1800" height="1175" loading="lazy" />
-    </picture></div>
+  <div class="screen tv" data-d="tv"><img src="/media/feature/guide-tv-1800.webp" srcset="/media/feature/guide-tv-900.webp 900w, /media/feature/guide-tv-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="TivEPG TV guide on Apple TV with the channel still playing while you browse" width="1800" height="830" loading="lazy" /></div>
+  <div class="screen pad" data-d="ipad"><img src="/media/feature/guide-pad-1800.webp" srcset="/media/feature/guide-pad-900.webp 900w, /media/feature/guide-pad-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="TivEPG TV guide on iPad with the channel still playing" width="1800" height="1175" loading="lazy" /></div>
+  <div class="screen phone" data-d="iphone"><img src="/media/feature/guide-phone.webp?v=5" alt="TivEPG TV guide on iPhone with the channel still playing" width="780" height="1543" loading="lazy" /></div>
 </section>
 
 <section id="sports" class="stagey orange">
@@ -186,10 +188,9 @@
     <h2 class="shout">Tap a game. <br /><em>We find the channel.</em></h2>
     <p class="say">Pick any fixture and TivEPG searches your whole playlist and guide for the channels showing it, official broadcasters first. Football, cricket, F1, NFL, NBA and more.</p>
   </div>
-  <div class="screen"><picture>
-      <source media="(max-width: 760px)" srcset="/media/feature/match-phone.webp?v=5" width="780" height="1587" type="image/webp" />
-      <img src="/media/feature/match-pad.webp" alt="A Chelsea v Manchester United match page listing the channels showing it" width="1800" height="1175" loading="lazy" />
-    </picture></div>
+  <div class="screen tv" data-d="tv"><img src="/media/feature/match-tv-1800.webp" srcset="/media/feature/match-tv-900.webp 900w, /media/feature/match-tv-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="Chelsea v Manchester United on Apple TV with the channels showing it and both line-ups" width="1800" height="852" loading="lazy" /></div>
+  <div class="screen pad" data-d="ipad"><img src="/media/feature/match-pad-1800.webp" srcset="/media/feature/match-pad-900.webp 900w, /media/feature/match-pad-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="Chelsea v Manchester United on iPad with the channels showing it" width="1800" height="1175" loading="lazy" /></div>
+  <div class="screen phone" data-d="iphone"><img src="/media/feature/match-phone.webp?v=5" alt="Chelsea v Manchester United on iPhone with the channels showing it" width="780" height="1587" loading="lazy" /></div>
 </section>
 
 <section id="sportshub-live" class="stagey blue">
@@ -198,30 +199,40 @@
     <h2 class="shout">Watch the game. <br /><em>Follow every score.</em></h2>
     <p class="say">Keep the game playing while live scores, stats, line-ups and tables wrap around the picture. It&rsquo;s all in step with your stream, so no score gives a goal away before you see it.</p>
   </div>
-  <div class="views" data-views>
+  <div class="views" data-d="tv">
+    <div class="view-tabs" role="group" aria-label="Choose a view">
+      <button type="button" aria-current="true">Scores</button>
+      <button type="button">Goals</button>
+      <button type="button">Replay</button>
+    </div>
+    <ul class="view-track" tabindex="0" aria-label="SportsHub Live views">
+      <li class="screen land"><img src="/media/feature/live-tv-scores-1400.webp" srcset="/media/feature/live-tv-scores-900.webp 900w, /media/feature/live-tv-scores-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 1140px" alt="SportsHub Live on Apple TV with the latest scores and a live ticker around the game" width="1400" height="788" loading="lazy" /></li>
+      <li class="screen land"><img src="/media/feature/live-tv-goals-1400.webp" srcset="/media/feature/live-tv-goals-900.webp 900w, /media/feature/live-tv-goals-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 1140px" alt="SportsHub Live on Apple TV listing the latest goals to replay" width="1400" height="788" loading="lazy" /></li>
+      <li class="screen land"><img src="/media/feature/live-tv-replay-1400.webp" srcset="/media/feature/live-tv-replay-900.webp 900w, /media/feature/live-tv-replay-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 1140px" alt="A goal replay on Apple TV with the live game still playing in the corner" width="1400" height="788" loading="lazy" /></li>
+    </ul>
+  </div>
+  <div class="views" data-d="ipad">
     <div class="view-tabs" role="group" aria-label="Choose a view">
       <button type="button" aria-current="true">Scores</button>
       <button type="button">Stats</button>
       <button type="button">Line-ups</button>
-      <button type="button">Replays</button>
     </div>
     <ul class="view-track" tabindex="0" aria-label="SportsHub Live views">
-      <li class="screen land"><picture>
-        <source media="(max-width: 760px)" srcset="/media/feature/live-scores-phone.webp" width="1000" height="561" type="image/webp" />
-        <img src="/media/feature/live-scores.webp" alt="SportsHub Live with the latest scores, a live ticker and a live league table around the game" width="1400" height="786" loading="lazy" />
-      </picture></li>
-      <li class="screen land"><picture>
-        <source media="(max-width: 760px)" srcset="/media/feature/live-stats-phone.webp" width="1000" height="561" type="image/webp" />
-        <img src="/media/feature/live-stats.webp" alt="SportsHub Live with match stats, the score and a match timeline beside the game" width="1400" height="786" loading="lazy" />
-      </picture></li>
-      <li class="screen land"><picture>
-        <source media="(max-width: 760px)" srcset="/media/feature/live-lineups-phone.webp" width="1000" height="561" type="image/webp" />
-        <img src="/media/feature/live-lineups.webp" alt="SportsHub Live with both line-ups shown on a pitch beside the game" width="1400" height="786" loading="lazy" />
-      </picture></li>
-      <li class="screen land"><picture>
-        <source media="(max-width: 760px)" srcset="/media/feature/live-replays-phone.webp" width="1000" height="561" type="image/webp" />
-        <img src="/media/feature/live-replays.webp" alt="SportsHub Live listing the latest goals to replay beside the game" width="1400" height="786" loading="lazy" />
-      </picture></li>
+      <li class="screen land"><img src="/media/feature/live-pad-scores-1400.webp" srcset="/media/feature/live-pad-scores-900.webp 900w, /media/feature/live-pad-scores-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 1140px" alt="SportsHub Live on iPad with the latest scores, a live ticker and a live table" width="1400" height="786" loading="lazy" /></li>
+      <li class="screen land"><img src="/media/feature/live-pad-stats-1400.webp" srcset="/media/feature/live-pad-stats-900.webp 900w, /media/feature/live-pad-stats-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 1140px" alt="SportsHub Live on iPad with match stats and a match timeline" width="1400" height="786" loading="lazy" /></li>
+      <li class="screen land"><img src="/media/feature/live-pad-lineups-1400.webp" srcset="/media/feature/live-pad-lineups-900.webp 900w, /media/feature/live-pad-lineups-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 1140px" alt="SportsHub Live on iPad with both line-ups on a pitch" width="1400" height="786" loading="lazy" /></li>
+    </ul>
+  </div>
+  <div class="views" data-d="iphone">
+    <div class="view-tabs" role="group" aria-label="Choose a view">
+      <button type="button" aria-current="true">Scores</button>
+      <button type="button">Today</button>
+      <button type="button">Cricket</button>
+    </div>
+    <ul class="view-track" tabindex="0" aria-label="SportsHub Live views">
+      <li class="screen land"><img src="/media/feature/live-phone-scores-1400.webp" srcset="/media/feature/live-phone-scores-900.webp 900w, /media/feature/live-phone-scores-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 1140px" alt="SportsHub Live on iPhone with the latest scores, a live ticker and a league table" width="1400" height="696" loading="lazy" /></li>
+      <li class="screen land"><img src="/media/feature/live-phone-today-1400.webp" srcset="/media/feature/live-phone-today-900.webp 900w, /media/feature/live-phone-today-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 1140px" alt="SportsHub Live on iPhone with today&rsquo;s fixtures beside the game" width="1400" height="696" loading="lazy" /></li>
+      <li class="screen land"><img src="/media/feature/live-phone-cricket-1400.webp" srcset="/media/feature/live-phone-cricket-900.webp 900w, /media/feature/live-phone-cricket-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 1140px" alt="SportsHub Live on iPhone with a full cricket scorecard" width="1400" height="696" loading="lazy" /></li>
     </ul>
   </div>
 </section>
@@ -364,6 +375,6 @@
   <video controls playsinline preload="none" poster="media/film-poster.jpg" width="1280" height="720"></video>
 </dialog>
 
-<script src="/js/home.js?v=7" defer></script>
+<script src="/js/home.js?v=8" defer></script>
 </body>
 </html>
