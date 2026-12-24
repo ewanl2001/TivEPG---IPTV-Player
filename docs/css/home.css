@@ -62,7 +62,7 @@ h1,h2,h3,p,figure,blockquote{margin:0}
 .orange .appstore{background:#0C0A09;color:#fff;box-shadow:none}.orange .appstore:hover{color:#fff}
 .lede{max-width:640px;font-size:clamp(17px,1.6vw,20px);color:var(--mut)}
 /* screens slide in the first time they are reached (home.js adds .slide-in, then .in) */
-#hub .slide-in{transform:translateX(70%)}#sports .slide-in{transform:translateX(-70%)}
+#hub .slide-in{transform:translateX(70%)}#guide .slide-in{transform:translateX(-70%)}
 .stagey .slide-in{transition:transform 1.1s cubic-bezier(.16,1,.3,1)}.stagey .slide-in.in,.switched .stagey .slide-in{transform:none!important}
 .appstore{display:inline-flex;align-items:center;gap:12px;background:var(--fg);color:var(--ink);padding:14px 26px 14px 22px;border-radius:14px;min-height:56px;box-shadow:0 10px 40px rgba(79,209,224,.25);transition:transform .2s,box-shadow .2s}
 .appstore:hover{color:var(--ink);transform:translateY(-2px);box-shadow:0 16px 50px rgba(79,209,224,.35)}
@@ -112,8 +112,6 @@ h1,h2,h3,p,figure,blockquote{margin:0}
 
 /* devices */
 .devs{padding-top:170px!important}.devs .lede{margin-top:18px}
-.dev-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:44px}
-.dev-grid h3{font:700 24px/1.2 var(--disp);letter-spacing:-.02em;color:#fff;margin-bottom:8px}.dev-grid p{font-size:16px;line-height:1.5;color:var(--mut)}
 
 /* reviews */
 .reviews{padding-top:170px}
@@ -172,7 +170,6 @@ h1,h2,h3,p,figure,blockquote{margin:0}
 .sec{font-size:clamp(36px,10.4vw,60px)}
 .gallery{padding-top:100px}.reviews,.devs{padding-top:120px!important}.faq{padding:120px 20px 0}.gal-btns{display:none}
 .rail{gap:12px;margin-top:28px;padding:0 20px;scroll-padding-left:20px}.gcard{width:min(82vw,360px);height:510px}.gtext{padding:26px 24px 0}.gshot{padding:26px 24px 0}.code span{height:54px;font-size:26px}
-.dev-grid{grid-template-columns:1fr 1fr;gap:32px 22px}
 .rev-grid{display:flex;gap:12px;padding:0 20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;scrollbar-width:none}.rev-grid figure{flex:none;width:min(80vw,350px);scroll-snap-align:start;padding:26px}.rev-head{margin-bottom:28px!important}
 .final{margin-top:120px;padding:90px 20px 100px}}
 @media (max-width:760px){
@@ -185,23 +182,27 @@ h1,h2,h3,p,figure,blockquote{margin:0}
 .picker{margin-top:28px}.picker button{padding:0 clamp(10px,3.9vw,18px);gap:6px;font-size:15px}.picker svg{width:19px;height:19px}
 .blue{padding-bottom:76px}.view-track{--w:calc(100vw - 36px);gap:8px;margin-top:20px}.view-tabs{margin-top:28px}.view-tabs button{padding:0 clamp(10px,3.8vw,18px);font-size:15px}.screen.land{padding:5px;border-radius:19px}.screen.land img{border-radius:14px}[data-d=tv] .screen.land{border-radius:13px}[data-d=tv] .screen.land img{border-radius:8px}[data-d=iphone] .screen.land{border-radius:26px}[data-d=iphone] .screen.land img{border-radius:21px}
 #sportshub-live .shout{font-size:clamp(34px,10.9vw,88px)}
-.dev-grid{grid-template-columns:1fr;gap:26px}}
+}
 @media (max-width:360px){.picker svg{display:none}}
 /* Sports Hub on Apple TV: swipe between competitions */
 #hub .views{padding-bottom:110px}#hub .screen.land{box-shadow:0 0 0 1.5px #4A545C}#hub .view-tabs button{color:#C3CCD2;white-space:nowrap}#hub .view-tabs [aria-current=true]{color:#07090B}
 @media (max-width:760px){#hub .views{padding-bottom:76px}}@media (max-width:360px){#hub .view-tabs button{padding:0 9px;font-size:14px}}
 #try[hidden]{display:none!important}
-/* Coming soon: recording */
-.rec{margin-top:150px;padding:130px 0 140px;text-align:center;background:radial-gradient(90% 90% at 50% 0,#FF4A5E,#E0243D 55%,#A80F26);color:#fff}.rec .shout em{color:#1A0207}.rec .say{color:#fff}
-.rec-tag{display:inline-flex;align-items:center;gap:12px;margin-bottom:26px;padding:12px 22px;border-radius:999px;background:#1A0207;font:600 18px/1.2 Inter,sans-serif}
-.rec-tag i{width:14px;height:14px;border-radius:50%;background:#FF4A5E;animation:rec 1.6s ease-in-out infinite}@keyframes rec{50%{opacity:.25}}
-.rec-note{margin-top:18px;font-size:16px;line-height:1.45;color:#fff}
-@media (max-width:760px){.rec{margin-top:96px;padding:84px 0 92px}.rec-tag{margin-bottom:20px;font-size:16px}.rec-note{padding:0 12px}}@media (prefers-reduced-motion:reduce){.rec-tag i{animation:none}}
+/* Hero on Apple TV: the match on the TV, its channel list on the phone beside it */
+.byo{margin-top:12px;font-size:16px;font-weight:500}
+[data-device=tv] .duo[data-d=tv],html:not([data-device]) .duo[data-d=tv]{display:flex}
+.duo{align-items:flex-end;justify-content:center;gap:28px;width:min(1140px,90vw);margin:36px auto 0}
+.hero .duo .screen{margin:0}.duo .screen.tv{flex:1;min-width:0;width:auto}.duo .screen.phone{flex:none;width:25%;padding:7px 7px 0;border-radius:42px 42px 0 0}.duo .screen.phone img{border-radius:35px 35px 0 0}
+@media (max-width:760px){.byo{font-size:15px}.duo{width:auto;margin-top:28px}.duo .screen.phone{display:none}}
+/* Spoiler-free scores */
+.sync-sec .shout{max-width:1000px;margin:0 auto}.sync-sec .shout em{display:block}.sync-sec .sync{max-width:720px;margin:56px auto 0;gap:16px;font-size:18px;text-align:left}.sync-sec .sync div{padding:26px 30px;border-radius:26px}.sync-sec .sync b{margin-top:4px;font-size:30px}.sync-sec .sync i{font-size:18px}
+@media (max-width:760px){.sync-sec .shout{font-size:clamp(44px,14vw,100px)}.sync-sec .sync{margin-top:34px;gap:10px;font-size:15px}.sync-sec .sync div{padding:18px;border-radius:20px}.sync-sec .sync b{font-size:20px}.sync-sec .sync i{display:block;margin:2px 0 0;font-size:15px}}
+/* Coming soon tag on the recording card */
+.rec-tag{align-self:center;display:inline-flex;align-items:center;gap:12px;padding:14px 24px;border-radius:999px;background:#E0243D;color:#fff;font:600 18px/1.2 Inter,sans-serif}
+.rec-tag i{width:14px;height:14px;border-radius:50%;background:#fff;animation:rec 1.6s ease-in-out infinite}@keyframes rec{50%{opacity:.25}}
 /* Reviews: three, then four */
 @media (min-width:761px){.rev-grid{grid-template-columns:repeat(12,1fr)}.rev-grid figure{grid-column:span 4}.rev-grid figure:nth-child(n+4){grid-column:span 3;padding:26px}.rev-grid figure:nth-child(n+4) blockquote{font-size:20px}}
 @media (min-width:761px) and (max-width:1000px){.rev-grid{grid-template-columns:repeat(2,1fr)}.rev-grid figure,.rev-grid figure:nth-child(n+4){grid-column:auto}.rev-grid figure:last-child{grid-column:1/-1}}
-.dev-grid img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:50% 0;border-radius:16px;margin-bottom:20px;box-shadow:0 0 0 1px #2A3238}
-.dev-grid div:nth-child(2) img{object-position:50% 100%}
 /* Sports Hub: how much it covers */
 #hub .views{padding-bottom:0}#hub{padding-bottom:110px}#hub>.screen{margin-bottom:0}
 .hub-all{margin-top:56px!important;text-align:center}.hub-all p{text-wrap:balance;font:600 26px/1.35 var(--disp);letter-spacing:-.015em;color:#C3CCD2}.hub-all b{color:#fff}

@@ -115,7 +115,8 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="/css/home.css?v=12" />
+  <script>if(matchMedia("(max-width:760px)").matches)document.documentElement.dataset.device="iphone"</script>
+  <link rel="stylesheet" href="/css/home.css?v=13" />
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -142,11 +143,12 @@
 
 <main id="main">
 
-<section id="guide" class="stagey orange hero">
+<section id="sports" class="stagey orange hero">
   <div class="wrap">
-    <h2 class="shout">Your TV guide, <br /><em>done properly.</em></h2>
+    <h2 class="shout">Tap a game. <br /><em>We find the channel.</em></h2>
     <h1 class="hero-line">IPTV player for iPhone, iPad &amp; Apple TV</h1>
-    <p class="say">Browse with the picture still playing. Catch up on what you missed, set reminders, and keep your favourites one press away.</p>
+    <p class="say">Pick any fixture and TivEPG searches your whole playlist and guide for the channels showing it, official broadcasters first.</p>
+    <p class="byo">Works with your own Xtream Codes or M3U playlist. Channels not included.</p>
     <div class="hero-act">
       <a class="appstore" href="https://apps.apple.com/app/tivepg-iptv-player-sports-hub/id6755161632">
           <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
@@ -155,7 +157,7 @@
       <div class="proof-line">
           <span><span class="stars" aria-hidden="true">★★★★★</span><b>5.0</b> on the UK App Store</span>
           <span class="dot" aria-hidden="true"></span>
-          <span>Download now · No account needed</span>
+          <span>Download and start your 7-day trial now</span>
         </div>
     </div>
     <div class="picker" role="group" aria-label="See TivEPG on">
@@ -164,9 +166,12 @@
       <button type="button" data-pick="iphone" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M11 5h2"/></svg>iPhone</button>
     </div>
   </div>
-  <div class="screen tv" data-d="tv"><img src="/media/feature/guide-appletv-1800.webp" srcset="/media/feature/guide-appletv-900.webp 900w, /media/feature/guide-appletv-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="TivEPG TV guide on Apple TV with the channel still playing while you browse" width="1800" height="981" fetchpriority="high" /></div>
-  <div class="screen pad" data-d="ipad"><img src="/media/feature/guide-pad-1800.webp" srcset="/media/feature/guide-pad-900.webp 900w, /media/feature/guide-pad-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="TivEPG TV guide on iPad with the channel still playing" width="1800" height="1175" loading="lazy" /></div>
-  <div class="screen phone" data-d="iphone"><img src="/media/feature/guide-phone.webp?v=5" alt="TivEPG TV guide on iPhone with the channel still playing" width="780" height="1543" loading="lazy" /></div>
+  <div class="duo" data-d="tv">
+    <div class="screen tv"><img src="/media/feature/match-tv-1800.webp" srcset="/media/feature/match-tv-900.webp 900w, /media/feature/match-tv-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 800px" alt="Chelsea v Manchester United on Apple TV with the channels showing it and both line-ups" width="1800" height="852" loading="lazy" fetchpriority="high" /></div>
+    <div class="screen phone"><img src="/media/feature/match-phone.webp?v=5" alt="The list of channels showing Chelsea v Manchester United, official broadcasters first" width="780" height="1587" loading="lazy" /></div>
+  </div>
+  <div class="screen pad" data-d="ipad"><img src="/media/feature/match-pad-1800.webp" srcset="/media/feature/match-pad-900.webp 900w, /media/feature/match-pad-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="Chelsea v Manchester United on iPad with the channels showing it" width="1800" height="1175" loading="lazy" /></div>
+  <div class="screen phone" data-d="iphone"><img src="/media/feature/match-phone.webp?v=5" alt="Chelsea v Manchester United on iPhone with the channels showing it" width="780" height="1587" loading="lazy" /></div>
 </section>
 
 <section id="hub" class="stagey dark">
@@ -190,18 +195,18 @@
   <div class="screen phone" data-d="iphone"><img src="/media/feature/hub-phone.webp" alt="TivEPG Sports Hub on iPhone showing Premier League fixtures" width="780" height="1520" loading="lazy" /></div>
   <div class="wrap hub-all">
     <p><b>18 sports.</b> <b>90+ leagues.</b> All in one place.</p>
-    <ul><li>Football</li><li>NFL</li><li>NBA</li><li>NHL</li><li>MLB</li><li>Formula 1</li><li>Cricket</li><li>Tennis</li><li>Golf</li><li>Rugby</li><li>UFC</li><li>Boxing</li><li>Darts</li><li>Snooker</li><li>MotoGP</li><li>Cycling</li><li>AFL</li><li>Volleyball</li><li>Field hockey</li><li>and more</li></ul>
+    <ul><li>Football</li><li>NFL</li><li>NBA</li><li>NHL</li><li>MLB</li><li>Formula 1 &amp; MotoGP</li><li>Cricket</li><li>Tennis</li><li>Golf</li><li>Rugby</li><li>UFC</li><li>Boxing</li><li>Darts</li><li>Snooker</li><li>Cycling</li><li>AFL</li><li>Volleyball</li><li>Field hockey</li></ul>
   </div>
 </section>
 
-<section id="sports" class="stagey orange">
+<section id="guide" class="stagey orange">
   <div class="wrap">
-    <h2 class="shout">Tap a game. <br /><em>We find the channel.</em></h2>
-    <p class="say">Pick any fixture and TivEPG searches your whole playlist and guide for the channels showing it, official broadcasters first. Football, cricket, F1, NFL, NBA and more.</p>
+    <h2 class="shout">Your TV guide, <br /><em>done properly.</em></h2>
+    <p class="say">Browse with the picture still playing. Catch up on what you missed, set reminders, and keep your favourites one press away.</p>
   </div>
-  <div class="screen tv" data-d="tv"><img src="/media/feature/match-tv-1800.webp" srcset="/media/feature/match-tv-900.webp 900w, /media/feature/match-tv-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="Chelsea v Manchester United on Apple TV with the channels showing it and both line-ups" width="1800" height="852" loading="lazy" /></div>
-  <div class="screen pad" data-d="ipad"><img src="/media/feature/match-pad-1800.webp" srcset="/media/feature/match-pad-900.webp 900w, /media/feature/match-pad-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="Chelsea v Manchester United on iPad with the channels showing it" width="1800" height="1175" loading="lazy" /></div>
-  <div class="screen phone" data-d="iphone"><img src="/media/feature/match-phone.webp?v=5" alt="Chelsea v Manchester United on iPhone with the channels showing it" width="780" height="1587" loading="lazy" /></div>
+  <div class="screen tv" data-d="tv"><img src="/media/feature/guide-appletv-1800.webp" srcset="/media/feature/guide-appletv-900.webp 900w, /media/feature/guide-appletv-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="TivEPG TV guide on Apple TV with the channel still playing while you browse" width="1800" height="981" loading="lazy" /></div>
+  <div class="screen pad" data-d="ipad"><img src="/media/feature/guide-pad-1800.webp" srcset="/media/feature/guide-pad-900.webp 900w, /media/feature/guide-pad-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="TivEPG TV guide on iPad with the channel still playing" width="1800" height="1175" loading="lazy" /></div>
+  <div class="screen phone" data-d="iphone"><img src="/media/feature/guide-phone.webp?v=5" alt="TivEPG TV guide on iPhone with the channel still playing" width="780" height="1543" loading="lazy" /></div>
 </section>
 
 <section id="sportshub-live" class="stagey blue">
@@ -248,6 +253,15 @@
   </div>
 </section>
 
+<section id="spoiler-free" class="stagey dark sync-sec">
+  <div class="wrap">
+    <p class="name">Spoiler-free scores</p>
+    <h2 class="shout">The goal arrives when you see it. <em>Not before.</em></h2>
+    <p class="say">IPTV runs up to a couple of minutes behind. TivEPG reads the clock on your picture and holds every score until it happens on your screen.</p>
+    <div class="sync" aria-hidden="true"><div><span>Live feed</span><b>68:40 · GOAL</b></div><div class="mine"><span>Your picture</span><b>67:12 <i class="pulse">Syncing</i></b></div></div>
+  </div>
+</section>
+
 <section id="features" class="gallery" aria-labelledby="feat-h">
   <div class="wrap gal-head">
     <h2 id="feat-h" class="sec">And there&rsquo;s more.</h2>
@@ -258,23 +272,19 @@
   </div>
   <ul class="rail" data-rail tabindex="0" aria-label="More features">
     <li class="gcard mid">
-      <div class="gtext"><h3>Missed the goal? Press Replay.</h3><p>TivEPG rewinds your channel's catch-up to just before the moment, then takes you back to live.</p></div>
+      <div class="gtext"><h3>Missed the goal? Press Replay.</h3><p>TivEPG rewinds your channel's catch-up to just before the moment, then takes you back to live. Needs catch-up from your provider.</p></div>
       <div class="gshot"><div class="d-tv"><img src="/media/feature/replay-wide.webp?v=5" alt="Replay rewinding to a goal while the live game continues in the corner" width="1400" height="788" loading="lazy" /></div><div class="scrub" aria-hidden="true"><div class="bar"><div class="rw"></div></div><div class="track-labels"><span>Kick-off</span><span>Live</span></div></div></div>
     </li>
     <li class="gcard mid">
       <div class="gtext"><h3>Four games. One screen.</h3><p>Multiview: Super Sunday, sorted. Pick which one you hear.</p></div>
       <div class="gshot"><div class="d-pad"><img src="screens/web/ipad-multiview.webp" alt="Four live games at once on iPad" width="1018" height="762" loading="lazy" /></div></div>
     </li>
-    <li class="gcard mid">
-      <div class="gtext"><h3>The goal arrives when you see it. Not before.</h3><p>IPTV runs up to a couple of minutes behind. TivEPG reads the clock on your picture and holds every score until it happens on your screen.</p></div>
-      <div class="gshot"><div class="sync" aria-hidden="true"><div><span>Live feed</span><b>68:40 · GOAL</b></div><div class="mine"><span>Your picture</span><b>67:12 <i class="pulse">Syncing</i></b></div></div></div>
-    </li>
     <li class="gcard">
       <div class="gtext"><h3>Spoiler-free highlights</h3><p>Scores stay hidden until you've watched.</p></div>
       <div class="gshot"><div class="d-phone"><img src="/media/feature/highlights.webp?v=5" alt="Highlights in TivEPG on iPhone" width="600" height="1032" loading="lazy" /></div></div>
     </li>
     <li class="gcard">
-      <div class="gtext"><h3>Full Match</h3><p>Missed the whole game? Play it from kick-off on catch-up.</p></div>
+      <div class="gtext"><h3>Full Match</h3><p>Missed the whole game? Play it from kick-off, if your provider has catch-up.</p></div>
       <div class="gshot"><div class="d-phone"><img src="/media/feature/full-match.webp?v=5" alt="Channels with the full match on catch-up" width="640" height="904" loading="lazy" /></div></div>
     </li>
     <li class="gcard mid">
@@ -285,17 +295,12 @@
       <div class="gtext"><h3>TivEPG Remote</h3><p>Set up a family member's TV from your browser with a 6-digit code. <a href="/help/">Open Remote</a></p></div>
       <div class="gshot"><div class="code" aria-hidden="true"><span>4</span><span>8</span><span>2</span><span>9</span><span>1</span><span>3</span></div></div>
     </li>
+    <li id="recording" class="gcard mid">
+      <div class="gtext"><h3>Record it. Watch it later.</h3><p>Set it from the guide and it records with the app closed, to your own computer or a server you rent. Start watching before it&rsquo;s even finished.</p></div>
+      <div class="gshot"><p class="rec-tag"><i aria-hidden="true"></i>Coming soon</p></div>
+    </li>
   </ul>
   <p class="also wrap">Also: Xtream Codes &amp; M3U · Catch-up · AirPlay &amp; Google Cast · Trakt · Movies &amp; series · <a href="/sportshub">Everything in the Sports Hub</a></p>
-</section>
-
-<section id="recording" class="rec" aria-labelledby="rec-h">
-  <div class="wrap">
-    <p class="rec-tag"><i aria-hidden="true"></i>Coming soon</p>
-    <h2 id="rec-h" class="shout">Record it. <br /><em>Watch it later.</em></h2>
-    <p class="say">Recording is the next big feature in TivEPG. Set it from the guide and it records with the app closed. Start watching before it&rsquo;s even finished, on iPhone, iPad or Apple TV.</p>
-    <p class="rec-note">Records to your own computer, or to a server you rent. 1TB can cost as little as $3 a month.</p>
-  </div>
 </section>
 
 <!-- Hidden for now, kept so it can come back: remove "hidden" and put the Try it link back in the menus -->
@@ -315,14 +320,8 @@
 </section>
 
 <section id="devices" class="wrap devs" aria-labelledby="dev-h">
-  <h2 id="dev-h" class="sec">Your TV. Every sport.</h2>
-  <p class="lede">A proper TV guide, every fixture and live score, and the channel showing the game, one press away. Bring your Xtream Codes or M3U playlist.</p>
-  <div class="dev-grid">
-    <div><img src="/media/feature/match-tv-900.webp" alt="A live match on Apple TV with channels and line-ups beside it" width="900" height="426" loading="lazy" /><h3>Apple TV</h3><p>Made for the big screen. A guide built for the Siri Remote and the match centre right beside the game. The <a href="/tivimate-alternative">TiviMate alternative</a> Apple TV never had.</p></div>
-    <div><img src="/media/feature/multi-pad-900.webp" alt="Four games at once on iPad" width="900" height="658" loading="lazy" /><h3>iPad</h3><p>Watch and follow every stat. Live stats, tables and line-ups beside the picture, or four games at once.</p></div>
-    <div><img src="/media/feature/live-phone-scores-900.webp" alt="Live scores around the picture on iPhone" width="900" height="447" loading="lazy" /><h3>iPhone</h3><p>Every score in your pocket. Live Activities on the Lock Screen and Dynamic Island.</p></div>
-    <div><img src="/media/feature/guide-pad-900.webp" alt="The TV guide in the iPad app, which also runs on Mac" width="900" height="588" loading="lazy" /><h3>Mac</h3><p>The game at your desk. The iPad app runs on any Mac with Apple silicon. Same guide, same Sports Hub.</p></div>
-  </div>
+  <h2 id="dev-h" class="sec">One IPTV app. Every Apple screen.</h2>
+  <p class="lede">Native on <a href="/apple-tv-iptv-app">Apple TV</a>, <a href="/ipad-iptv-app">iPad</a> and <a href="/iphone-iptv-app">iPhone</a>, and the iPad app runs on any Mac with Apple silicon. The <a href="/tivimate-alternative">TiviMate alternative</a> Apple TV never had.</p>
 </section>
 
 <section class="reviews" aria-labelledby="rev-h">
@@ -355,7 +354,7 @@
 <section class="final orange">
   <img class="final-icon" src="/media/app-icon.webp" alt="" width="88" height="88" />
   <h2 class="shout">Kick-off is closer than you think.</h2>
-  <p class="lede">Download now on iPhone, iPad, Apple TV and Mac. Add your playlist and you're watching in a minute.</p>
+  <p class="lede">Download and start your 7-day trial now on iPhone, iPad, Apple TV and Mac. Have your playlist details ready and you're watching in a minute.</p>
   <a class="appstore" href="https://apps.apple.com/app/tivepg-iptv-player-sports-hub/id6755161632">
     <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
     <span><small>Download on the</small><b>App Store</b></span>
@@ -400,6 +399,6 @@
   <video controls playsinline preload="none" poster="media/film-poster.jpg" width="1280" height="720"></video>
 </dialog>
 
-<script src="/js/home.js?v=8" defer></script>
+<script src="/js/home.js?v=9" defer></script>
 </body>
 </html>

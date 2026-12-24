@@ -30,8 +30,9 @@
     document.querySelectorAll('.stagey:not(.hero) > .screen').forEach(s => { s.classList.add('slide-in'); show.observe(s); });
   }
 
-  // Device picker: every screen on the page follows it
+  // Device picker: every screen on the page follows it (phones start on iPhone, set in the <head>)
   const picks = [...document.querySelectorAll('[data-pick]')];
+  picks.forEach(p => p.setAttribute('aria-pressed', p.dataset.pick === (root.dataset.device || 'tv')));
   picks.forEach(b => b.addEventListener('click', () => {
     root.dataset.device = b.dataset.pick;
     root.classList.add('switched');
