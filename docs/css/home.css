@@ -161,7 +161,7 @@ h1,h2,h3,p,figure,blockquote{margin:0}
 .final{margin-top:120px;padding:90px 20px 100px}}
 @media (max-width:760px){
 .shout{font-size:clamp(52px,17vw,110px)}.stagey{padding-top:76px}.hero{padding-top:92px}
-#sports .shout{font-size:clamp(42px,13.6vw,100px)}.hero .shout,#guide .shout{font-size:clamp(48px,15.4vw,110px)}.hero .shout em{display:block}
+#sports .shout{font-size:clamp(42px,13.6vw,100px)}.hero .shout{font-size:clamp(48px,15.4vw,110px)}#guide .shout{font-size:clamp(44px,14.4vw,104px)}.hero .shout em{display:block}
 .say{margin-top:18px}.hero-line{margin-top:16px;font-size:clamp(15px,4.6vw,24px)}
 .hero-act{flex-direction:column;gap:14px;margin-top:20px}.hero-act .dot{display:none}
 .screen{width:min(330px,82vw);margin-top:40px;padding:8px 8px 0;border-radius:54px 54px 0 0}.screen img{border-radius:46px 46px 0 0}
