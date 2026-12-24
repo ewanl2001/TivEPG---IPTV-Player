@@ -7,7 +7,7 @@
   <meta name="description" content="Free IPTV player for Apple TV 4K. A full-screen TV guide for the Siri Remote, catch-up, four-channel Multiview and live scores beside the game. Add your Xtream Codes or M3U playlist." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://tivepg.com/apple-tv-iptv-app" />
-  <meta name="theme-color" content="#0A0E15" />
+  <meta name="theme-color" content="#FF8A24" />
   <meta name="apple-itunes-app" content="app-id=6755161632" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="TivEPG" />
@@ -86,130 +86,146 @@
   ]
 }
   </script>
-
-  <link rel="stylesheet" href="site.css?v=20261224" />
-  <link rel="stylesheet" href="/css/guide.css?v=1" />
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-condensed-800.woff2" crossorigin />
+  <link rel="stylesheet" href="/css/home.css?v=9" />
+  <link rel="stylesheet" href="/css/page.css?v=1" />
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></symbol>
-</svg>
+<div class="navwrap" data-nav>
+  <header class="nav wrap">
+    <a class="brand" href="/" aria-label="TivEPG home">
+      <img src="/media/logo-mark.webp" alt="" width="32" height="32" />
+      <span>Tiv<span class="epg">EPG</span></span>
+    </a>
+    <nav id="menu" aria-label="Main">
+      <a href="/sportshub">Sports Hub</a>
+      <a href="/#guide">TV Guide</a>
+      <a href="/apple-tv-iptv-app">Apple TV</a>
+      <a href="/#try">Try it</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/help/">TivEPG Remote</a>
+    </nav>
+    <a class="pill-solid" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Get the app</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 8h18"/><path d="M3 16h18"/></svg>
+    </button>
+  </header>
+</div>
 
-<header class="nav" id="nav">
+<main id="main">
+
+<section class="stagey orange hero sub">
   <div class="wrap">
-    <a href="/" class="brand"><img src="/media/logo-mark.webp" alt="" width="30" height="30" />Tiv<span class="epg">EPG</span></a>
-    <ul class="nav-links">
-      <li><a href="/iphone-iptv-app">iPhone</a></li>
-      <li><a href="/ipad-iptv-app">iPad</a></li>
-      <li><a href="/apple-tv-iptv-app">Apple TV</a></li>
-      <li><a href="/sportshub">Sports Hub</a></li>
-      <li><a href="/help/">Remote</a></li>
-      <li><a class="nav-get" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Download</a></li>
-    </ul>
+    <p class="name">IPTV for Apple TV</p>
+    <h1 class="shout">The IPTV app made for <em>Apple TV.</em></h1>
+    <p class="say">A full-screen TV guide you can browse while you watch, Multiview, catch-up and a Sports Hub with live tables beside the picture. Native tvOS, built for the Siri Remote.</p>
+    <div class="hero-act">
+      <a class="appstore" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
+          <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+      <a class="ghost" href="/">See everything it does</a>
+    </div>
   </div>
-</header>
+  <div class="screen tv"><img src="/media/feature/guide-appletv-1800.webp" srcset="/media/feature/guide-appletv-900.webp 900w, /media/feature/guide-appletv-1800.webp 1800w" sizes="(max-width: 760px) 95vw, 1060px" alt="TivEPG IPTV app on Apple TV: full-screen TV guide with mini-player" width="1800" height="981" fetchpriority="high" /></div>
+</section>
 
-<main>
-  <section class="lp-hero">
-    <div class="wrap">
-      <p class="eyebrow">IPTV for Apple TV</p>
-      <h1 class="headline">The IPTV app made for <span class="accent">Apple TV.</span></h1>
-      <p class="lede">A full-screen TV guide you can browse while you watch, Multiview, catch-up and a Sports Hub with live tables beside the picture. Native tvOS, built for the Siri Remote.</p>
-      <div class="hero-cta">
-        <a class="btn btn-store" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632"><svg><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
-        <a class="btn btn-ghost" href="/">See everything it does</a>
-      </div>
-    </div>
-  </section>
+<article class="prose">
+  <h2>A real TV guide on Apple TV</h2>
+  <p>Apple TV is the nicest box to watch on, but for years the IPTV apps on it have been the weakest. TivEPG was designed for tvOS and the Siri Remote: a full-screen EPG grid with the channel still playing in the corner, fast focus movement across hundreds of channels, and a player that matches your TV's frame rate and dynamic range.</p>
+  <figure class="d-tv"><img src="/media/feature/live-tv-scores-1400.webp" srcset="/media/feature/live-tv-scores-900.webp 900w, /media/feature/live-tv-scores-1400.webp 1400w" sizes="(max-width: 760px) 95vw, 1000px" alt="SportsHub Live on Apple TV: live table and latest scores beside the game" width="1400" height="788" loading="lazy" /></figure>
 
-  <div class="lp-art wide">
-    <img src="screens/tv/guide.webp" alt="TivEPG IPTV app on Apple TV: full-screen TV guide with mini-player" loading="eager" decoding="async" />
-    <img src="screens/tv/live.webp" alt="SportsHub Live: league table beside the game on Apple TV" loading="lazy" decoding="async" />
+  <h2>What you get on Apple TV</h2>
+  <ul class="perks">
+    <li><b>A proper TV guide (EPG).</b> Scroll the whole grid while the channel keeps playing in a mini-player, set reminders and jump into catch-up.</li>
+    <li><b>Xtream Codes and M3U.</b> Log in with your provider's server, username and password, or paste an M3U playlist URL with an optional XMLTV guide URL.</li>
+    <li><b>Live TV, movies and series.</b> Your provider's VOD library with artwork, synopses, Continue Watching and Trakt sync.</li>
+    <li><b>Catch-up and Replay.</b> Watch back anything your channels keep in their archive, or press Replay to rewind to the last goal.</li>
+    <li><b>Multiview.</b> Up to four channels on one screen. Pick which one you hear.</li>
+    <li><b>Sports Hub.</b> Every fixture and live score for football, NFL, NBA, F1, cricket, tennis, golf and more, and the channel in your playlist that is showing it.</li>
+    <li><b>No spoilers.</b> IPTV often runs a minute or two behind. TivEPG reads the match clock on your picture and holds score alerts until the goal happens on your screen.</li>
+    <li><b>SportsHub Live.</b> Live tables, stats, line-ups and every other score around the picture, without leaving the game.</li>
+    <li><b>Replay.</b> Press it after a goal and TivEPG rewinds your channel's catch-up to just before it, then takes you back to live.</li>
+    <li><b>Continue Watching</b> for movies and series, synced with Trakt.</li>
+  </ul>
+
+  <h2>Setting up IPTV on Apple TV without typing</h2>
+  <p>Typing a long server address with the Siri Remote is painful. On Apple TV, open <b>Settings → TivEPG Remote</b> to get a 6-digit number, then go to <a href="/help/">tivepg.com/help</a> on your phone or computer, enter it and add the playlist from there. It is encrypted end to end and works for setting up a family member's TV from anywhere.</p>
+  <p>Or add it directly: <b>Settings → Playlists → Add Playlist</b>, then <b>Xtream Codes</b> or <b>M3U Playlist</b>. Full steps are in the <a href="/how-to-watch-iptv-on-iphone">set-up guide</a>.</p>
+
+  <h2>Is there TiviMate for Apple TV?</h2>
+  <p>No. TiviMate only runs on Android TV, Google TV and Fire TV. TivEPG is the Apple TV app for people who want that style of guide. Read more about <a href="/tivimate-alternative">TivEPG as a TiviMate alternative</a>.</p>
+
+  <h2>Questions</h2>
+  <div class="qa">
+    <details><summary><h3>What is the best IPTV app for Apple TV?</h3><span aria-hidden="true">+</span></summary><p>If you want a TiviMate-style guide and you watch sport, TivEPG is built for it: a native tvOS app with a full-screen EPG, catch-up, Multiview, Replay and a Sports Hub that finds the channel for every game.</p></details>
+    <details><summary><h3>Can I get TiviMate on Apple TV?</h3><span aria-hidden="true">+</span></summary><p>No, TiviMate is Android only. TivEPG gives Apple TV a full EPG guide, catch-up, Multiview and a built-in Sports Hub.</p></details>
+    <details><summary><h3>How do I add an M3U playlist to Apple TV?</h3><span aria-hidden="true">+</span></summary><p>Install TivEPG, open Settings, Playlists, Add Playlist and choose M3U Playlist. To avoid typing with the remote, use TivEPG Remote and add it from tivepg.com/help on your phone.</p></details>
+    <details><summary><h3>Does TivEPG work on Apple TV HD and Apple TV 4K?</h3><span aria-hidden="true">+</span></summary><p>Yes. It runs on Apple TV models that support the current version of tvOS on the App Store.</p></details>
   </div>
+  <div class="guides">
+    <p>More guides</p>
+    <nav aria-label="More guides">
+<a href="/iphone-iptv-app">iPhone</a>
+<a href="/ipad-iptv-app">iPad</a>
+<a class="current" href="/apple-tv-iptv-app">Apple TV</a>
+<a href="/iptv-player-with-epg">EPG guide</a>
+<a href="/m3u-player-for-iphone">M3U player</a>
+<a href="/xtream-codes-player-ios">Xtream Codes</a>
+<a href="/tivimate-alternative">TiviMate alternative</a>
+<a href="/how-to-watch-iptv-on-iphone">Set-up guide</a>
+<a href="/best-iptv-player-for-iphone">Best IPTV players</a>
+</nav>
+  </div>
+</article>
+<div class="page-end"></div>
 
-  <article class="lp-body">
+<section class="final orange">
+  <img class="final-icon" src="/media/app-icon.webp" alt="" width="88" height="88" loading="lazy" />
+  <p class="shout">Kick-off is closer than you think.</p>
+  <div class="final-act">
+    <a class="appstore" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
+          <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+    <a class="ghost" href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Join the Discord</a>
+  </div>
+  <p class="fine">TivEPG is a player only. No channels, streams or subscriptions are included. Use it with a playlist you have the rights to watch.</p>
+</section>
 
-    <h2>A real TV guide on Apple TV</h2>
-    <p>Apple TV is the nicest box to watch on, but for years the IPTV apps on it have been the weakest. TivEPG was designed for tvOS and the Siri Remote: a full-screen EPG grid with the channel still playing in the corner, fast focus movement across hundreds of channels, and a player that matches your TV's frame rate and dynamic range.</p>
-
-    <h2>What you get on Apple TV</h2>
-
-    <ul>
-      <li><b>A proper TV guide (EPG).</b> Scroll the whole grid while the channel keeps playing in a mini-player, set reminders and jump into catch-up.</li>
-      <li><b>Xtream Codes and M3U.</b> Log in with your provider's server, username and password, or paste an M3U playlist URL with an optional XMLTV guide URL.</li>
-      <li><b>Live TV, movies and series.</b> Your provider's VOD library with artwork, synopses, Continue Watching and Trakt sync.</li>
-      <li><b>Catch-up and Replay.</b> Watch back anything your channels keep in their archive, or press Replay to rewind to the last goal.</li>
-      <li><b>Multiview.</b> Up to four channels on one screen. Pick which one you hear.</li>
-      <li><b>Sports Hub.</b> Every fixture and live score for football, NFL, NBA, F1, cricket, tennis, golf and more, and the channel in your playlist that is showing it.</li>
-      <li><b>No spoilers.</b> IPTV often runs a minute or two behind. TivEPG reads the match clock on your picture and holds score alerts until the goal happens on your screen.</li>
-    </ul>
-    <ul>
-      <li><b>SportsHub Live.</b> Live tables, stats, line-ups and every other score around the picture, without leaving the game.</li>
-      <li><b>Replay.</b> Press it after a goal and TivEPG rewinds your channel's catch-up to just before it, then takes you back to live.</li>
-      <li><b>Continue Watching</b> for movies and series, synced with Trakt.</li>
-    </ul>
-
-    <h2>Setting up IPTV on Apple TV without typing</h2>
-    <p>Typing a long server address with the Siri Remote is painful. On Apple TV, open <b>Settings → TivEPG Remote</b> to get a 6-digit number, then go to <a href="/help/">tivepg.com/help</a> on your phone or computer, enter it and add the playlist from there. It is encrypted end to end and works for setting up a family member's TV from anywhere.</p>
-    <p>Or add it directly: <b>Settings → Playlists → Add Playlist</b>, then <b>Xtream Codes</b> or <b>M3U Playlist</b>. Full steps are in the <a href="/how-to-watch-iptv-on-iphone">set-up guide</a>.</p>
-
-    <h2>Is there TiviMate for Apple TV?</h2>
-    <p>No. TiviMate only runs on Android TV, Google TV and Fire TV. TivEPG is the Apple TV app for people who want that style of guide. Read more about <a href="/tivimate-alternative">TivEPG as a TiviMate alternative</a>.</p>
-
-
-    <h2>Questions</h2>
-    <h3>What is the best IPTV app for Apple TV?</h3>
-    <p>If you want a TiviMate-style guide and you watch sport, TivEPG is built for it: a native tvOS app with a full-screen EPG, catch-up, Multiview, Replay and a Sports Hub that finds the channel for every game.</p>
-    <h3>Can I get TiviMate on Apple TV?</h3>
-    <p>No, TiviMate is Android only. TivEPG gives Apple TV a full EPG guide, catch-up, Multiview and a built-in Sports Hub.</p>
-    <h3>How do I add an M3U playlist to Apple TV?</h3>
-    <p>Install TivEPG, open Settings, Playlists, Add Playlist and choose M3U Playlist. To avoid typing with the remote, use TivEPG Remote and add it from tivepg.com/help on your phone.</p>
-    <h3>Does TivEPG work on Apple TV HD and Apple TV 4K?</h3>
-    <p>Yes. It runs on Apple TV models that support the current version of tvOS on the App Store.</p>
-
-    <div class="lp-cta">
-      <a class="btn btn-store" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632"><svg><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
-      <a class="btn btn-ghost" href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Join the Discord</a>
-    </div>
-    <p style="font-size:14px;color:var(--text-3)">TivEPG is a player only. No channels, streams or subscriptions are included. Use it with a playlist you have the rights to watch.</p>
-
-    <div class="lp-guides">
-      <p>More guides</p>
-      <nav>
-        <a href="/iphone-iptv-app">iPhone</a>
-        <a href="/ipad-iptv-app">iPad</a>
-        <a href="/apple-tv-iptv-app" class="current">Apple TV</a>
-        <a href="/iptv-player-with-epg">EPG guide</a>
-        <a href="/m3u-player-for-iphone">M3U player</a>
-        <a href="/xtream-codes-player-ios">Xtream Codes</a>
-        <a href="/tivimate-alternative">TiviMate alternative</a>
-        <a href="/how-to-watch-iptv-on-iphone">Set-up guide</a>
-        <a href="/best-iptv-player-for-iphone">Best IPTV players</a>
-      </nav>
-    </div>
-  </article>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>&copy; 2026 TivEPG</span>
-    <nav>
-      <a href="/sportshub">Sports Hub</a>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <div class="brand"><img src="/media/logo-mark.webp" alt="" width="26" height="26" /><span>Tiv<span class="epg">EPG</span></span></div>
+      <p>TivEPG is a player and doesn't include channels. Add your own Xtream Codes login or M3U playlist.</p>
+    </div>
+    <nav aria-label="Guides">
+      <b>Guides</b>
       <a href="/iphone-iptv-app">IPTV app for iPhone</a>
-      <a href="/apple-tv-iptv-app">IPTV for Apple TV</a>
-      <a href="/tivimate-alternative">TiviMate alternative for Apple TV</a>
+      <a href="/ipad-iptv-app">IPTV app for iPad</a>
+      <a href="/apple-tv-iptv-app">TiviMate alternative for Apple TV</a>
+      <a href="/tivimate-alternative">TiviMate alternative for iOS</a>
+      <a href="/how-to-watch-iptv-on-iphone">How to watch IPTV on iPhone</a>
+      <a href="/best-iptv-player-for-iphone">Best IPTV players</a>
+      <a href="/iptv-player-with-epg">IPTV player with EPG</a>
+      <a href="/m3u-player-for-iphone">M3U player for iPhone</a>
+      <a href="/xtream-codes-player-ios">Xtream Codes player</a>
+    </nav>
+    <nav aria-label="TivEPG">
+      <b>TivEPG</b>
+      <a href="/sportshub">Sports Hub</a>
       <a href="/help/">TivEPG Remote</a>
+      <a href="/support">Support</a>
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
-      <a href="/support">Support</a>
     </nav>
   </div>
 </footer>
 
-<script>
-  (() => { const nav = document.getElementById('nav');
-    const f = () => nav.classList.toggle('solid', window.scrollY > 24); f(); addEventListener('scroll', f, {passive: true}); })();
-</script>
+<script src="/js/page.js?v=1" defer></script>
 </body>
 </html>

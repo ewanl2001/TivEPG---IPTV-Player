@@ -9,12 +9,12 @@
   <meta name="robots" content="noindex" />
   <meta name="referrer" content="no-referrer" />
   <meta http-equiv="Content-Security-Policy"
-        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src wss://remote-help.ewan-laww.workers.dev; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'" />
-  <meta name="theme-color" content="#0A0E15" />
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src wss://remote-help.ewan-laww.workers.dev; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'" />
+  <meta name="theme-color" content="#FF8A24" />
   <meta name="apple-itunes-app" content="app-id=6755161632" />
   <link rel="icon" type="image/png" href="../favicon.png?v=2" />
   <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2" />
-  <link rel="stylesheet" href="remote-help.css?v=20261224" />
+  <link rel="stylesheet" href="remote-help.css?v=20261225" />
 </head>
 <body>
 <svg width="0" height="0" class="sprite" aria-hidden="true">
@@ -40,19 +40,21 @@
 
 
 <!-- Site menu: shown on the join and ended screens only (hidden while connected, see .rh-nav in remote-help.css) -->
-<header class="rh-nav">
+<header class="rh-nav" data-nav>
   <div class="rh-nav-in">
-    <a href="/" class="rh-brand"><img src="/media/logo-mark.webp" alt="" width="28" height="28" />Tiv<span class="epg">EPG</span></a>
-    <ul class="rh-links">
-      <li><a href="/#iphone">iPhone</a></li>
-      <li><a href="/#ipad">iPad</a></li>
-      <li><a href="/#apple-tv">Apple TV</a></li>
-      <li><a href="/#key-features">Features</a></li>
-      <li><a href="/sportshub">Sports Hub</a></li>
-      <li><a href="/help/" class="current" aria-current="page">Remote</a></li>
-      <li><a href="/#faq">FAQ</a></li>
-      <li><a class="rh-get" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Download</a></li>
-    </ul>
+    <a href="/" class="rh-brand" aria-label="TivEPG home"><img src="/media/logo-mark.webp" alt="" width="32" height="32" /><span>Tiv<span class="epg">EPG</span></span></a>
+    <nav id="menu" class="rh-links" aria-label="Main">
+      <a href="/sportshub">Sports Hub</a>
+      <a href="/#guide">TV Guide</a>
+      <a href="/apple-tv-iptv-app">Apple TV</a>
+      <a href="/#try">Try it</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/help/" aria-current="page">TivEPG Remote</a>
+    </nav>
+    <a class="rh-get" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Get the app</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 8h18"/><path d="M3 16h18"/></svg>
+    </button>
   </div>
 </header>
 
@@ -204,6 +206,7 @@
 
 <div id="toast" class="toast" hidden></div>
 
+<script src="/js/page.js?v=1"></script>
 <script src="remote-help.js?v=20261219"></script>
 </body>
 </html>

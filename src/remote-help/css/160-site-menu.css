@@ -1,17 +1,51 @@
-/* ---------- Site menu (join + ended screens only; never while connected) ---------- */
-.rh-nav { display: none; position: relative; z-index: 5; border-bottom: 1px solid var(--line); background: rgba(10,14,21,.72); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
-body:has(#screen-join:not([hidden])) .rh-nav,
-body:has(#screen-ended:not([hidden])) .rh-nav { display: block; }
-.rh-nav-in { max-width: 1200px; margin: 0 auto; padding: 0 24px; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.rh-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--text); }
-.rh-brand .epg { color: #FF4A5E; margin-left: -10px; }
-.rh-brand img { width: 28px; height: 28px; border-radius: 8px; }
-.rh-links { list-style: none; display: flex; align-items: center; gap: 26px; font-size: 15px; }
-.rh-links a { color: var(--text-2); transition: color .2s var(--ease); }
-.rh-links a:hover, .rh-links a.current { color: var(--text); }
-.rh-links .rh-get { color: #0A0E15; background: #fff; padding: 8px 16px; border-radius: 999px; font-weight: 600; font-size: 14px; }
-.rh-links .rh-get:hover { color: #0A0E15; }
+/* ---------- Site look (join + ended screens only; never while connected): the header and orange of docs/css/home.css ---------- */
+.rh-nav { display: none; }
+:is(body:has(#screen-join:not([hidden])), body:has(#screen-ended:not([hidden]))) .rh-nav { display: block; position: sticky; top: 0; z-index: 50; height: 68px; background: rgba(8,10,13,.88); -webkit-backdrop-filter: blur(22px); backdrop-filter: blur(22px); }
+:is(body:has(#screen-join:not([hidden])), body:has(#screen-ended:not([hidden]))) .rh-nav.at-top { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.rh-nav-in { max-width: 1200px; height: 100%; margin: 0 auto; padding: 0 32px; display: flex; align-items: center; gap: 20px; }
+.rh-brand { display: flex; align-items: center; gap: 10px; margin-right: auto; font: 700 20px/1 'Inter Tight', Inter, sans-serif; letter-spacing: -.01em; color: #F4F7F9; }
+.rh-brand .epg { color: #FF4A5E; }
+.rh-brand img { width: 32px; height: 32px; border-radius: 8px; }
+.rh-links { display: flex; align-items: center; gap: 28px; font-size: 15px; font-weight: 500; color: #E9EEF2; }
+.rh-links a:hover { color: #fff; }
+.rh-get { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #F4F7F9; color: #06080B; font-size: 15px; font-weight: 600; white-space: nowrap; }
+.menu-btn { display: none; width: 44px; height: 44px; padding: 10px; border: 0; background: none; color: #F4F7F9; cursor: pointer; }
+.menu-btn svg { width: 24px; height: 24px; }
+.menu-btn path { transition: transform .25s; transform-origin: 12px 12px; }
+.menu-btn[aria-expanded=true] path:first-child { transform: translateY(4px) rotate(45deg); }
+.menu-btn[aria-expanded=true] path:last-child { transform: translateY(-4px) rotate(-45deg); }
+html:not(.menu-open) .rh-nav.at-top :is(.rh-brand, .rh-links, .menu-btn) { color: #140A04; }
+html:not(.menu-open) .rh-nav.at-top .rh-brand .epg { color: #fff; }
+html:not(.menu-open) .rh-nav.at-top .rh-get { background: #0C0A09; color: #fff; }
+
+:is(body:has(#screen-join:not([hidden])), body:has(#screen-ended:not([hidden]))) { background: radial-gradient(90% 700px at 50% 0, #FF9A3C, #FB7A1A 45%, #EC560A) #EC560A; color: #160A02; }
+:is(body:has(#screen-join:not([hidden])), body:has(#screen-ended:not([hidden])))::before { display: none; }
+#screen-join { padding-top: 44px; gap: 14px; }
+#screen-join .icon { width: 88px; height: 88px; border-radius: 22px; box-shadow: 0 16px 40px rgba(80,20,0,.35); }
+#screen-join .eyebrow { font: 700 24px/1.2 'Inter Tight', Inter, sans-serif; letter-spacing: -.02em; text-transform: none; color: #160A02; }
+#screen-join .display, #screen-ended .headline { font: 800 clamp(50px, 13vw, 96px)/.9 'Archivo Condensed', 'Arial Narrow', Impact, sans-serif; letter-spacing: 0; text-transform: uppercase; color: #fff; }
+#screen-join .accent { color: #140A04; }
+#screen-join .lede, #screen-ended .lede { color: #160A02; }
+#screen-join .join-card { margin-top: 22px; padding: 26px; border: 0; border-radius: 30px; background: #0C0F12; color: var(--text); box-shadow: 0 30px 80px rgba(80,20,0,.35); }
+#screen-join .btn-white { background: #FB7A1A; color: #160A02; }
+#screen-join .btn-white:hover { background: #FF9A3C; }
+#screen-join .how { max-width: 860px; }
+#screen-join .how li { padding: 22px; border: 0; border-radius: 24px; background: rgba(20,10,4,.13); }
+#screen-join .how li > div > b { font: 700 19px/1.25 'Inter Tight', Inter, sans-serif; letter-spacing: -.015em; }
+#screen-join .how p { font-size: 16px; color: #2B1505; }
+#screen-join .how-num { width: 36px; height: 36px; background: #0C0F12; color: #fff; }
+#screen-join .devices-row, #screen-join .trust, #screen-join .trust svg { color: #160A02; }
+#screen-join .trust { font-size: 15px; }
+#screen-ended .btn-white { background: #0C0A09; color: #fff; }
+:is(body:has(#screen-join:not([hidden])), body:has(#screen-ended:not([hidden]))) .foot, :is(body:has(#screen-join:not([hidden])), body:has(#screen-ended:not([hidden]))) .foot a { color: #160A02; border-color: rgba(20,10,4,.25); }
+
 @media (max-width: 860px) {
-  .rh-nav-in { padding: 0 16px; height: 58px; }
-  .rh-links li:not(:last-child) { display: none; }
+  :is(body:has(#screen-join:not([hidden])), body:has(#screen-ended:not([hidden]))) .rh-nav { height: 64px; }
+  .rh-nav-in { padding: 0 10px 0 20px; gap: 4px; }
+  .menu-btn { display: block; }
+  .rh-links { position: absolute; top: 100%; left: 0; right: 0; height: calc(100dvh - 64px); flex-direction: column; align-items: stretch; gap: 0; padding: 20px; overflow-y: auto; background: #04090A; visibility: hidden; opacity: 0; transition: opacity .2s; }
+  .rh-links a { display: flex; align-items: center; min-height: 60px; color: #fff; font: 700 28px/1.2 'Inter Tight', Inter, sans-serif; letter-spacing: -.02em; }
+  .menu-open, .menu-open body { overflow: hidden; }
+  .menu-open .rh-links { visibility: visible; opacity: 1; }
+  .menu-open .rh-nav.at-top, .menu-open .rh-nav { background: #04090A !important; }
 }

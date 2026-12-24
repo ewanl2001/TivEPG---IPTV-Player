@@ -1,6 +1,8 @@
-/* tivepg.com homepage. Shared page styles live in /site.css and /css/guide.css. */
+/* tivepg.com shared look (header, footer, orange sections, screens, buttons) and the homepage. Other pages add /css/page.css. */
 :root{--ink:#06080B;--card:#0B0F13;--line:rgba(255,255,255,.07);--fg:#F4F7F9;--body:#E9EEF2;--mut:#A9B4BD;--mut2:#8C97A0;--dim:#76828C;--teal:#4FD1E0;--teal2:#7FE3EE;--red:#FF4655;--star:#FFC94D;
-  --disp:'Inter Tight',Inter,system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+  --disp:'Inter Tight',Inter,system-ui,sans-serif}
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(/fonts/inter.woff2) format('woff2')}
+@font-face{font-family:'Inter Tight';font-weight:100 900;font-display:swap;src:url(/fonts/inter-tight.woff2) format('woff2')}
 @font-face{font-family:'Archivo Condensed';font-weight:800;font-display:swap;src:url(/fonts/archivo-condensed-800.woff2) format('woff2')}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:80px}

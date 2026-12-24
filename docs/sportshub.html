@@ -6,7 +6,7 @@
   <title>Sports Hub: live scores, stats and Replay beside the game | TivEPG</title>
   <meta name="description" content="The TivEPG Sports Hub: every fixture and score, the channel showing it, SportsHub Live stats and tables beside the picture, Replay of every goal from your catch-up, highlights and full-match replays. Football, cricket, NFL, NBA, F1, tennis, golf and more." />
   <link rel="canonical" href="https://tivepg.com/sportshub" />
-  <meta name="theme-color" content="#0A0E15" />
+  <meta name="theme-color" content="#FF8A24" />
   <meta name="apple-itunes-app" content="app-id=6755161632" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="TivEPG" />
@@ -50,142 +50,52 @@
     ]
   }
   </script>
-
-  <link rel="stylesheet" href="site.css?v=20261224" />
-  <style>
-    .nav-links a.current { color: var(--text); }
-
-    /* Hero */
-    .sh-hero { position: relative; padding: 150px 0 40px; text-align: center; overflow: hidden; }
-    .sh-hero::before { content: ""; position: absolute; inset: -20% -10% auto; height: 900px; pointer-events: none;
-      background: radial-gradient(50% 50% at 50% 0%, rgba(229,72,77,.16), transparent 70%); }
-    .sh-hero .wrap { position: relative; }
-    .sh-hero .lede { margin: 22px auto 0; }
-    .sh-hero-art { position: relative; max-width: 1100px; margin: 64px auto 0; padding: 0 24px; }
-    .sh-hero-art img { width: 100%; border-radius: 18px; border: 1px solid var(--line); box-shadow: 0 40px 100px rgba(0,0,0,.6); }
-
-    /* Chapter strip */
-    .chapters { position: sticky; top: 64px; z-index: 40; margin-top: 64px; background: rgba(10,14,21,.82); border-block: 1px solid var(--line);
-      backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); }
-    .chapters ul { list-style: none; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; max-width: var(--max); margin: 0 auto; padding: 10px 24px; }
-    .chapters ul::-webkit-scrollbar { display: none; }
-    .chapters a { display: block; white-space: nowrap; padding: 8px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; color: var(--text-2); transition: color .2s, background .2s; }
-    .chapters a:hover { color: var(--text); }
-    .chapters a.active { background: #fff; color: #0A0E15; }
-
-    /* Feature chapters */
-    .chapter { padding: 130px 0 0; scroll-margin-top: 90px; }
-    .chapter-head { max-width: 760px; }
-    .chapter-head .headline { margin-top: 14px; }
-    .chapter-head .lede { margin-top: 18px; }
-    .chapter.center .chapter-head { margin: 0 auto; text-align: center; }
-    .chapter.center .chapter-head .lede { margin-left: auto; margin-right: auto; }
-
-    .feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 64px; align-items: center; margin-top: 64px; }
-    .feature.flip > :first-child { order: 2; }
-    .feature h3 { font-size: clamp(24px, 2.6vw, 32px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.12; }
-    .feature h3 em { font-style: normal; color: var(--red); }
-    .feature > div > p { margin-top: 14px; color: var(--text-2); font-size: 17px; }
-    .facts { list-style: none; margin-top: 22px; display: grid; gap: 12px; }
-    .facts li { position: relative; padding-left: 22px; color: var(--text-2); font-size: 16px; }
-    .facts li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
-    .facts b { color: var(--text); font-weight: 600; }
-
-    /* Media */
-    .media { position: relative; display: grid; gap: 16px; }
-    .media.pair { grid-template-columns: 1fr 1fr; align-items: end; }
-    .media figure { border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--card); cursor: zoom-in; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
-    .media img { width: 100%; height: auto; }
-    .media .portrait { max-width: 320px; justify-self: center; }
-    .media.pair .portrait { max-width: none; }
-    .media figcaption { padding: 10px 14px; font-size: 13px; color: var(--text-3); border-top: 1px solid var(--line); }
-
-    /* Screenshot slots: show the image when it exists, a labelled placeholder until then */
-    .slot { position: relative; }
-    .slot.missing { cursor: default; display: grid; place-items: center; text-align: center; min-height: 260px;
-      background: repeating-linear-gradient(135deg, rgba(255,255,255,.025) 0 12px, transparent 12px 24px), var(--ground-2);
-      border: 1px dashed var(--line-2); box-shadow: none; }
-    .slot.missing img { display: none; }
-    .slot.missing::after { content: attr(data-label); max-width: 80%; font-size: 14px; color: var(--text-3); line-height: 1.5; }
-    .slot.missing.tall { aspect-ratio: 1320 / 2868; min-height: 0; }
-    .slot.missing.wide { aspect-ratio: 16 / 9; min-height: 0; }
-    .slot.missing.tab { aspect-ratio: 4 / 3; min-height: 0; }
-    .slot.missing figcaption { display: none; }
-
-    /* Tab list for SportsHub Live */
-    .tabs-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 56px; }
-    .tabcard { padding: 22px; border-radius: 18px; background: var(--card); border: 1px solid var(--line); }
-    .tabcard b { display: block; font-size: 17px; font-weight: 700; letter-spacing: -0.01em; }
-    .tabcard span { display: block; margin-top: 6px; font-size: 15px; color: var(--text-2); }
-    .tabcard .tag { display: inline-block; margin-bottom: 12px; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); }
-
-    /* Sports table */
-    .sports { margin-top: 56px; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
-    .sports-row { display: grid; grid-template-columns: 210px 1fr; gap: 24px; padding: 22px 28px; border-top: 1px solid var(--line); }
-    .sports-row:first-child { border-top: 0; }
-    .sports-row:nth-child(odd) { background: rgba(255,255,255,.015); }
-    .sports-row b { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; }
-    .sports-row b small { display: block; margin-top: 4px; font-size: 13px; font-weight: 500; color: var(--text-3); letter-spacing: 0; }
-    .chiprow { display: flex; flex-wrap: wrap; gap: 8px; align-content: start; }
-    .chiprow span { padding: 6px 12px; border-radius: 999px; font-size: 14px; color: var(--text-2); border: 1px solid var(--line-2); background: rgba(255,255,255,.02); }
-    .chiprow span.hot { color: var(--text); border-color: rgba(229,72,77,.5); background: rgba(229,72,77,.08); }
-    .sports-note { margin-top: 18px; font-size: 14px; color: var(--text-3); }
-
-    @media (max-width: 980px) {
-      .feature, .feature.flip { grid-template-columns: 1fr; gap: 36px; }
-      .feature.flip > :first-child { order: 0; }
-      .tabs-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 720px) {
-      .sh-hero { padding-top: 116px; }
-      .sh-hero-art { padding: 0 16px; margin-top: 44px; }
-      .chapters { top: 64px; }
-      .chapter { padding-top: 96px; scroll-margin-top: 112px; }
-      .feature { margin-top: 44px; }
-      .tabs-grid { grid-template-columns: 1fr; }
-      .sports-row { grid-template-columns: 1fr; gap: 12px; padding: 20px; }
-      .media.pair { gap: 10px; }
-    }
-  </style>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-condensed-800.woff2" crossorigin />
+  <link rel="stylesheet" href="/css/home.css?v=9" />
+  <link rel="stylesheet" href="/css/page.css?v=1" />
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
-</svg>
+<div class="navwrap" data-nav>
+  <header class="nav wrap">
+    <a class="brand" href="/" aria-label="TivEPG home">
+      <img src="/media/logo-mark.webp" alt="" width="32" height="32" />
+      <span>Tiv<span class="epg">EPG</span></span>
+    </a>
+    <nav id="menu" aria-label="Main">
+      <a href="/sportshub">Sports Hub</a>
+      <a href="/#guide">TV Guide</a>
+      <a href="/apple-tv-iptv-app">Apple TV</a>
+      <a href="/#try">Try it</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/help/">TivEPG Remote</a>
+    </nav>
+    <a class="pill-solid" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Get the app</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 8h18"/><path d="M3 16h18"/></svg>
+    </button>
+  </header>
+</div>
 
-<header class="nav" id="nav">
+<main id="main">
+
+<section class="stagey orange hero sub">
   <div class="wrap">
-    <a href="/" class="brand"><img src="/media/logo-mark.webp" alt="" width="30" height="30" />Tiv<span class="epg">EPG</span></a>
-    <ul class="nav-links">
-      <li><a href="/#iphone">iPhone</a></li>
-      <li><a href="/#ipad">iPad</a></li>
-      <li><a href="/#apple-tv">Apple TV</a></li>
-      <li><a href="/#key-features">Features</a></li>
-      <li><a href="/sportshub" class="current" aria-current="page">Sports Hub</a></li>
-      <li><a href="/help/">Remote</a></li>
-      <li><a href="/#faq">FAQ</a></li>
-      <li><a class="nav-get" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Download</a></li>
-    </ul>
+    <p class="name">Sports Hub</p>
+    <h1 class="shout">The whole matchday.<br /><em>Beside the game.</em></h1>
+    <p class="say">Every fixture and score, the channel showing it, live stats and tables around the picture, and every goal one press from a replay. Built into the player you already watch on.</p>
+    <div class="hero-act">
+      <a class="appstore" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
+          <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+    </div>
   </div>
-</header>
+  <div class="screen tv"><img src="/media/feature/live-tv-scores-1400.webp" srcset="/media/feature/live-tv-scores-900.webp 900w, /media/feature/live-tv-scores-1400.webp 1400w" sizes="(max-width: 760px) 95vw, 1060px" alt="SportsHub Live on Apple TV: the match in the corner, the live group table on the right and the latest scores along the bottom" width="1400" height="788" fetchpriority="high" /></div>
+</section>
 
-<main>
-
-  <!-- ============ HERO ============ -->
-  <section class="sh-hero">
-    <div class="wrap">
-      <p class="eyebrow">Sports Hub</p>
-      <h1 class="display" style="margin-top:16px">The whole matchday.<br /><span class="accent">Beside the game.</span></h1>
-      <p class="lede">Every fixture and score, the channel showing it, live stats and tables around the picture, and every goal one press from a replay. Built into the player you already watch on.</p>
-    </div>
-    <div class="sh-hero-art">
-      <img src="screens/tv/live-tables.webp" alt="SportsHub Live on Apple TV: the match in the corner, the live group table on the right and the latest scores along the bottom" width="2000" height="1125" fetchpriority="high" />
-    </div>
-  </section>
-
-  <nav class="chapters" aria-label="Sports Hub features">
+<nav class="chapters" aria-label="Sports Hub features">
     <ul>
       <li><a href="#hub">The Hub</a></li>
       <li><a href="#channels">Find the channel</a></li>
@@ -198,16 +108,15 @@
     </ul>
   </nav>
 
-  <!-- ============ 1. THE HUB ============ -->
-  <section class="chapter" id="hub">
+  <section class="chapter dark" id="hub">
     <div class="wrap">
-      <div class="chapter-head reveal">
-        <p class="eyebrow">The Hub</p>
-        <h2 class="headline">Every fixture. Every score. <span class="accent">Live.</span></h2>
-        <p class="lede">One place for every competition you follow, from the Premier League to the Ashes to the Super Bowl.</p>
+      <div class="chapter-head">
+        <p class="name">The Hub</p>
+        <h2 class="shout">Every fixture. Every score. <em>Live.</em></h2>
+        <p class="say">One place for every competition you follow, from the Premier League to the Ashes to the Super Bowl.</p>
       </div>
 
-      <div class="feature reveal">
+      <div class="feature">
         <div>
           <h3>Your sports, <em>your way.</em></h3>
           <p>Pick a sport, then a league, then a team. Favourite a whole league and every one of its clubs comes with it.</p>
@@ -218,21 +127,20 @@
             <li><b>A live ticker</b> runs along the top with every game in play and today's whole card.</li>
           </ul>
         </div>
-        <div class="media pair">
-          <figure class="portrait"><img src="screens/iphone/01-hub.webp" alt="Sports Hub on iPhone: fixtures with live scores" loading="lazy" /></figure>
-          <figure class="portrait"><img src="screens/iphone/06-upcoming.webp" alt="Upcoming games across every sport with alerts" loading="lazy" /></figure>
+        <div class="media pair phones">
+          <figure class="d-phone"><img src="/media/feature/hub-phone.webp" alt="Sports Hub on iPhone: fixtures with live scores" width="780" height="1520" loading="lazy" /></figure>
+          <figure class="d-phone"><img src="/media/feature/upcoming-phone.webp" alt="Upcoming games across every sport with alerts" width="780" height="1517" loading="lazy" /></figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ 2. FIND THE CHANNEL ============ -->
-  <section class="chapter" id="channels">
+  <section class="chapter orange" id="channels">
     <div class="wrap">
-      <div class="feature flip reveal">
+      <div class="feature flip">
         <div>
-          <p class="eyebrow">Channel matching</p>
-          <h3 style="margin-top:14px">Tap a game. <em>We find the channel.</em></h3>
+          <p class="name">Channel matching</p>
+          <h3 class="shout">Tap a game. <em>We find the channel.</em></h3>
           <p>TivEPG reads your whole playlist and TV guide and lists every channel showing the game, so you never hunt through hundreds of channels again.</p>
           <ul class="facts">
             <li><b>Official broadcasters first</b>, then every other channel carrying it.</li>
@@ -242,22 +150,21 @@
           </ul>
         </div>
         <div class="media">
-          <figure><img src="screens/ipad/09-channels.webp" alt="Channel matching on iPad: official broadcasters for a game" loading="lazy" /></figure>
+          <figure class="d-pad"><img src="/media/feature/match-pad-1800.webp" srcset="/media/feature/match-pad-900.webp 900w, /media/feature/match-pad-1800.webp 1800w" sizes="(max-width: 980px) 92vw, 600px" alt="Channel matching on iPad: official broadcasters for a game" width="1800" height="1175" loading="lazy" /></figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ 3. SPORTSHUB LIVE ============ -->
-  <section class="chapter center" id="live">
+  <section class="chapter center blue" id="live">
     <div class="wrap">
-      <div class="chapter-head reveal">
-        <p class="eyebrow">SportsHub Live</p>
-        <h2 class="headline">Watch the game. <span class="accent">Follow every score.</span></h2>
-        <p class="lede">Open it on any channel, at any time. The picture slides into the corner and a live data feed wraps around it, the way a broadcaster's graphics do. Close it and you're back to full screen.</p>
+      <div class="chapter-head">
+        <p class="name">SportsHub Live</p>
+        <h2 class="shout">Watch the game. <em>Follow every score.</em></h2>
+        <p class="say">Open it on any channel, at any time. The picture slides into the corner and a live data feed wraps around it, the way a broadcaster's graphics do. Close it and you're back to full screen.</p>
       </div>
 
-      <div class="feature reveal" style="text-align:left">
+      <div class="feature">
         <div>
           <h3>Goals, <em>as they go in.</em></h3>
           <p>A scrolling ticker carries every game in play. When someone scores, the goal flashes up and lands on the latest-scores board.</p>
@@ -268,11 +175,11 @@
           </ul>
         </div>
         <div class="media">
-          <figure><img src="screens/tv/live-replays.webp" alt="SportsHub Live on Apple TV: the latest goals listed beside the game, with the live score and the ticker along the bottom" width="2000" height="1125" loading="lazy" /></figure>
+          <figure class="d-tv"><img src="/media/feature/live-tv-goals-1400.webp" srcset="/media/feature/live-tv-goals-900.webp 900w, /media/feature/live-tv-goals-1400.webp 1400w" sizes="(max-width: 980px) 92vw, 600px" alt="SportsHub Live on Apple TV: the latest goals listed beside the game, with the live score and the ticker along the bottom" width="1400" height="788" loading="lazy" /></figure>
         </div>
       </div>
 
-      <div class="tabs-grid reveal" style="text-align:left">
+      <div class="tabs-grid">
         <div class="tabcard"><span class="tag">Your match</span><b>Stats</b><span>Possession, shots, the lot, updating live. Leaderboard for golf, Order of Play for tennis, Timing for F1.</span></div>
         <div class="tabcard"><span class="tag">Your match</span><b>Lineups</b><span>Both team sheets laid out on the pitch, plus the bench.</span></div>
         <div class="tabcard"><span class="tag">Your match</span><b>Events &amp; Plays</b><span>Every goal, card and sub, or every scoring play in the NFL, NBA and NHL.</span></div>
@@ -283,20 +190,19 @@
         <div class="tabcard"><span class="tag">Everything else</span><b>My Teams</b><span>Your clubs' latest and next games, wherever they're playing.</span></div>
       </div>
 
-      <div class="media pair reveal" style="margin-top:28px">
-        <figure><img src="screens/ipad/06-live-tables.webp" alt="SportsHub Live on iPad: live table and latest scores beside the game" loading="lazy" /></figure>
-        <figure><img src="screens/ipad/07-live-lineups.webp" alt="SportsHub Live on iPad: line-ups beside the game" loading="lazy" /></figure>
+      <div class="media pair wide">
+        <figure class="d-pad"><img src="/media/feature/live-pad-scores-1400.webp" srcset="/media/feature/live-pad-scores-900.webp 900w, /media/feature/live-pad-scores-1400.webp 1400w" sizes="(max-width: 980px) 92vw, 600px" alt="SportsHub Live on iPad: live table and latest scores beside the game" width="1400" height="786" loading="lazy" /></figure>
+        <figure class="d-pad"><img src="/media/feature/live-pad-lineups-1400.webp" srcset="/media/feature/live-pad-lineups-900.webp 900w, /media/feature/live-pad-lineups-1400.webp 1400w" sizes="(max-width: 980px) 92vw, 600px" alt="SportsHub Live on iPad: line-ups beside the game" width="1400" height="786" loading="lazy" /></figure>
       </div>
     </div>
   </section>
 
-  <!-- ============ 4. REPLAY ============ -->
-  <section class="chapter" id="replay">
+  <section class="chapter dark" id="replay">
     <div class="wrap">
-      <div class="feature reveal">
+      <div class="feature">
         <div>
-          <p class="eyebrow">Replay</p>
-          <h3 style="margin-top:14px">Missed the goal? <em>Press it.</em></h3>
+          <p class="name">Replay</p>
+          <h3 class="shout">Missed the goal? <em>Press it.</em></h3>
           <p>Every key moment is listed as it happens. Press one and TivEPG rewinds your channel's catch-up to just before it, so you see it the way it was broadcast.</p>
           <ul class="facts">
             <li><b>Goals, cards, VAR calls, the foul behind a penalty, kick-offs</b>, each with its team's crest and colour.</li>
@@ -307,23 +213,22 @@
           </ul>
         </div>
         <div class="media">
-          <figure><img src="screens/sports/replay.webp" alt="Replay on Apple TV: the goal replayed from catch-up, with the live channel in the corner" width="2000" height="1125" loading="lazy" /></figure>
+          <figure class="d-tv"><img src="/media/feature/live-tv-replay-1400.webp" srcset="/media/feature/live-tv-replay-900.webp 900w, /media/feature/live-tv-replay-1400.webp 1400w" sizes="(max-width: 980px) 92vw, 600px" alt="Replay on Apple TV: the goal replayed from catch-up, with the live channel in the corner" width="1400" height="788" loading="lazy" /></figure>
           <div class="media pair">
-            <figure><img src="screens/tv/replay-ready.webp" alt="The Replays tab in SportsHub Live getting a goal ready to play" width="2000" height="1125" loading="lazy" /></figure>
-            <figure><img src="screens/sports/replay-back.webp" alt="A replay playing, with Select or Menu to go back to live" width="2000" height="1125" loading="lazy" /></figure>
+            <figure class="d-tv"><img src="/screens/tv/replay-ready.webp" alt="The Replays tab in SportsHub Live getting a goal ready to play" width="2000" height="1125" loading="lazy" /></figure>
+            <figure class="d-tv"><img src="/screens/sports/replay-back.webp" alt="A replay playing, with Select or Menu to go back to live" width="2000" height="1125" loading="lazy" /></figure>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ 5. HIGHLIGHTS ============ -->
-  <section class="chapter" id="highlights">
+  <section class="chapter orange" id="highlights">
     <div class="wrap">
-      <div class="feature flip reveal">
+      <div class="feature flip">
         <div>
-          <p class="eyebrow">Highlights</p>
-          <h3 style="margin-top:14px">Missed the game? <em>Watch it back.</em></h3>
+          <p class="name">Highlights</p>
+          <h3 class="shout">Missed the game? <em>Watch it back.</em></h3>
           <p>Every finished game from the last two weeks that has highlights, sorted the way you follow sport.</p>
           <ul class="facts">
             <li><b>Latest</b>, then <b>Your Teams</b>, then a row for every competition you follow.</li>
@@ -333,21 +238,20 @@
             <li><b>Cycling</b> gets its own highlights, filed by race and stage.</li>
           </ul>
         </div>
-        <div class="media pair">
-          <figure class="portrait"><img src="screens/iphone/05-highlights.webp" alt="Highlights on iPhone: latest clips and your teams" loading="lazy" /></figure>
-          <figure class="portrait"><img src="screens/sports/full-match.webp" alt="Highlights on iPhone: a finished game with its full match listed on every channel that has it on catch-up" width="920" height="2000" loading="lazy" /></figure>
+        <div class="media pair phones">
+          <figure class="d-phone"><img src="/media/feature/highlights.webp" alt="Highlights on iPhone: latest clips and your teams" width="600" height="1032" loading="lazy" /></figure>
+          <figure class="d-phone"><img src="/media/feature/full-match.webp" alt="Highlights on iPhone: a finished game with its full match listed on every channel that has it on catch-up" width="640" height="904" loading="lazy" /></figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ 6. MATCH CENTRE ============ -->
-  <section class="chapter" id="match-centre">
+  <section class="chapter dark" id="match-centre">
     <div class="wrap">
-      <div class="feature reveal">
+      <div class="feature">
         <div>
-          <p class="eyebrow">Match Centre</p>
-          <h3 style="margin-top:14px">Team news, <em>the moment it lands.</em></h3>
+          <p class="name">Match Centre</p>
+          <h3 class="shout">Team news, <em>the moment it lands.</em></h3>
           <p>Every game has its own page, with the channels to watch it at the top and everything about it underneath.</p>
           <ul class="facts">
             <li><b>Summary, Stats, Lineups, Table, H2H &amp; Form and Scores</b>, plus Replay once it's under way.</li>
@@ -356,21 +260,20 @@
             <li><b>Player of the match</b>, recent form and head-to-head when the data has it.</li>
           </ul>
         </div>
-        <div class="media pair">
-          <figure class="portrait"><img src="screens/iphone/08-lineups.webp" alt="Match Centre on iPhone: line-ups on the pitch" loading="lazy" /></figure>
-          <figure class="portrait"><img src="screens/iphone/02-channels.webp" alt="Match Centre on iPhone: channels showing the game" loading="lazy" /></figure>
+        <div class="media pair phones">
+          <figure class="d-phone"><img src="/media/feature/lineups-phone.webp" alt="Match Centre on iPhone: line-ups on the pitch" width="780" height="1587" loading="lazy" /></figure>
+          <figure class="d-phone"><img src="/media/feature/match-phone.webp" alt="Match Centre on iPhone: channels showing the game" width="780" height="1587" loading="lazy" /></figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ 7. TABLES & TEAMS ============ -->
-  <section class="chapter" id="tables">
+  <section class="chapter orange" id="tables">
     <div class="wrap">
-      <div class="feature flip reveal">
+      <div class="feature flip">
         <div>
-          <p class="eyebrow">Live tables &amp; team pages</p>
-          <h3 style="margin-top:14px">The table moves <em>as the goals go in.</em></h3>
+          <p class="name">Live tables &amp; team pages</p>
+          <h3 class="shout">The table moves <em>as the goals go in.</em></h3>
           <p>League tables are worked out from the live scores, so you see where everyone would finish if it ended now, not where they stood this morning.</p>
           <ul class="facts">
             <li><b>Live positions</b> across every league with games in play.</li>
@@ -379,24 +282,23 @@
             <li><b>Open a team</b> from any table row, or tap a crest on a match page.</li>
           </ul>
         </div>
-        <div class="media pair">
-          <figure class="portrait"><img src="screens/sports/match-summary.webp" alt="Match Centre on iPhone: the previous leg, the aggregate, head-to-head and each team's form" width="920" height="2000" loading="lazy" /></figure>
-          <figure class="portrait"><img src="screens/sports/live-table.webp" alt="A live group table on iPhone, with each team's current score beside it" width="920" height="2000" loading="lazy" /></figure>
+        <div class="media pair phones">
+          <figure class="d-phone"><img src="/media/feature/match-summary-phone.webp" alt="Match Centre on iPhone: the previous leg, the aggregate, head-to-head and each team's form" width="780" height="1138" loading="lazy" /></figure>
+          <figure class="d-phone"><img src="/media/feature/live-table-phone.webp" alt="A live group table on iPhone, with each team's current score beside it" width="780" height="1138" loading="lazy" /></figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ 8. SPORTS ============ -->
-  <section class="chapter" id="sports">
+  <section class="chapter dark" id="sports">
     <div class="wrap">
-      <div class="chapter-head reveal">
-        <p class="eyebrow">Sports</p>
-        <h2 class="headline">From kick-off <span class="accent">to the 18th green.</span></h2>
-        <p class="lede">Every sport gets fixtures, results and the channels showing it. These get live data you can open while you watch.</p>
+      <div class="chapter-head">
+        <p class="name">Sports</p>
+        <h2 class="shout">From kick-off <em>to the 18th green.</em></h2>
+        <p class="say">Every sport gets fixtures, results and the channels showing it. These get live data you can open while you watch.</p>
       </div>
 
-      <div class="sports reveal">
+      <div class="sports">
         <div class="sports-row"><b>Football<small>Premier League to the World Cup</small></b>
           <div class="chiprow"><span class="hot">Live stats</span><span class="hot">Replay</span><span>Line-ups &amp; formations</span><span>Match timeline</span><span>Live tables</span><span>Form &amp; H2H</span><span>Brackets &amp; aggregates</span><span>Highlights</span></div></div>
         <div class="sports-row"><b>Cricket<small>Tests, ODIs, T20s, franchise leagues</small></b>
@@ -420,92 +322,55 @@
     </div>
   </section>
 
-  <!-- ============ CTA ============ -->
-  <section class="final">
-    <div class="wrap reveal">
-      <img class="icon" src="/media/app-icon.webp" alt="" width="96" height="96" loading="lazy" />
-      <h2 class="headline">Kick-off is waiting.</h2>
-      <div class="hero-cta">
-        <a class="btn btn-store" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
-          <svg><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span>
+<section class="final orange">
+  <img class="final-icon" src="/media/app-icon.webp" alt="" width="88" height="88" loading="lazy" />
+  <h2 class="shout">Kick-off is waiting.</h2>
+  <div class="final-act">
+    <a class="appstore" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
+          <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
         </a>
-        <a class="btn btn-ghost" href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Join the Discord</a>
-      </div>
-      <p class="fine">TivEPG is a player only. No channels, streams or subscriptions are included.</p>
-    </div>
-  </section>
+    <a class="ghost" href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Join the Discord</a>
+  </div>
+  <p class="fine">TivEPG is a player only. No channels, streams or subscriptions are included.</p>
+</section>
+
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>&copy; 2026 TivEPG</span>
-    <nav>
-      <a href="/">Home</a>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <div class="brand"><img src="/media/logo-mark.webp" alt="" width="26" height="26" /><span>Tiv<span class="epg">EPG</span></span></div>
+      <p>TivEPG is a player and doesn't include channels. Add your own Xtream Codes login or M3U playlist.</p>
+    </div>
+    <nav aria-label="Guides">
+      <b>Guides</b>
+      <a href="/iphone-iptv-app">IPTV app for iPhone</a>
+      <a href="/ipad-iptv-app">IPTV app for iPad</a>
+      <a href="/apple-tv-iptv-app">TiviMate alternative for Apple TV</a>
+      <a href="/tivimate-alternative">TiviMate alternative for iOS</a>
+      <a href="/how-to-watch-iptv-on-iphone">How to watch IPTV on iPhone</a>
+      <a href="/best-iptv-player-for-iphone">Best IPTV players</a>
+      <a href="/iptv-player-with-epg">IPTV player with EPG</a>
+      <a href="/m3u-player-for-iphone">M3U player for iPhone</a>
+      <a href="/xtream-codes-player-ios">Xtream Codes player</a>
+    </nav>
+    <nav aria-label="TivEPG">
+      <b>TivEPG</b>
+      <a href="/sportshub">Sports Hub</a>
       <a href="/help/">TivEPG Remote</a>
+      <a href="/support">Support</a>
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
-      <a href="/support">Support</a>
-      <a href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Discord</a>
     </nav>
   </div>
 </footer>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Preview">
-  <button class="lightbox-close" type="button" aria-label="Close"><svg><use href="#i-close"/></svg></button>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Preview">
+  <button class="lightbox-close" type="button" aria-label="Close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   <div class="lightbox-body"></div>
 </div>
 
-<script>
-(() => {
-  const nav = document.getElementById('nav');
-  const onScroll = () => nav.classList.toggle('solid', window.scrollY > 24);
-  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
-
-  const io = new IntersectionObserver(entries => entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }), { rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-  // Screenshot slots: a placeholder until the image file exists
-  document.querySelectorAll('.slot img').forEach(img => {
-    const mark = () => img.closest('.slot').classList.add('missing');
-    if (img.complete && img.naturalWidth === 0) mark();
-    img.addEventListener('error', mark);
-    img.loading = 'eager';
-  });
-
-  // Chapter strip: highlight the chapter in view
-  const links = [...document.querySelectorAll('.chapters a')];
-  const chapters = links.map(a => document.querySelector(a.getAttribute('href')));
-  let current = null;
-  const spy = () => {
-    const line = innerHeight * 0.4;
-    let id = null;
-    chapters.forEach(c => { if (c.getBoundingClientRect().top <= line) id = c.id; });
-    if (id === current) return;
-    current = id;
-    links.forEach(a => {
-      const on = a.getAttribute('href') === '#' + id;
-      a.classList.toggle('active', on);
-      if (on) a.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
-    });
-  };
-  window.addEventListener('scroll', spy, { passive: true });
-  spy();
-
-  // Lightbox
-  const box = document.getElementById('lightbox');
-  const body = box.querySelector('.lightbox-body');
-  const close = () => { box.classList.remove('open'); document.body.style.overflow = ''; setTimeout(() => body.replaceChildren(), 250); };
-  document.querySelectorAll('.media figure, .sh-hero-art img').forEach(el => el.addEventListener('click', () => {
-    if (el.classList.contains('missing')) return;
-    const src = (el.tagName === 'IMG' ? el : el.querySelector('img'));
-    const img = new Image(); img.src = src.currentSrc || src.src; img.alt = src.alt;
-    body.replaceChildren(img); box.classList.add('open'); document.body.style.overflow = 'hidden';
-  }));
-  box.addEventListener('click', e => { if (e.target === box || e.target.closest('.lightbox-close')) close(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && box.classList.contains('open')) close(); });
-})();
-</script>
+<script src="/js/page.js?v=1" defer></script>
 </body>
 </html>

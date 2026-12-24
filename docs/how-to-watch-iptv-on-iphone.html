@@ -7,7 +7,7 @@
   <meta name="description" content="Step-by-step: how to watch IPTV on iPhone, iPad and Apple TV with an Xtream Codes login or M3U playlist, add an EPG guide, and fix common problems." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://tivepg.com/how-to-watch-iptv-on-iphone" />
-  <meta name="theme-color" content="#0A0E15" />
+  <meta name="theme-color" content="#FF8A24" />
   <meta name="apple-itunes-app" content="app-id=6755161632" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="TivEPG" />
@@ -86,150 +86,171 @@
   ]
 }
   </script>
-
-  <link rel="stylesheet" href="site.css?v=20261224" />
-  <link rel="stylesheet" href="/css/guide.css?v=1" />
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-condensed-800.woff2" crossorigin />
+  <link rel="stylesheet" href="/css/home.css?v=9" />
+  <link rel="stylesheet" href="/css/page.css?v=1" />
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></symbol>
-</svg>
+<div class="navwrap" data-nav>
+  <header class="nav wrap">
+    <a class="brand" href="/" aria-label="TivEPG home">
+      <img src="/media/logo-mark.webp" alt="" width="32" height="32" />
+      <span>Tiv<span class="epg">EPG</span></span>
+    </a>
+    <nav id="menu" aria-label="Main">
+      <a href="/sportshub">Sports Hub</a>
+      <a href="/#guide">TV Guide</a>
+      <a href="/apple-tv-iptv-app">Apple TV</a>
+      <a href="/#try">Try it</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/help/">TivEPG Remote</a>
+    </nav>
+    <a class="pill-solid" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Get the app</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 8h18"/><path d="M3 16h18"/></svg>
+    </button>
+  </header>
+</div>
 
-<header class="nav" id="nav">
+<main id="main">
+
+<section class="stagey orange hero sub">
   <div class="wrap">
-    <a href="/" class="brand"><img src="/media/logo-mark.webp" alt="" width="30" height="30" />Tiv<span class="epg">EPG</span></a>
-    <ul class="nav-links">
-      <li><a href="/iphone-iptv-app">iPhone</a></li>
-      <li><a href="/ipad-iptv-app">iPad</a></li>
-      <li><a href="/apple-tv-iptv-app">Apple TV</a></li>
-      <li><a href="/sportshub">Sports Hub</a></li>
-      <li><a href="/help/">Remote</a></li>
-      <li><a class="nav-get" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Download</a></li>
-    </ul>
-  </div>
-</header>
-
-<main>
-  <section class="lp-hero">
-    <div class="wrap">
-      <p class="eyebrow">Set-up guide</p>
-      <h1 class="headline">How to watch IPTV on <span class="accent">iPhone, iPad and Apple TV.</span></h1>
-      <p class="lede">Everything you need to get your IPTV playlist running on Apple devices, from the details to ask your provider for to adding a TV guide.</p>
-      <div class="hero-cta">
-        <a class="btn btn-store" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632"><svg><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
-        <a class="btn btn-ghost" href="/">See everything it does</a>
-      </div>
+    <p class="name">Set-up guide</p>
+    <h1 class="shout">How to watch IPTV on <em>iPhone, iPad and Apple TV.</em></h1>
+    <p class="say">Everything you need to get your IPTV playlist running on Apple devices, from the details to ask your provider for to adding a TV guide.</p>
+    <div class="hero-act">
+      <a class="appstore" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
+          <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+      <a class="ghost" href="/">See everything it does</a>
     </div>
-  </section>
-
-  <div class="lp-art phones">
-    <img src="screens/iphone/04-guide.webp" alt="IPTV TV guide on iPhone after setting up a playlist" loading="eager" decoding="async" />
-    <img src="screens/iphone/02-channels.webp" alt="Channels found for a game in the TivEPG IPTV app" loading="lazy" decoding="async" />
-    <img src="screens/iphone/07-live.webp" alt="Watching IPTV on iPhone with live stats" loading="lazy" decoding="async" />
   </div>
+  <div class="trio">
+    <div class="screen phone"><img src="/media/feature/guide-phone.webp" alt="IPTV TV guide on iPhone after setting up a playlist" width="780" height="1543" fetchpriority="high" /></div>
+    <div class="screen phone"><img src="/media/feature/match-phone.webp" alt="Channels found for a game in the TivEPG IPTV app" width="780" height="1587" loading="lazy" /></div>
+    <div class="screen phone"><img src="/media/feature/upcoming-phone.webp" alt="Upcoming games across every sport in TivEPG on iPhone" width="780" height="1517" loading="lazy" /></div>
+  </div>
+</section>
 
-  <article class="lp-body">
-
-    <h2>What you need</h2>
-    <ul>
-      <li><b>An IPTV player app.</b> Apple devices don't play IPTV playlists on their own. This guide uses <a href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">TivEPG</a>, which is free to download.</li>
-      <li><b>Your playlist details from your provider.</b> One of these:
+<article class="prose">
+  <h2>What you need</h2>
+  <ul>
+    <li><b>An IPTV player app.</b> Apple devices don't play IPTV playlists on their own. This guide uses <a href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">TivEPG</a>, which is free to download.</li>
+    <li><b>Your playlist details from your provider.</b> One of these:
         <ul>
-          <li><b>Xtream Codes:</b> a server URL (for example <code>http://example.com:8080</code>), a username and a password.</li>
-          <li><b>M3U:</b> a playlist URL ending in <code>.m3u</code> or <code>.m3u8</code>, or a <code>get.php?...</code> link, and optionally an <b>EPG / XMLTV</b> URL for the guide.</li>
-        </ul>
-      </li>
-    </ul>
-    <p>If your provider gives you both, use Xtream Codes. It brings the guide, catch-up, movies and series with it automatically.</p>
+<li><b>Xtream Codes:</b> a server URL (for example <code>http://example.com:8080</code>), a username and a password.</li>
+<li><b>M3U:</b> a playlist URL ending in <code>.m3u</code> or <code>.m3u8</code>, or a <code>get.php?...</code> link, and optionally an <b>EPG / XMLTV</b> URL for the guide.</li>
+</ul>
+</li>
+  </ul>
+  <p>If your provider gives you both, use Xtream Codes. It brings the guide, catch-up, movies and series with it automatically.</p>
 
-    <h2>Step 1: Install the app</h2>
-    <p>Get <a href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">TivEPG on the App Store</a>. One download covers iPhone, iPad and Apple TV.</p>
+  <h2>Step 1: Install the app</h2>
+  <p>Get <a href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">TivEPG on the App Store</a>. One download covers iPhone, iPad and Apple TV.</p>
 
-    <h2>Step 2: Add your playlist</h2>
-    <h3>Xtream Codes</h3>
-    <ol>
-      <li>Open <b>Settings → Playlists → Add Playlist</b>.</li>
-      <li>Choose <b>Xtream Codes</b>.</li>
-      <li>Enter a <b>Name</b> (anything you like), the <b>Server URL</b>, <b>Username</b> and <b>Password</b>.</li>
-      <li>Save. Your channels, guide, movies and series load in the background.</li>
-    </ol>
-    <h3>M3U playlist</h3>
-    <ol>
-      <li>Open <b>Settings → Playlists → Add Playlist</b>.</li>
-      <li>Choose <b>M3U Playlist</b>.</li>
-      <li>Paste the <b>Playlist URL</b>. If you have a guide link, paste it into <b>Guide URL</b>.</li>
-      <li>Save.</li>
-    </ol>
+  <h2>Step 2: Add your playlist</h2>
+  <h3>Xtream Codes</h3>
+  <ol class="steps">
+    <li>Open <b>Settings → Playlists → Add Playlist</b>.</li>
+    <li>Choose <b>Xtream Codes</b>.</li>
+    <li>Enter a <b>Name</b> (anything you like), the <b>Server URL</b>, <b>Username</b> and <b>Password</b>.</li>
+    <li>Save. Your channels, guide, movies and series load in the background.</li>
+  </ol>
+  <h3>M3U playlist</h3>
+  <ol class="steps">
+    <li>Open <b>Settings → Playlists → Add Playlist</b>.</li>
+    <li>Choose <b>M3U Playlist</b>.</li>
+    <li>Paste the <b>Playlist URL</b>. If you have a guide link, paste it into <b>Guide URL</b>.</li>
+    <li>Save.</li>
+  </ol>
 
-    <h2>Step 3 (Apple TV): skip the on-screen keyboard</h2>
-    <p>On Apple TV open <b>Settings → TivEPG Remote</b>. It shows a 6-digit number. On your phone or computer go to <a href="/help/">tivepg.com/help</a>, enter the number and add the playlist with a real keyboard. This also works for setting up a parent's or friend's TV from anywhere.</p>
+  <h2>Step 3 (Apple TV): skip the on-screen keyboard</h2>
+  <p>On Apple TV open <b>Settings → TivEPG Remote</b>. It shows a 6-digit number. On your phone or computer go to <a href="/help/">tivepg.com/help</a>, enter the number and add the playlist with a real keyboard. This also works for setting up a parent's or friend's TV from anywhere.</p>
 
-    <h2>Step 4: Find the game</h2>
-    <p>Open the <a href="/sportshub">Sports Hub</a>, pick a fixture and TivEPG searches your playlist and guide for the channels showing it, official broadcasters first.</p>
+  <h2>Step 4: Find the game</h2>
+  <p>Open the <a href="/sportshub">Sports Hub</a>, pick a fixture and TivEPG searches your playlist and guide for the channels showing it, official broadcasters first.</p>
 
-    <h2>Fixing common problems</h2>
-    <h3>The guide is empty</h3>
-    <p>For M3U playlists, add your provider's EPG / XMLTV URL in the playlist settings. Big guides can take a minute to load the first time. More in <a href="/iptv-player-with-epg">how the guide works</a>.</p>
-    <h3>"Login failed" with Xtream Codes</h3>
-    <p>Check the server URL includes <code>http://</code> and the port (for example <code>:8080</code>) exactly as your provider sent it, with no trailing spaces in the username or password.</p>
-    <h3>A channel buffers or stops</h3>
-    <p>Try the channel's other sources if it has them, or switch the player engine in the playback settings. If every channel struggles, it is usually the provider or your connection.</p>
-    <p>Still stuck? Ask in the <a href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Discord</a> or see <a href="/support">Support</a>.</p>
+  <h2>Fixing common problems</h2>
+  <h3>The guide is empty</h3>
+  <p>For M3U playlists, add your provider's EPG / XMLTV URL in the playlist settings. Big guides can take a minute to load the first time. More in <a href="/iptv-player-with-epg">how the guide works</a>.</p>
+  <h3>"Login failed" with Xtream Codes</h3>
+  <p>Check the server URL includes <code>http://</code> and the port (for example <code>:8080</code>) exactly as your provider sent it, with no trailing spaces in the username or password.</p>
+  <h3>A channel buffers or stops</h3>
+  <p>Try the channel's other sources if it has them, or switch the player engine in the playback settings. If every channel struggles, it is usually the provider or your connection.</p>
+  <p>Still stuck? Ask in the <a href="https://discord.gg/CvKnmsVUdM" rel="noopener" target="_blank">Discord</a> or see <a href="/support">Support</a>.</p>
 
+  <h2>Questions</h2>
+  <div class="qa">
+    <details><summary><h3>Can you watch IPTV on an iPhone?</h3><span aria-hidden="true">+</span></summary><p>Yes. Install an IPTV player such as TivEPG from the App Store and add your provider's Xtream Codes login or M3U playlist.</p></details>
+    <details><summary><h3>How do I add an M3U link on iPhone?</h3><span aria-hidden="true">+</span></summary><p>In TivEPG open Settings, Playlists, Add Playlist, choose M3U Playlist, paste the URL and save. Add an EPG URL for the TV guide.</p></details>
+    <details><summary><h3>What is the difference between Xtream Codes and M3U?</h3><span aria-hidden="true">+</span></summary><p>An M3U is a list of channel links. Xtream Codes is a login to your provider's panel, which also brings the TV guide, catch-up, movies and series automatically.</p></details>
+    <details><summary><h3>How do I get IPTV on Apple TV?</h3><span aria-hidden="true">+</span></summary><p>Install TivEPG on the Apple TV, then add your playlist in Settings, Playlists, or use TivEPG Remote to add it from your phone at tivepg.com/help.</p></details>
+  </div>
+  <div class="guides">
+    <p>More guides</p>
+    <nav aria-label="More guides">
+<a href="/iphone-iptv-app">iPhone</a>
+<a href="/ipad-iptv-app">iPad</a>
+<a href="/apple-tv-iptv-app">Apple TV</a>
+<a href="/iptv-player-with-epg">EPG guide</a>
+<a href="/m3u-player-for-iphone">M3U player</a>
+<a href="/xtream-codes-player-ios">Xtream Codes</a>
+<a href="/tivimate-alternative">TiviMate alternative</a>
+<a class="current" href="/how-to-watch-iptv-on-iphone">Set-up guide</a>
+<a href="/best-iptv-player-for-iphone">Best IPTV players</a>
+</nav>
+  </div>
+</article>
+<div class="page-end"></div>
 
-    <h2>Questions</h2>
-    <h3>Can you watch IPTV on an iPhone?</h3>
-    <p>Yes. Install an IPTV player such as TivEPG from the App Store and add your provider&#x27;s Xtream Codes login or M3U playlist.</p>
-    <h3>How do I add an M3U link on iPhone?</h3>
-    <p>In TivEPG open Settings, Playlists, Add Playlist, choose M3U Playlist, paste the URL and save. Add an EPG URL for the TV guide.</p>
-    <h3>What is the difference between Xtream Codes and M3U?</h3>
-    <p>An M3U is a list of channel links. Xtream Codes is a login to your provider&#x27;s panel, which also brings the TV guide, catch-up, movies and series automatically.</p>
-    <h3>How do I get IPTV on Apple TV?</h3>
-    <p>Install TivEPG on the Apple TV, then add your playlist in Settings, Playlists, or use TivEPG Remote to add it from your phone at tivepg.com/help.</p>
+<section class="final orange">
+  <img class="final-icon" src="/media/app-icon.webp" alt="" width="88" height="88" loading="lazy" />
+  <p class="shout">Kick-off is closer than you think.</p>
+  <div class="final-act">
+    <a class="appstore" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
+          <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+    <a class="ghost" href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Join the Discord</a>
+  </div>
+  <p class="fine">TivEPG is a player only. No channels, streams or subscriptions are included. Use it with a playlist you have the rights to watch.</p>
+</section>
 
-    <div class="lp-cta">
-      <a class="btn btn-store" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632"><svg><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
-      <a class="btn btn-ghost" href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Join the Discord</a>
-    </div>
-    <p style="font-size:14px;color:var(--text-3)">TivEPG is a player only. No channels, streams or subscriptions are included. Use it with a playlist you have the rights to watch.</p>
-
-    <div class="lp-guides">
-      <p>More guides</p>
-      <nav>
-        <a href="/iphone-iptv-app">iPhone</a>
-        <a href="/ipad-iptv-app">iPad</a>
-        <a href="/apple-tv-iptv-app">Apple TV</a>
-        <a href="/iptv-player-with-epg">EPG guide</a>
-        <a href="/m3u-player-for-iphone">M3U player</a>
-        <a href="/xtream-codes-player-ios">Xtream Codes</a>
-        <a href="/tivimate-alternative">TiviMate alternative</a>
-        <a href="/how-to-watch-iptv-on-iphone" class="current">Set-up guide</a>
-        <a href="/best-iptv-player-for-iphone">Best IPTV players</a>
-      </nav>
-    </div>
-  </article>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>&copy; 2026 TivEPG</span>
-    <nav>
-      <a href="/sportshub">Sports Hub</a>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <div class="brand"><img src="/media/logo-mark.webp" alt="" width="26" height="26" /><span>Tiv<span class="epg">EPG</span></span></div>
+      <p>TivEPG is a player and doesn't include channels. Add your own Xtream Codes login or M3U playlist.</p>
+    </div>
+    <nav aria-label="Guides">
+      <b>Guides</b>
       <a href="/iphone-iptv-app">IPTV app for iPhone</a>
-      <a href="/apple-tv-iptv-app">IPTV for Apple TV</a>
-      <a href="/tivimate-alternative">TiviMate alternative for Apple TV</a>
+      <a href="/ipad-iptv-app">IPTV app for iPad</a>
+      <a href="/apple-tv-iptv-app">TiviMate alternative for Apple TV</a>
+      <a href="/tivimate-alternative">TiviMate alternative for iOS</a>
+      <a href="/how-to-watch-iptv-on-iphone">How to watch IPTV on iPhone</a>
+      <a href="/best-iptv-player-for-iphone">Best IPTV players</a>
+      <a href="/iptv-player-with-epg">IPTV player with EPG</a>
+      <a href="/m3u-player-for-iphone">M3U player for iPhone</a>
+      <a href="/xtream-codes-player-ios">Xtream Codes player</a>
+    </nav>
+    <nav aria-label="TivEPG">
+      <b>TivEPG</b>
+      <a href="/sportshub">Sports Hub</a>
       <a href="/help/">TivEPG Remote</a>
+      <a href="/support">Support</a>
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
-      <a href="/support">Support</a>
     </nav>
   </div>
 </footer>
 
-<script>
-  (() => { const nav = document.getElementById('nav');
-    const f = () => nav.classList.toggle('solid', window.scrollY > 24); f(); addEventListener('scroll', f, {passive: true}); })();
-</script>
+<script src="/js/page.js?v=1" defer></script>
 </body>
 </html>

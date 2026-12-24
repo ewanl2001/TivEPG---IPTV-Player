@@ -7,7 +7,7 @@
   <meta name="description" content="Play an M3U or M3U8 IPTV playlist on iPhone, iPad and Apple TV with TivEPG. Paste the link, add an XMLTV guide, and get a full TV guide, favourites and Multiview." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://tivepg.com/m3u-player-for-iphone" />
-  <meta name="theme-color" content="#0A0E15" />
+  <meta name="theme-color" content="#FF8A24" />
   <meta name="apple-itunes-app" content="app-id=6755161632" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="TivEPG" />
@@ -78,115 +78,139 @@
   ]
 }
   </script>
-
-  <link rel="stylesheet" href="site.css?v=20261224" />
-  <link rel="stylesheet" href="/css/guide.css?v=1" />
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-condensed-800.woff2" crossorigin />
+  <link rel="stylesheet" href="/css/home.css?v=9" />
+  <link rel="stylesheet" href="/css/page.css?v=1" />
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></symbol>
-</svg>
+<div class="navwrap" data-nav>
+  <header class="nav wrap">
+    <a class="brand" href="/" aria-label="TivEPG home">
+      <img src="/media/logo-mark.webp" alt="" width="32" height="32" />
+      <span>Tiv<span class="epg">EPG</span></span>
+    </a>
+    <nav id="menu" aria-label="Main">
+      <a href="/sportshub">Sports Hub</a>
+      <a href="/#guide">TV Guide</a>
+      <a href="/apple-tv-iptv-app">Apple TV</a>
+      <a href="/#try">Try it</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/help/">TivEPG Remote</a>
+    </nav>
+    <a class="pill-solid" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Get the app</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 8h18"/><path d="M3 16h18"/></svg>
+    </button>
+  </header>
+</div>
 
-<header class="nav" id="nav">
+<main id="main">
+
+<section class="stagey orange hero sub">
   <div class="wrap">
-    <a href="/" class="brand"><img src="/media/logo-mark.webp" alt="" width="30" height="30" />Tiv<span class="epg">EPG</span></a>
-    <ul class="nav-links">
-      <li><a href="/iphone-iptv-app">iPhone</a></li>
-      <li><a href="/ipad-iptv-app">iPad</a></li>
-      <li><a href="/apple-tv-iptv-app">Apple TV</a></li>
-      <li><a href="/sportshub">Sports Hub</a></li>
-      <li><a href="/help/">Remote</a></li>
-      <li><a class="nav-get" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Download</a></li>
-    </ul>
+    <p class="name">M3U and M3U8 playlists</p>
+    <h1 class="shout">The M3U player for <em>iPhone and Apple TV.</em></h1>
+    <p class="say">Paste your M3U link into TivEPG and your channels turn into a proper TV guide, on iPhone, iPad and Apple TV.</p>
+    <div class="hero-act">
+      <a class="appstore" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
+          <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+      <a class="ghost" href="/">See everything it does</a>
+    </div>
   </div>
-</header>
-
-<main>
-  <section class="lp-hero">
-    <div class="wrap">
-      <p class="eyebrow">M3U and M3U8 playlists</p>
-      <h1 class="headline">The M3U player for <span class="accent">iPhone and Apple TV.</span></h1>
-      <p class="lede">Paste your M3U link into TivEPG and your channels turn into a proper TV guide, on iPhone, iPad and Apple TV.</p>
-      <div class="hero-cta">
-        <a class="btn btn-store" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632"><svg><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
-        <a class="btn btn-ghost" href="/">See everything it does</a>
-      </div>
-    </div>
-  </section>
-
-  <div class="lp-art phones">
-    <img src="screens/iphone/02-channels.webp" alt="M3U playlist channels in TivEPG on iPhone" loading="eager" decoding="async" />
-    <img src="screens/iphone/04-guide.webp" alt="TV guide from an M3U playlist on iPhone" loading="lazy" decoding="async" />
-    <img src="screens/iphone/03-watch.webp" alt="Playing an M3U8 stream on iPhone" loading="lazy" decoding="async" />
+  <div class="trio">
+    <div class="screen phone"><img src="/media/feature/match-phone.webp" alt="M3U playlist channels in TivEPG on iPhone" width="780" height="1587" fetchpriority="high" /></div>
+    <div class="screen phone"><img src="/media/feature/guide-phone.webp" alt="TV guide from an M3U playlist on iPhone" width="780" height="1543" loading="lazy" /></div>
+    <div class="screen phone"><img src="/media/feature/hub-phone.webp" alt="Sports Hub on iPhone with fixtures and scores" width="780" height="1520" loading="lazy" /></div>
   </div>
+</section>
 
-  <article class="lp-body">
-    <h2>Adding an M3U playlist</h2>
-    <ol>
-      <li>Open <b>Settings → Playlists → Add Playlist</b> and choose <b>M3U Playlist</b>.</li>
-      <li>Paste the <b>Playlist URL</b>. Links ending in <code>.m3u</code> or <code>.m3u8</code> and <code>get.php?...</code> links all work.</li>
-      <li>Paste your provider's guide link into <b>Guide URL</b>, if you have one.</li>
-      <li>Save. Channels appear in a few seconds and the guide fills in behind them.</li>
-    </ol>
-    <p>On Apple TV, <a href="/help/">TivEPG Remote</a> lets you paste the link from your phone instead of typing it with the Siri Remote.</p>
+<article class="prose">
+  <h2>Adding an M3U playlist</h2>
+  <ol class="steps">
+    <li>Open <b>Settings → Playlists → Add Playlist</b> and choose <b>M3U Playlist</b>.</li>
+    <li>Paste the <b>Playlist URL</b>. Links ending in <code>.m3u</code> or <code>.m3u8</code> and <code>get.php?...</code> links all work.</li>
+    <li>Paste your provider's guide link into <b>Guide URL</b>, if you have one.</li>
+    <li>Save. Channels appear in a few seconds and the guide fills in behind them.</li>
+  </ol>
+  <p>On Apple TV, <a href="/help/">TivEPG Remote</a> lets you paste the link from your phone instead of typing it with the Siri Remote.</p>
 
-    <h2>M3U or Xtream Codes?</h2>
-    <p>If your provider offers both, <a href="/xtream-codes-player-ios">Xtream Codes</a> is usually better: the guide, catch-up, movies and series come with it. If your M3U link comes from an Xtream Codes panel, TivEPG spots it and turns on catch-up anyway.</p>
+  <h2>M3U or Xtream Codes?</h2>
+  <p>If your provider offers both, <a href="/xtream-codes-player-ios">Xtream Codes</a> is usually better: the guide, catch-up, movies and series come with it. If your M3U link comes from an Xtream Codes panel, TivEPG spots it and turns on catch-up anyway.</p>
 
-    <h2>Big playlists</h2>
-    <p>Playlists with tens of thousands of channels are fine. Hide the categories you never watch in Settings, and they disappear from the guide too.</p>
+  <h2>Big playlists</h2>
+  <p>Playlists with tens of thousands of channels are fine. Hide the categories you never watch in Settings, and they disappear from the guide too.</p>
 
-    <h2>Questions</h2>
-    <h3>How do I play an M3U file on iPhone?</h3>
-    <p>Install an IPTV player such as TivEPG, open Settings, Playlists, Add Playlist, choose M3U Playlist and paste the link.</p>
-    <h3>Does TivEPG support M3U8?</h3>
-    <p>Yes. M3U and M3U8 playlist links both work, along with get.php links from IPTV providers.</p>
-    <h3>How do I add a TV guide to an M3U playlist?</h3>
-    <p>Paste your provider’s XMLTV link into the Guide URL field when you add the playlist, or later in the playlist settings.</p>
+  <h2>Questions</h2>
+  <div class="qa">
+    <details><summary><h3>How do I play an M3U file on iPhone?</h3><span aria-hidden="true">+</span></summary><p>Install an IPTV player such as TivEPG, open Settings, Playlists, Add Playlist, choose M3U Playlist and paste the link.</p></details>
+    <details><summary><h3>Does TivEPG support M3U8?</h3><span aria-hidden="true">+</span></summary><p>Yes. M3U and M3U8 playlist links both work, along with get.php links from IPTV providers.</p></details>
+    <details><summary><h3>How do I add a TV guide to an M3U playlist?</h3><span aria-hidden="true">+</span></summary><p>Paste your provider’s XMLTV link into the Guide URL field when you add the playlist, or later in the playlist settings.</p></details>
+  </div>
+  <div class="guides">
+    <p>More guides</p>
+    <nav aria-label="More guides">
+<a href="/iphone-iptv-app">iPhone</a>
+<a href="/ipad-iptv-app">iPad</a>
+<a href="/apple-tv-iptv-app">Apple TV</a>
+<a href="/iptv-player-with-epg">EPG guide</a>
+<a class="current" href="/m3u-player-for-iphone">M3U player</a>
+<a href="/xtream-codes-player-ios">Xtream Codes</a>
+<a href="/tivimate-alternative">TiviMate alternative</a>
+<a href="/how-to-watch-iptv-on-iphone">Set-up guide</a>
+<a href="/best-iptv-player-for-iphone">Best IPTV players</a>
+</nav>
+  </div>
+</article>
+<div class="page-end"></div>
 
-    <div class="lp-cta">
-      <a class="btn btn-store" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632"><svg><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
-      <a class="btn btn-ghost" href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Join the Discord</a>
-    </div>
-    <p style="font-size:14px;color:var(--text-3)">TivEPG is a player only. No channels, streams or subscriptions are included. Use it with a playlist you have the rights to watch.</p>
+<section class="final orange">
+  <img class="final-icon" src="/media/app-icon.webp" alt="" width="88" height="88" loading="lazy" />
+  <p class="shout">Kick-off is closer than you think.</p>
+  <div class="final-act">
+    <a class="appstore" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
+          <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+    <a class="ghost" href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Join the Discord</a>
+  </div>
+  <p class="fine">TivEPG is a player only. No channels, streams or subscriptions are included. Use it with a playlist you have the rights to watch.</p>
+</section>
 
-    <div class="lp-guides">
-      <p>More guides</p>
-      <nav>
-        <a href="/iphone-iptv-app">iPhone</a>
-        <a href="/ipad-iptv-app">iPad</a>
-        <a href="/apple-tv-iptv-app">Apple TV</a>
-        <a href="/iptv-player-with-epg">EPG guide</a>
-        <a href="/m3u-player-for-iphone" class="current">M3U player</a>
-        <a href="/xtream-codes-player-ios">Xtream Codes</a>
-        <a href="/tivimate-alternative">TiviMate alternative</a>
-        <a href="/how-to-watch-iptv-on-iphone">Set-up guide</a>
-        <a href="/best-iptv-player-for-iphone">Best IPTV players</a>
-      </nav>
-    </div>
-  </article>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>&copy; 2026 TivEPG</span>
-    <nav>
-      <a href="/sportshub">Sports Hub</a>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <div class="brand"><img src="/media/logo-mark.webp" alt="" width="26" height="26" /><span>Tiv<span class="epg">EPG</span></span></div>
+      <p>TivEPG is a player and doesn't include channels. Add your own Xtream Codes login or M3U playlist.</p>
+    </div>
+    <nav aria-label="Guides">
+      <b>Guides</b>
       <a href="/iphone-iptv-app">IPTV app for iPhone</a>
-      <a href="/apple-tv-iptv-app">IPTV for Apple TV</a>
-      <a href="/tivimate-alternative">TiviMate alternative for Apple TV</a>
+      <a href="/ipad-iptv-app">IPTV app for iPad</a>
+      <a href="/apple-tv-iptv-app">TiviMate alternative for Apple TV</a>
+      <a href="/tivimate-alternative">TiviMate alternative for iOS</a>
+      <a href="/how-to-watch-iptv-on-iphone">How to watch IPTV on iPhone</a>
+      <a href="/best-iptv-player-for-iphone">Best IPTV players</a>
+      <a href="/iptv-player-with-epg">IPTV player with EPG</a>
+      <a href="/m3u-player-for-iphone">M3U player for iPhone</a>
+      <a href="/xtream-codes-player-ios">Xtream Codes player</a>
+    </nav>
+    <nav aria-label="TivEPG">
+      <b>TivEPG</b>
+      <a href="/sportshub">Sports Hub</a>
       <a href="/help/">TivEPG Remote</a>
+      <a href="/support">Support</a>
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
-      <a href="/support">Support</a>
     </nav>
   </div>
 </footer>
 
-<script>
-  (() => { const nav = document.getElementById('nav');
-    const f = () => nav.classList.toggle('solid', window.scrollY > 24); f(); addEventListener('scroll', f, {passive: true}); })();
-</script>
+<script src="/js/page.js?v=1" defer></script>
 </body>
 </html>

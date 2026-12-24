@@ -1,14 +1,17 @@
-/* TivEPG Remote Help. Same palette, type and buttons as tivepg.com (docs/site.css). */
+/* TivEPG Remote Help. Same palette and type as tivepg.com (docs/css/home.css). */
+@font-face { font-family: 'Archivo Condensed'; font-weight: 800; font-display: swap; src: url(/fonts/archivo-condensed-800.woff2) format('woff2'); }
+@font-face { font-family: Inter; font-weight: 100 900; font-display: swap; src: url(/fonts/inter.woff2) format('woff2'); }
+@font-face { font-family: 'Inter Tight'; font-weight: 100 900; font-display: swap; src: url(/fonts/inter-tight.woff2) format('woff2'); }
 :root {
-  --ground: #0A0E15;
-  --ground-2: #0F1520;
-  --card: #121A27;
-  --card-2: #182234;
+  --ground: #06080B;
+  --ground-2: #0B0F13;
+  --card: #11161B;
+  --card-2: #1A2127;
   --line: rgba(255,255,255,0.08);
   --line-2: rgba(255,255,255,0.14);
   --text: #EEF2F7;
-  --text-2: #A9B4C4;
-  --text-3: #6F7B8D;
+  --text-2: #A9B4BD;
+  --text-3: #8C97A0;
   --blue: #5FB7E6;
   --brand-blue: #1E7CFF;
   --red: #E5484D;
@@ -22,7 +25,7 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   background: var(--ground);
   color: var(--text);
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   line-height: 1.5;
   font-size: 17px;
