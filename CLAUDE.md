@@ -15,7 +15,7 @@ Clean URLs: link pages without `.html` (`/iphone-iptv-app`, not `/iphone-iptv-ap
 | TivEPG Remote | `help/index.html` | `help/remote-help.css` (GENERATED) | `help/remote-help.js` (GENERATED) |
 | Try it demo (homepage `#try`) | loaded by `js/home.js` | inside the script | `try/demo.js` (GENERATED) |
 
-Homepage sections in `index.html`, by id: `try` (demo), `sports`, `guide`, `features` (bento), `devices`, reviews (`rev-h`), `faq`, final CTA, footer, `film` dialog.
+Homepage top: `.navwrap` header (links become a full-screen menu under 860px, `.menu-open` on `<html>`), `.hero` (stadium photo `media/stadium-*.webp`, headline font `fonts/archivo-condensed-800.woff2`; the `<h1>` is the "IPTV player for..." line, keep it for search), `.show` (device videos). Then by id: `try` (demo), `sports`, `guide`, `features` (bento), `devices`, reviews (`rev-h`), `faq`, final CTA, footer, `film` dialog.
 SEO lives in the `<head>` of `index.html`: title, meta description, canonical, Open Graph, gtag `G-1RVT0SKV1F`, JSON-LD (SoftwareApplication + FAQPage). Keep the FAQ JSON-LD in step with the visible FAQ.
 Images: `docs/screens/web/*.webp`, videos/posters: `docs/media/`, demo assets: `docs/media/demo/`.
 

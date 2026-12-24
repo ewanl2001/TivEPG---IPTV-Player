@@ -26,7 +26,9 @@
 
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="preload" as="image" href="media/tv-preview-poster.jpg" />
+  <link rel="preload" as="image" type="image/webp" href="/media/stadium-phone.webp" media="(max-width: 860px)" fetchpriority="high" />
+  <link rel="preload" as="image" type="image/webp" href="/media/stadium-1496.webp" media="(min-width: 860.1px)" fetchpriority="high" />
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-condensed-800.woff2" crossorigin />
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1RVT0SKV1F"></script>
@@ -118,52 +120,67 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/home.css?v=2" />
+  <link rel="stylesheet" href="/css/home.css?v=3" />
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<div class="navwrap">
+<div class="navwrap" data-nav>
   <header class="nav wrap">
     <a class="brand" href="/" aria-label="TivEPG home">
       <img src="apple-touch-icon.png" alt="" width="32" height="32" />
       <span>TivEPG</span>
     </a>
-    <nav aria-label="Main">
-      <a class="hide-sm" href="#try">Try it</a>
-      <a class="hide-sm" href="#sports">Sports Hub</a>
-      <a class="hide-sm" href="#guide">TV Guide</a>
-      <a class="hide-sm" href="#devices">Apple TV</a>
-      <a class="hide-sm" href="#faq">FAQ</a>
-      <a class="pill-outline" href="/help/">
-        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4FD1E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
-        TivEPG Remote
-      </a>
-      <a class="pill-solid" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Get the app</a>
+    <nav id="menu" aria-label="Main">
+      <a href="#try">Try it</a>
+      <a href="#sports">Sports Hub</a>
+      <a href="#guide">TV Guide</a>
+      <a href="#devices">Apple TV</a>
+      <a href="#faq">FAQ</a>
+      <a href="/help/">TivEPG Remote</a>
     </nav>
+    <a class="pill-solid" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">Get the app</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 8h18"/><path d="M3 16h18"/></svg>
+    </button>
   </header>
 </div>
 
 <main id="main">
 
-<section class="hero glow-a">
-  <p class="display">Your TV.<br /><span class="teal">Every sport.</span></p>
-  <h1 class="hero-line">IPTV player for iPhone, iPad &amp; Apple TV</h1>
+<section class="hero">
+  <picture class="hero-bg">
+    <source media="(max-width: 860px)" srcset="/media/stadium-phone.webp" width="670" height="832" type="image/webp" />
+    <img src="/media/stadium-1496.webp" alt="" width="1496" height="832" fetchpriority="high" />
+  </picture>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="hero-head">Never miss <br />kick-off</p>
+      <h1 class="hero-line">IPTV player for iPhone, iPad &amp; Apple TV</h1>
+      <div class="hero-act">
+        <a class="appstore" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
+          <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+        <div class="proof-line">
+          <span><span class="stars" aria-hidden="true">★★★★★</span><b>5.0</b> on the UK App Store</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span>Free to download · No account needed</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-phone"><img src="screens/web/iphone-hub.webp" alt="TivEPG Sports Hub on iPhone showing Saturday's Premier League fixtures" width="500" height="1030" /></div>
+  </div>
+</section>
+
+<section class="show" aria-labelledby="show-h">
+  <h2 id="show-h" class="sec">Your TV. Every sport.</h2>
   <p class="lede">A proper TV guide, every fixture and live score, and the channel showing the game, one press away. Bring your Xtream Codes or M3U playlist.</p>
   <div class="ctas">
-    <a class="appstore" href="https://apps.apple.com/gb/app/tivepg-iptv-player-sports-hub/id6755161632">
-      <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
-      <span><small>Download on the</small><b>App Store</b></span>
-    </a>
     <button class="ghost" type="button" data-film>
       <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg>
       Watch the 30s film
     </button>
-  </div>
-  <div class="proof-line">
-    <span><span class="stars" aria-hidden="true">★★★★★</span><b>5.0</b> on the UK App Store</span>
-    <span class="dot" aria-hidden="true"></span>
-    <span>Free to download · No account needed</span>
   </div>
 
   <div class="switch" role="tablist" aria-label="See it on">
@@ -175,10 +192,9 @@
   <div class="stage">
     <div class="dev dev-tv" data-panel="tv">
       <div class="tv-frame">
-        <video src="media/tv-preview.mp4#t=3" poster="media/tv-preview-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="TivEPG on Apple TV: live guide, Sports Hub and match centre" width="1280" height="720"></video>
+        <video src="media/tv-preview.mp4#t=3" poster="media/tv-preview-poster.jpg" muted loop playsinline preload="none" aria-label="TivEPG on Apple TV: live guide, Sports Hub and match centre" width="1280" height="720"></video>
       </div>
       <div class="tv-stand" aria-hidden="true"></div>
-      <div class="phone-float" aria-hidden="true"><img src="screens/web/iphone-hub.webp" alt="" width="500" height="1030" /></div>
     </div>
     <div class="dev dev-ipad" data-panel="ipad" hidden>
       <div class="pad-frame">
@@ -396,6 +412,6 @@
   <video controls playsinline preload="none" poster="media/film-poster.jpg" width="1280" height="720"></video>
 </dialog>
 
-<script src="/js/home.js?v=2" defer></script>
+<script src="/js/home.js?v=3" defer></script>
 </body>
 </html>

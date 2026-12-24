@@ -1,6 +1,26 @@
-/* tivepg.com homepage: device switch, hero video, scroll reveal, Try it demo loader, film dialog. */
+/* tivepg.com homepage: phone menu, device switch, hero video, scroll reveal, Try it demo loader, film dialog. */
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Header: clear over the hero photo, solid once scrolled
+  const root = document.documentElement;
+  const bar = document.querySelector('[data-nav]');
+  const onScroll = () => bar.classList.toggle('at-top', scrollY < 24);
+  onScroll();
+  addEventListener('scroll', onScroll, { passive: true });
+
+  // Phone menu
+  const menuBtn = bar.querySelector('.menu-btn');
+  const setMenu = open => {
+    root.classList.toggle('menu-open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+  };
+  menuBtn.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+  bar.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', e => {
+    if (e.key === 'Escape' && root.classList.contains('menu-open')) { setMenu(false); menuBtn.focus(); }
+  });
+  matchMedia('(min-width: 860.1px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
 
   // Device switch
   const tabs = document.querySelectorAll('.switch [data-dev]');
@@ -25,7 +45,6 @@
     if (e.isIntersecting && !reduce) v.play().catch(() => {}); else v.pause();
   }), { threshold: 0.15 });
   document.querySelectorAll('.stage video').forEach(v => vio.observe(v));
-  if (reduce) document.querySelectorAll('.stage video').forEach(v => { v.autoplay = false; v.pause(); });
 
   // Scroll reveal fallback (browsers without scroll-driven animations)
   if (!CSS.supports('animation-timeline: view()')) {
