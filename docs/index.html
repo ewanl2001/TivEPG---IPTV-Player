@@ -120,7 +120,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/home.css?v=6" />
+  <link rel="stylesheet" href="/css/home.css?v=7" />
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -195,13 +195,35 @@
 <section id="sportshub-live" class="stagey blue">
   <div class="wrap">
     <p class="name">SportsHub Live</p>
-    <h2 class="shout">Watch the game. <br /><em>Follow every stat.</em></h2>
+    <h2 class="shout">Watch the game. <br /><em>Follow every score.</em></h2>
     <p class="say">Keep the game playing while live scores, stats, line-ups and tables wrap around the picture. It&rsquo;s all in step with your stream, so no score gives a goal away before you see it.</p>
   </div>
-  <div class="screen land"><picture>
-    <source media="(max-width: 760px)" srcset="/media/feature/sportshub-live-phone.webp" width="1100" height="616" type="image/webp" />
-    <img src="/media/feature/sportshub-live.webp" alt="SportsHub Live: Aston Villa v Manchester City playing with live match stats, the score and a match timeline around the picture" width="2000" height="1120" loading="lazy" />
-  </picture></div>
+  <div class="views" data-views>
+    <div class="view-tabs" role="group" aria-label="Choose a view">
+      <button type="button" aria-current="true">Scores</button>
+      <button type="button">Stats</button>
+      <button type="button">Line-ups</button>
+      <button type="button">Replays</button>
+    </div>
+    <ul class="view-track" tabindex="0" aria-label="SportsHub Live views">
+      <li class="screen land"><picture>
+        <source media="(max-width: 760px)" srcset="/media/feature/live-scores-phone.webp" width="1000" height="561" type="image/webp" />
+        <img src="/media/feature/live-scores.webp" alt="SportsHub Live with the latest scores, a live ticker and a live league table around the game" width="1400" height="786" loading="lazy" />
+      </picture></li>
+      <li class="screen land"><picture>
+        <source media="(max-width: 760px)" srcset="/media/feature/live-stats-phone.webp" width="1000" height="561" type="image/webp" />
+        <img src="/media/feature/live-stats.webp" alt="SportsHub Live with match stats, the score and a match timeline beside the game" width="1400" height="786" loading="lazy" />
+      </picture></li>
+      <li class="screen land"><picture>
+        <source media="(max-width: 760px)" srcset="/media/feature/live-lineups-phone.webp" width="1000" height="561" type="image/webp" />
+        <img src="/media/feature/live-lineups.webp" alt="SportsHub Live with both line-ups shown on a pitch beside the game" width="1400" height="786" loading="lazy" />
+      </picture></li>
+      <li class="screen land"><picture>
+        <source media="(max-width: 760px)" srcset="/media/feature/live-replays-phone.webp" width="1000" height="561" type="image/webp" />
+        <img src="/media/feature/live-replays.webp" alt="SportsHub Live listing the latest goals to replay beside the game" width="1400" height="786" loading="lazy" />
+      </picture></li>
+    </ul>
+  </div>
 </section>
 
 <section id="features" class="gallery" aria-labelledby="feat-h">
@@ -342,6 +364,6 @@
   <video controls playsinline preload="none" poster="media/film-poster.jpg" width="1280" height="720"></video>
 </dialog>
 
-<script src="/js/home.js?v=6" defer></script>
+<script src="/js/home.js?v=7" defer></script>
 </body>
 </html>
