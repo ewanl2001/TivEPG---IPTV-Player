@@ -85,6 +85,7 @@
 .sports-row>b{font:700 24px/1.2 var(--disp);letter-spacing:-.02em;color:#fff}.sports-row small{display:block;margin-top:5px;font:400 15px/1.4 Inter,sans-serif;letter-spacing:0;color:var(--mut)}
 .chiprow{display:flex;flex-wrap:wrap;gap:8px;align-content:start}.chiprow span{padding:8px 14px;border-radius:999px;font-size:15px;background:rgba(255,255,255,.09);color:var(--body)}.chiprow .hot{background:#FB7A1A;color:#160A02;font-weight:600}
 .sports-note{margin-top:22px;font-size:15px;color:var(--mut2)}
+.chapter-act{margin-top:32px}
 .lightbox{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(5,7,11,.95);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}.lightbox.open{opacity:1;visibility:visible}
 .lightbox img{max-width:100%;max-height:calc(100dvh - 40px);border-radius:14px}
 .lightbox-close{position:absolute;top:16px;right:16px;width:48px;height:48px;display:grid;place-items:center;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;cursor:pointer}
