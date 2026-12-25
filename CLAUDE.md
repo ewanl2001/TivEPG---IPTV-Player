@@ -11,6 +11,7 @@ Clean URLs: link pages without `.html` (`/iphone-iptv-app`, not `/iphone-iptv-ap
 | Homepage | `index.html` (content only, ~400 lines) | `css/home.css` | `js/home.js` |
 | 9 guide pages (iPhone, iPad, Apple TV, TiviMate, M3U, Xtream, EPG, best players, how to watch) | `<name>.html` | `css/home.css` + `css/page.css` | `js/page.js` |
 | Sports Hub page | `sportshub.html` | `css/home.css` + `css/page.css` | `js/page.js` |
+| Sports Hub advert page (`/sportshub-live`) | `sportshub-live.html` (noindex, keep out of the sitemap and menus, no JSON-LD) | `css/home.css` + `css/page.css` | small inline script |
 | Privacy / Terms / Support | `privacy.html`, `terms.html`, `support.html` | `css/home.css` + `css/page.css` | `js/page.js` |
 | Page not found | `404.html` (noindex) | `css/home.css` + `css/page.css` | `js/page.js` |
 | TivEPG Remote | `help/index.html` | `help/remote-help.css` (GENERATED) | `js/page.js` (header only) + `help/remote-help.js` (GENERATED) |

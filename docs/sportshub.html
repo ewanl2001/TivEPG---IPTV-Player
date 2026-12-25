@@ -49,9 +49,49 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What do I need to use the Sports Hub?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "An iPhone, iPad or Apple TV, and your own Xtream Codes login or M3U playlist. TivEPG is a player, so channels are not included."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which sports does Replay work for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Football, cricket, NFL, NBA and NHL. Replay needs a channel with catch-up from your provider. If the one you're watching has none, TivEPG looks for another channel showing the match that does."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will live scores spoil the goal?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. TivEPG reads the match clock on your picture and holds each goal until it happens on your screen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I watch a whole match back?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, if it went out on a channel with catch-up. TivEPG finds it in your provider's archive and plays it from just before kick-off."
+        }
+      }
+    ]
+  }
+  </script>
   <link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-condensed-800.woff2" crossorigin />
   <link rel="stylesheet" href="/css/home.css?v=13" />
-  <link rel="stylesheet" href="/css/page.css?v=1" />
+  <link rel="stylesheet" href="/css/page.css?v=2" />
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -82,12 +122,18 @@
   <div class="wrap">
     <p class="name">Sports Hub</p>
     <h1 class="shout">The whole matchday.<br /><em>Beside the game.</em></h1>
-    <p class="say">Every fixture and score, the channel showing it, live stats and tables around the picture, and every goal one press from a replay. Built into the player you already watch on.</p>
+    <p class="say">Every fixture and score, the channel showing it, live stats and tables around the picture, and every goal one press from a replay. For iPhone, iPad and Apple TV.</p>
+    <p class="byo">Works with your own Xtream Codes or M3U playlist. Channels not included.</p>
     <div class="hero-act">
       <a class="appstore" href="https://apps.apple.com/app/tivepg-iptv-player-sports-hub/id6755161632">
           <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
           <span><small>Download on the</small><b>App Store</b></span>
         </a>
+      <div class="proof-line">
+        <span><span class="stars" aria-hidden="true">★★★★★</span><b>5.0</b> on the UK App Store</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>Download and start your 7-day trial now</span>
+      </div>
     </div>
   </div>
   <div class="screen tv"><img src="/media/feature/live-tv-scores-1400.webp" srcset="/media/feature/live-tv-scores-900.webp 900w, /media/feature/live-tv-scores-1400.webp 1400w" sizes="(max-width: 760px) 95vw, 1060px" alt="SportsHub Live on Apple TV: the match in the corner, the live group table on the right and the latest scores along the bottom" width="1400" height="788" fetchpriority="high" /></div>
@@ -207,8 +253,9 @@
             <li><b>No catch-up on your channel?</b> TivEPG finds another channel showing the match that has it, and plays the moment there.</li>
             <li><b>Lands on the moment.</b> In football it checks the clock on the rewound picture and corrects itself if it's off.</li>
             <li><b>Back to Live</b> takes you straight back to the channel and the live picture you left.</li>
-            <li>Works for <b>football, cricket, NFL, NBA and NHL</b>, in SportsHub Live and on the match page.</li>
+            <li>Works for <b>football, cricket, NFL, NBA and NHL</b>, in SportsHub Live and on the match page. Your provider needs to offer catch-up.</li>
           </ul>
+          <div class="chapter-act"><a class="appstore" href="https://apps.apple.com/app/tivepg-iptv-player-sports-hub/id6755161632"><svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
         </div>
         <div class="media">
           <figure class="d-tv"><img src="/media/feature/live-tv-replay-1400.webp" srcset="/media/feature/live-tv-replay-900.webp 900w, /media/feature/live-tv-replay-1400.webp 1400w" sizes="(max-width: 980px) 92vw, 600px" alt="Replay on Apple TV: the goal replayed from catch-up, with the live channel in the corner" width="1400" height="788" loading="lazy" /></figure>
@@ -235,6 +282,7 @@
             <li><b>Full Match.</b> If a game went out on a channel with catch-up, TivEPG finds it in your provider's archive and plays the whole match from just before kick-off. Stop halfway and it remembers where you were.</li>
             <li><b>Cycling</b> gets its own highlights, filed by race and stage.</li>
           </ul>
+          <div class="chapter-act"><a class="appstore" href="https://apps.apple.com/app/tivepg-iptv-player-sports-hub/id6755161632"><svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
         </div>
         <div class="media pair phones">
           <figure class="d-phone"><img src="/media/feature/highlights.webp" alt="Highlights on iPhone: latest clips and your teams" width="600" height="1032" loading="lazy" /></figure>
@@ -319,6 +367,14 @@
       <p class="sports-note">Replay needs a channel with catch-up from your provider.</p>
     </div>
   </section>
+
+<section id="faq" class="faq">
+  <h2 class="sec">Good to know.</h2>
+  <details><summary>What do I need to use the Sports Hub?<span aria-hidden="true">+</span></summary><p>An iPhone, iPad or Apple TV, and your own Xtream Codes login or M3U playlist. TivEPG is a player, so channels are not included.</p></details>
+  <details><summary>Which sports does Replay work for?<span aria-hidden="true">+</span></summary><p>Football, cricket, NFL, NBA and NHL. Replay needs a channel with catch-up from your provider. If the one you're watching has none, TivEPG looks for another channel showing the match that does.</p></details>
+  <details><summary>Will live scores spoil the goal?<span aria-hidden="true">+</span></summary><p>No. TivEPG reads the match clock on your picture and holds each goal until it happens on your screen.</p></details>
+  <details><summary>Can I watch a whole match back?<span aria-hidden="true">+</span></summary><p>Yes, if it went out on a channel with catch-up. TivEPG finds it in your provider's archive and plays it from just before kick-off.</p></details>
+</section>
 
 <section class="final orange">
   <img class="final-icon" src="/media/app-icon.webp" alt="" width="88" height="88" loading="lazy" />
