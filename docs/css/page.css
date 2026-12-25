@@ -111,3 +111,29 @@
 .media .d-tv{padding:5px;border-radius:13px}.media .d-tv img{border-radius:8px}.media .d-pad{padding:5px;border-radius:18px}.media .d-pad img{border-radius:13px}
 .tabs-grid{gap:12px;margin-top:48px}.tabcard{padding:20px}.sports-row{grid-template-columns:1fr;gap:14px}}
 @media (max-width:460px){.tabs-grid{grid-template-columns:1fr}}
+
+/* Sports Hub chapters: headline, one line, big screenshot, the rest folded away in .more */
+.show{text-align:center}.show .chapter-head{margin:0 auto}.show .chapter-head .say{margin-left:auto}
+.show .media{margin-top:56px;justify-content:center}
+.show .media.one{max-width:1080px;margin-left:auto;margin-right:auto}
+.show .media.two{grid-template-columns:1fr 1fr}
+.show .media.three{grid-template-columns:1fr 1fr}.show .media.three figure:first-child{grid-column:1/-1;max-width:1000px;margin:0 auto}
+.show .media.phones{grid-template-columns:repeat(2,min(330px,40vw));gap:36px;align-items:start}
+.show .chiprow{justify-content:center;max-width:820px;margin:44px auto 0}
+.show .chapter-act{display:flex;justify-content:center;margin-top:44px}
+.more{max-width:820px;margin:36px auto 0;text-align:left}
+.more summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;width:fit-content;min-height:46px;margin:0 auto;padding:0 22px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;font-size:16px;font-weight:600}.more summary::-webkit-details-marker{display:none}
+.more summary span{font-size:24px;font-weight:400;line-height:1;transition:transform .2s}.more[open] summary span{transform:rotate(45deg)}
+.orange .more summary{background:rgba(20,10,4,.14);color:#160A02}
+.more>div{padding-top:28px}.more h3{margin-top:28px;font:700 28px/1.15 var(--disp);letter-spacing:-.02em;color:#fff}.more h3 em{font-style:normal}.more>div>:first-child{margin-top:0}
+.more p:not(.sports-note){margin-top:14px;font-size:18px;line-height:1.55;color:var(--mut)}.orange .more p{color:#2B1505}.orange .facts{color:#2B1505}.blue .more p,.blue .more .facts{color:#D5E1FA}
+.more .tabs-grid{grid-template-columns:1fr 1fr;margin-top:32px}.more .sports{margin-top:28px}.more .chiprow{justify-content:flex-start;margin:0}
+@media (max-width:760px){
+.show .media{margin-top:32px}
+.show .media.phones,.show .media.three{display:flex;justify-content:flex-start;gap:14px;margin-left:-20px;margin-right:-20px;padding:3px 20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none}.show .media::-webkit-scrollbar{display:none}
+.show .media.phones figure{flex:none;width:70vw;max-width:300px;margin-top:0!important;scroll-snap-align:center}
+.show .media.three figure,.show .media.three figure:first-child{flex:none;width:86vw;margin:0;scroll-snap-align:center}
+.show .media.phones figure,.show .media.three figure{box-shadow:0 0 0 1.5px rgba(255,255,255,.22)}
+.show .media.two{grid-template-columns:1fr}.show .media.two figure:first-child,.show .media.tall figure{width:min(300px,76vw);margin:0 auto}
+.show .chapter-act{margin-top:32px}.more{margin-top:24px}}
+@media (max-width:460px){.more .tabs-grid{grid-template-columns:1fr}}

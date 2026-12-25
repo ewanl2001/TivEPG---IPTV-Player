@@ -91,7 +91,7 @@
   </script>
   <link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-condensed-800.woff2" crossorigin />
   <link rel="stylesheet" href="/css/home.css?v=13" />
-  <link rel="stylesheet" href="/css/page.css?v=2" />
+  <link rel="stylesheet" href="/css/page.css?v=3" />
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -122,7 +122,7 @@
   <div class="wrap">
     <p class="name">Sports Hub</p>
     <h1 class="shout">The whole matchday.<br /><em>Beside the game.</em></h1>
-    <p class="say">Every fixture and score, the channel showing it, live stats and tables around the picture, and every goal one press from a replay. For iPhone, iPad and Apple TV.</p>
+    <p class="say">Every fixture and score, the channel showing it, and every goal one press from a replay. For iPhone, iPad and Apple TV.</p>
     <p class="byo">Works with your own Xtream Codes or M3U playlist. Channels not included.</p>
     <div class="hero-act">
       <a class="appstore" href="https://apps.apple.com/app/tivepg-iptv-player-sports-hub/id6755161632">
@@ -152,78 +152,79 @@
     </ul>
   </nav>
 
-  <section class="chapter dark" id="hub">
+  <section class="chapter show dark" id="hub">
     <div class="wrap">
       <div class="chapter-head">
         <p class="name">The Hub</p>
         <h2 class="shout">Every fixture. Every score. <em>Live.</em></h2>
         <p class="say">One place for every competition you follow, from the Premier League to the Ashes to the Super Bowl.</p>
       </div>
-
-      <div class="feature">
+      <div class="media phones">
+        <figure class="d-phone"><img src="/media/feature/hub-phone.webp" alt="Sports Hub on iPhone: fixtures with live scores" width="780" height="1520" loading="lazy" /></figure>
+        <figure class="d-phone"><img src="/media/feature/upcoming-phone.webp" alt="Upcoming games across every sport with alerts" width="780" height="1517" loading="lazy" /></figure>
+      </div>
+      <details class="more"><summary>More about the Hub<span aria-hidden="true">+</span></summary>
         <div>
           <h3>Your sports, <em>your way.</em></h3>
           <p>Pick a sport, then a league, then a team. Favourite a whole league and every one of its clubs comes with it.</p>
           <ul class="facts">
-            <li><b>Fixtures, results, highlights and the table</b> for every league, one tap apart.</li>
-            <li><b>Favourites</b> gathers your teams' games from every competition into one list.</li>
-            <li><b>Upcoming</b> lines up every game you care about, with an alert before kick-off.</li>
-            <li><b>A live ticker</b> runs along the top with every game in play and today's whole card.</li>
+          <li><b>Fixtures, results, highlights and the table</b> for every league, one tap apart.</li>
+          <li><b>Favourites</b> gathers your teams' games from every competition into one list.</li>
+          <li><b>Upcoming</b> lines up every game you care about, with an alert before kick-off.</li>
+          <li><b>A live ticker</b> runs along the top with every game in play and today's whole card.</li>
           </ul>
         </div>
-        <div class="media pair phones">
-          <figure class="d-phone"><img src="/media/feature/hub-phone.webp" alt="Sports Hub on iPhone: fixtures with live scores" width="780" height="1520" loading="lazy" /></figure>
-          <figure class="d-phone"><img src="/media/feature/upcoming-phone.webp" alt="Upcoming games across every sport with alerts" width="780" height="1517" loading="lazy" /></figure>
-        </div>
-      </div>
+      </details>
     </div>
   </section>
 
-  <section class="chapter orange" id="channels">
+  <section class="chapter show orange" id="channels">
     <div class="wrap">
-      <div class="feature flip">
+      <div class="chapter-head">
+        <p class="name">Channel matching</p>
+        <h3 class="shout">Tap a game. <em>We find the channel.</em></h3>
+        <p class="say">Every channel in your playlist showing the game, official broadcasters first.</p>
+      </div>
+      <div class="media one tall">
+        <figure class="d-pad"><picture><source media="(max-width: 760px)" srcset="/media/feature/match-phone.webp" width="780" height="1587" /><img src="/media/feature/match-pad-1800.webp" srcset="/media/feature/match-pad-900.webp 900w, /media/feature/match-pad-1800.webp 1800w" sizes="(max-width: 760px) 86vw, 1080px" alt="Channel matching: official broadcasters for a game" width="1800" height="1175" loading="lazy" /></picture></figure>
+      </div>
+      <details class="more"><summary>More about channel matching<span aria-hidden="true">+</span></summary>
         <div>
-          <p class="name">Channel matching</p>
-          <h3 class="shout">Tap a game. <em>We find the channel.</em></h3>
           <p>TivEPG reads your whole playlist and TV guide and lists every channel showing the game, so you never hunt through hundreds of channels again.</p>
           <ul class="facts">
-            <li><b>Official broadcasters first</b>, then every other channel carrying it.</li>
-            <li><b>Confidence on every match</b>: Verified, Best Match or High, so you know which one to trust.</li>
-            <li><b>Sources grouped</b>: the same channel in HD, FHD and 4K becomes one row with its sources inside.</li>
-            <li><b>In the TV guide too</b>: your favourites' games are lit gold, and a sports programme in the guide opens its match details.</li>
+          <li><b>Official broadcasters first</b>, then every other channel carrying it.</li>
+          <li><b>Confidence on every match</b>: Verified, Best Match or High, so you know which one to trust.</li>
+          <li><b>Sources grouped</b>: the same channel in HD, FHD and 4K becomes one row with its sources inside.</li>
+          <li><b>In the TV guide too</b>: your favourites' games are lit gold, and a sports programme in the guide opens its match details.</li>
           </ul>
         </div>
-        <div class="media">
-          <figure class="d-pad"><img src="/media/feature/match-pad-1800.webp" srcset="/media/feature/match-pad-900.webp 900w, /media/feature/match-pad-1800.webp 1800w" sizes="(max-width: 980px) 92vw, 600px" alt="Channel matching on iPad: official broadcasters for a game" width="1800" height="1175" loading="lazy" /></figure>
-        </div>
-      </div>
+      </details>
     </div>
   </section>
 
-  <section class="chapter center blue" id="live">
+  <section class="chapter show blue" id="live">
     <div class="wrap">
       <div class="chapter-head">
         <p class="name">SportsHub Live</p>
         <h2 class="shout">Watch the game. <em>Follow every score.</em></h2>
-        <p class="say">Open it on any channel, at any time. The picture slides into the corner and a live data feed wraps around it, the way a broadcaster's graphics do. Close it and you're back to full screen.</p>
+        <p class="say">Your game stays on while live scores, stats and tables wrap around it.</p>
       </div>
-
-      <div class="feature">
+      <div class="media three">
+        <figure class="d-pad"><img src="/media/feature/live-pad-scores-1400.webp" srcset="/media/feature/live-pad-scores-900.webp 900w, /media/feature/live-pad-scores-1400.webp 1400w" sizes="(max-width: 760px) 86vw, 1080px" alt="SportsHub Live on iPad: live table and latest scores beside the game" width="1400" height="786" loading="lazy" /></figure>
+        <figure class="d-pad"><img src="/media/feature/live-pad-stats-1400.webp" srcset="/media/feature/live-pad-stats-900.webp 900w, /media/feature/live-pad-stats-1400.webp 1400w" sizes="(max-width: 760px) 86vw, 1080px" alt="SportsHub Live on iPad: match stats and a timeline beside the game" width="1400" height="786" loading="lazy" /></figure>
+        <figure class="d-pad"><img src="/media/feature/live-pad-lineups-1400.webp" srcset="/media/feature/live-pad-lineups-900.webp 900w, /media/feature/live-pad-lineups-1400.webp 1400w" sizes="(max-width: 760px) 86vw, 1080px" alt="SportsHub Live on iPad: line-ups beside the game" width="1400" height="786" loading="lazy" /></figure>
+      </div>
+      <details class="more"><summary>More about SportsHub Live<span aria-hidden="true">+</span></summary>
         <div>
+          <p>Open it on any channel, at any time. The picture slides into the corner and a live data feed wraps around it, the way a broadcaster's graphics do. Close it and you're back to full screen.</p>
           <h3>Goals, <em>as they go in.</em></h3>
           <p>A scrolling ticker carries every game in play. When someone scores, the goal flashes up and lands on the latest-scores board.</p>
           <ul class="facts">
-            <li><b>No spoilers.</b> IPTV runs up to a couple of minutes behind. TivEPG reads the match clock on your picture and holds each goal until it happens on your screen.</li>
-            <li><b>Jump to any game.</b> Pick a match off the Today board and TivEPG switches to a channel showing it.</li>
-            <li><b>Not just on match channels.</b> Watching the news? Open SportsHub Live and the tables, today's scores and your teams are all there.</li>
+          <li><b>No spoilers.</b> IPTV runs up to a couple of minutes behind. TivEPG reads the match clock on your picture and holds each goal until it happens on your screen.</li>
+          <li><b>Jump to any game.</b> Pick a match off the Today board and TivEPG switches to a channel showing it.</li>
+          <li><b>Not just on match channels.</b> Watching the news? Open SportsHub Live and the tables, today's scores and your teams are all there.</li>
           </ul>
-        </div>
-        <div class="media">
-          <figure class="d-tv"><img src="/media/feature/live-tv-goals-1400.webp" srcset="/media/feature/live-tv-goals-900.webp 900w, /media/feature/live-tv-goals-1400.webp 1400w" sizes="(max-width: 980px) 92vw, 600px" alt="SportsHub Live on Apple TV: the latest goals listed beside the game, with the live score and the ticker along the bottom" width="1400" height="788" loading="lazy" /></figure>
-        </div>
-      </div>
-
-      <div class="tabs-grid">
+          <div class="tabs-grid">
         <div class="tabcard"><span class="tag">Your match</span><b>Stats</b><span>Possession, shots, the lot, updating live. Leaderboard for golf, Order of Play for tennis, Timing for F1.</span></div>
         <div class="tabcard"><span class="tag">Your match</span><b>Lineups</b><span>Both team sheets laid out on the pitch, plus the bench.</span></div>
         <div class="tabcard"><span class="tag">Your match</span><b>Events &amp; Plays</b><span>Every goal, card and sub, or every scoring play in the NFL, NBA and NHL.</span></div>
@@ -233,118 +234,126 @@
         <div class="tabcard"><span class="tag">Everything else</span><b>Results</b><span>The scores you missed while you were watching.</span></div>
         <div class="tabcard"><span class="tag">Everything else</span><b>My Teams</b><span>Your clubs' latest and next games, wherever they're playing.</span></div>
       </div>
-
-      <div class="media pair wide">
-        <figure class="d-pad"><img src="/media/feature/live-pad-scores-1400.webp" srcset="/media/feature/live-pad-scores-900.webp 900w, /media/feature/live-pad-scores-1400.webp 1400w" sizes="(max-width: 980px) 92vw, 600px" alt="SportsHub Live on iPad: live table and latest scores beside the game" width="1400" height="786" loading="lazy" /></figure>
-        <figure class="d-pad"><img src="/media/feature/live-pad-lineups-1400.webp" srcset="/media/feature/live-pad-lineups-900.webp 900w, /media/feature/live-pad-lineups-1400.webp 1400w" sizes="(max-width: 980px) 92vw, 600px" alt="SportsHub Live on iPad: line-ups beside the game" width="1400" height="786" loading="lazy" /></figure>
-      </div>
+        </div>
+      </details>
     </div>
   </section>
 
-  <section class="chapter dark" id="replay">
+  <section class="chapter show dark" id="replay">
     <div class="wrap">
-      <div class="feature">
+      <div class="chapter-head">
+        <p class="name">Replay</p>
+        <h3 class="shout">Missed the goal? <em>Press it.</em></h3>
+        <p class="say">Pick the goal, watch it again, then go straight back to live. Needs catch-up from your provider.</p>
+      </div>
+      <div class="media two">
+        <figure class="d-tv"><picture><source media="(max-width: 760px)" srcset="/media/feature/replays-list.webp" width="499" height="900" /><img src="/media/feature/live-tv-goals-1400.webp" srcset="/media/feature/live-tv-goals-900.webp 900w, /media/feature/live-tv-goals-1400.webp 1400w" sizes="(max-width: 760px) 86vw, 1080px" alt="The Replays list in SportsHub Live, with each goal ready to play" width="1400" height="788" loading="lazy" /></picture></figure>
+        <figure class="d-tv"><img src="/media/feature/live-tv-replay-1400.webp" srcset="/media/feature/live-tv-replay-900.webp 900w, /media/feature/live-tv-replay-1400.webp 1400w" sizes="(max-width: 760px) 86vw, 1080px" alt="Replay on Apple TV: the goal replayed from catch-up, with the live channel in the corner" width="1400" height="788" loading="lazy" /></figure>
+      </div>
+      <div class="chapter-act"><a class="appstore" href="https://apps.apple.com/app/tivepg-iptv-player-sports-hub/id6755161632"><svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
+      <details class="more"><summary>More about Replay<span aria-hidden="true">+</span></summary>
         <div>
-          <p class="name">Replay</p>
-          <h3 class="shout">Missed the goal? <em>Press it.</em></h3>
           <p>Every key moment is listed as it happens. Press one and TivEPG rewinds your channel's catch-up to just before it, so you see it the way it was broadcast.</p>
           <ul class="facts">
-            <li><b>Goals, cards, VAR calls, the foul behind a penalty, kick-offs</b>, each with its team's crest and colour.</li>
-            <li><b>No catch-up on your channel?</b> TivEPG finds another channel showing the match that has it, and plays the moment there.</li>
-            <li><b>Lands on the moment.</b> In football it checks the clock on the rewound picture and corrects itself if it's off.</li>
-            <li><b>Back to Live</b> takes you straight back to the channel and the live picture you left.</li>
-            <li>Works for <b>football, cricket, NFL, NBA and NHL</b>, in SportsHub Live and on the match page. Your provider needs to offer catch-up.</li>
+          <li><b>Goals, cards, VAR calls, the foul behind a penalty, kick-offs</b>, each with its team's crest and colour.</li>
+          <li><b>No catch-up on your channel?</b> TivEPG finds another channel showing the match that has it, and plays the moment there.</li>
+          <li><b>Lands on the moment.</b> In football it checks the clock on the rewound picture and corrects itself if it's off.</li>
+          <li><b>Back to Live</b> takes you straight back to the channel and the live picture you left.</li>
+          <li>Works for <b>football, cricket, NFL, NBA and NHL</b>, in SportsHub Live and on the match page. Your provider needs to offer catch-up.</li>
           </ul>
-          <div class="chapter-act"><a class="appstore" href="https://apps.apple.com/app/tivepg-iptv-player-sports-hub/id6755161632"><svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
         </div>
-        <div class="media">
-          <figure class="d-tv"><img src="/media/feature/live-tv-replay-1400.webp" srcset="/media/feature/live-tv-replay-900.webp 900w, /media/feature/live-tv-replay-1400.webp 1400w" sizes="(max-width: 980px) 92vw, 600px" alt="Replay on Apple TV: the goal replayed from catch-up, with the live channel in the corner" width="1400" height="788" loading="lazy" /></figure>
-          <div class="media pair">
-            <figure class="d-tv"><img src="/screens/tv/replay-ready.webp" alt="The Replays tab in SportsHub Live getting a goal ready to play" width="2000" height="1125" loading="lazy" /></figure>
-            <figure class="d-tv"><img src="/screens/sports/replay-back.webp" alt="A replay playing, with Select or Menu to go back to live" width="2000" height="1125" loading="lazy" /></figure>
-          </div>
-        </div>
-      </div>
+      </details>
     </div>
   </section>
 
-  <section class="chapter orange" id="highlights">
+  <section class="chapter show orange" id="highlights">
     <div class="wrap">
-      <div class="feature flip">
+      <div class="chapter-head">
+        <p class="name">Highlights</p>
+        <h3 class="shout">Missed the game? <em>Watch it back.</em></h3>
+        <p class="say">Two weeks of highlights, with the scores hidden until you've watched.</p>
+      </div>
+      <div class="media phones">
+        <figure class="d-phone"><img src="/media/feature/highlights.webp" alt="Highlights on iPhone: latest clips and your teams" width="600" height="1032" loading="lazy" /></figure>
+        <figure class="d-phone"><img src="/media/feature/full-match.webp" alt="Highlights on iPhone: a finished game with its full match listed on every channel that has it on catch-up" width="640" height="904" loading="lazy" /></figure>
+      </div>
+      <div class="chapter-act"><a class="appstore" href="https://apps.apple.com/app/tivepg-iptv-player-sports-hub/id6755161632"><svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
+      <details class="more"><summary>More about Highlights<span aria-hidden="true">+</span></summary>
         <div>
-          <p class="name">Highlights</p>
-          <h3 class="shout">Missed the game? <em>Watch it back.</em></h3>
           <p>Every finished game from the last two weeks that has highlights, sorted the way you follow sport.</p>
           <ul class="facts">
-            <li><b>Latest</b>, then <b>Your Teams</b>, then a row for every competition you follow.</li>
-            <li><b>Every source</b>: official clips, extended highlights and alternatives, side by side.</li>
-            <li><b>Spoiler-free mode</b> keeps scores hidden until you've watched the game.</li>
-            <li><b>Full Match.</b> If a game went out on a channel with catch-up, TivEPG finds it in your provider's archive and plays the whole match from just before kick-off. Stop halfway and it remembers where you were.</li>
-            <li><b>Cycling</b> gets its own highlights, filed by race and stage.</li>
+          <li><b>Latest</b>, then <b>Your Teams</b>, then a row for every competition you follow.</li>
+          <li><b>Every source</b>: official clips, extended highlights and alternatives, side by side.</li>
+          <li><b>Spoiler-free mode</b> keeps scores hidden until you've watched the game.</li>
+          <li><b>Full Match.</b> If a game went out on a channel with catch-up, TivEPG finds it in your provider's archive and plays the whole match from just before kick-off. Stop halfway and it remembers where you were.</li>
+          <li><b>Cycling</b> gets its own highlights, filed by race and stage.</li>
           </ul>
-          <div class="chapter-act"><a class="appstore" href="https://apps.apple.com/app/tivepg-iptv-player-sports-hub/id6755161632"><svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
         </div>
-        <div class="media pair phones">
-          <figure class="d-phone"><img src="/media/feature/highlights.webp" alt="Highlights on iPhone: latest clips and your teams" width="600" height="1032" loading="lazy" /></figure>
-          <figure class="d-phone"><img src="/media/feature/full-match.webp" alt="Highlights on iPhone: a finished game with its full match listed on every channel that has it on catch-up" width="640" height="904" loading="lazy" /></figure>
-        </div>
-      </div>
+      </details>
     </div>
   </section>
 
-  <section class="chapter dark" id="match-centre">
+  <section class="chapter show dark" id="match-centre">
     <div class="wrap">
-      <div class="feature">
+      <div class="chapter-head">
+        <p class="name">Match Centre</p>
+        <h3 class="shout">Team news, <em>the moment it lands.</em></h3>
+        <p class="say">Line-ups, stats and form for every game, all on one page.</p>
+      </div>
+      <div class="media phones">
+        <figure class="d-phone"><img src="/media/feature/lineups-phone.webp" alt="Match Centre on iPhone: line-ups on the pitch" width="780" height="1587" loading="lazy" /></figure>
+        <figure class="d-phone"><img src="/media/feature/match-summary-phone.webp" alt="Match Centre on iPhone: the previous leg, the aggregate, head-to-head and each team's form" width="780" height="1138" loading="lazy" /></figure>
+      </div>
+      <details class="more"><summary>More about Match Centre<span aria-hidden="true">+</span></summary>
         <div>
-          <p class="name">Match Centre</p>
-          <h3 class="shout">Team news, <em>the moment it lands.</em></h3>
           <p>Every game has its own page, with the channels to watch it at the top and everything about it underneath.</p>
           <ul class="facts">
-            <li><b>Summary, Stats, Lineups, Table, H2H &amp; Form and Scores</b>, plus Replay once it's under way.</li>
-            <li><b>Built for each sport</b>: cricket scorecards and match situation, golf leaderboards and tee times, tennis draws, F1 timing and the circuit, NFL RedZone.</li>
-            <li><b>Cup ties</b> show the aggregate, the first leg and who goes through. Play-offs show the series state.</li>
-            <li><b>Player of the match</b>, recent form and head-to-head when the data has it.</li>
+          <li><b>Summary, Stats, Lineups, Table, H2H &amp; Form and Scores</b>, plus Replay once it's under way.</li>
+          <li><b>Built for each sport</b>: cricket scorecards and match situation, golf leaderboards and tee times, tennis draws, F1 timing and the circuit, NFL RedZone.</li>
+          <li><b>Cup ties</b> show the aggregate, the first leg and who goes through. Play-offs show the series state.</li>
+          <li><b>Player of the match</b>, recent form and head-to-head when the data has it.</li>
           </ul>
         </div>
-        <div class="media pair phones">
-          <figure class="d-phone"><img src="/media/feature/lineups-phone.webp" alt="Match Centre on iPhone: line-ups on the pitch" width="780" height="1587" loading="lazy" /></figure>
-          <figure class="d-phone"><img src="/media/feature/match-phone.webp" alt="Match Centre on iPhone: channels showing the game" width="780" height="1587" loading="lazy" /></figure>
-        </div>
-      </div>
+      </details>
     </div>
   </section>
 
-  <section class="chapter orange" id="tables">
+  <section class="chapter show orange" id="tables">
     <div class="wrap">
-      <div class="feature flip">
+      <div class="chapter-head">
+        <p class="name">Live tables &amp; team pages</p>
+        <h3 class="shout">The table moves <em>as the goals go in.</em></h3>
+        <p class="say">See where everyone would finish if it ended now.</p>
+      </div>
+      <div class="media one tall">
+        <figure class="d-tv"><picture><source media="(max-width: 760px)" srcset="/media/feature/live-table-phone.webp" width="780" height="1138" /><img src="/media/feature/hub-split-tv-1800.webp" srcset="/media/feature/hub-split-tv-900.webp 900w, /media/feature/hub-split-tv-1800.webp 1800w" sizes="(max-width: 760px) 86vw, 1080px" alt="Fixtures beside the live league table" width="1800" height="1012" loading="lazy" /></picture></figure>
+      </div>
+      <details class="more"><summary>More about tables and teams<span aria-hidden="true">+</span></summary>
         <div>
-          <p class="name">Live tables &amp; team pages</p>
-          <h3 class="shout">The table moves <em>as the goals go in.</em></h3>
           <p>League tables are worked out from the live scores, so you see where everyone would finish if it ended now, not where they stood this morning.</p>
           <ul class="facts">
-            <li><b>Live positions</b> across every league with games in play.</li>
-            <li><b>Knockout brackets</b> for cups and play-offs, with series and aggregate scores.</li>
-            <li><b>Team pages</b>: the next match, the last five results as form tiles, league position, the next five fixtures and every result across competitions.</li>
-            <li><b>Open a team</b> from any table row, or tap a crest on a match page.</li>
+          <li><b>Live positions</b> across every league with games in play.</li>
+          <li><b>Knockout brackets</b> for cups and play-offs, with series and aggregate scores.</li>
+          <li><b>Team pages</b>: the next match, the last five results as form tiles, league position, the next five fixtures and every result across competitions.</li>
+          <li><b>Open a team</b> from any table row, or tap a crest on a match page.</li>
           </ul>
         </div>
-        <div class="media pair phones">
-          <figure class="d-phone"><img src="/media/feature/match-summary-phone.webp" alt="Match Centre on iPhone: the previous leg, the aggregate, head-to-head and each team's form" width="780" height="1138" loading="lazy" /></figure>
-          <figure class="d-phone"><img src="/media/feature/live-table-phone.webp" alt="A live group table on iPhone, with each team's current score beside it" width="780" height="1138" loading="lazy" /></figure>
-        </div>
-      </div>
+      </details>
     </div>
   </section>
 
-  <section class="chapter dark" id="sports">
+  <section class="chapter show dark" id="sports">
     <div class="wrap">
       <div class="chapter-head">
         <p class="name">Sports</p>
         <h2 class="shout">From kick-off <em>to the 18th green.</em></h2>
-        <p class="say">Every sport gets fixtures, results and the channels showing it. These get live data you can open while you watch.</p>
+        <p class="say">Fixtures, results and the channels showing it, for every sport here.</p>
       </div>
-
-      <div class="sports">
+      <div class="chiprow"><span>Football</span><span>NFL</span><span>NBA</span><span>NHL</span><span>MLB</span><span>Formula 1</span><span>Cricket</span><span>Tennis</span><span>Golf</span><span>Basketball</span><span>Rugby</span><span>AFL</span><span>Darts</span><span>Snooker</span><span>Cycling</span><span>MotoGP</span><span>UFC</span><span>Boxing</span><span>Volleyball</span><span>Field hockey</span></div>
+      <details class="more"><summary>What you get for each sport<span aria-hidden="true">+</span></summary>
+        <div>
+          <p>Every sport gets fixtures, results and the channels showing it. These get live data you can open while you watch.</p>
+          <div class="sports">
         <div class="sports-row"><b>Football<small>Premier League to the World Cup</small></b>
           <div class="chiprow"><span class="hot">Live stats</span><span class="hot">Replay</span><span>Line-ups &amp; formations</span><span>Match timeline</span><span>Live tables</span><span>Form &amp; H2H</span><span>Brackets &amp; aggregates</span><span>Highlights</span></div></div>
         <div class="sports-row"><b>Cricket<small>Tests, ODIs, T20s, franchise leagues</small></b>
@@ -364,7 +373,9 @@
         <div class="sports-row"><b>And more</b>
           <div class="chiprow"><span>Rugby</span><span>AFL</span><span>Darts</span><span>Snooker</span><span>Cycling</span><span>MotoGP</span><span>UFC</span><span>Boxing</span><span>Volleyball</span><span>Field hockey</span></div></div>
       </div>
-      <p class="sports-note">Replay needs a channel with catch-up from your provider.</p>
+          <p class="sports-note">Replay needs a channel with catch-up from your provider.</p>
+        </div>
+      </details>
     </div>
   </section>
 
