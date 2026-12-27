@@ -10,6 +10,7 @@ Clean URLs: link pages without `.html` (`/iphone-iptv-app`, not `/iphone-iptv-ap
 |---|---|---|---|
 | Homepage | `index.html` (content only, ~400 lines) | `css/home.css` | `js/home.js` |
 | 9 guide pages (iPhone, iPad, Apple TV, TiviMate, M3U, Xtream, EPG, best players, how to watch) | `<name>.html` | `site.css` + `css/guide.css` | none |
+| Recorder setup (the app names this address) | `recorder.html` | `site.css` + `css/guide.css` + its own `<style>` | inline |
 | Sports Hub page | `sportshub.html` | `site.css` + its own `<style>` | inline |
 | Privacy / Terms / Support | `privacy.html`, `terms.html`, `support.html` | `site.css` + small inline style | none |
 | TivEPG Remote | `help/index.html` | `help/remote-help.css` (GENERATED) | `help/remote-help.js` (GENERATED) |
