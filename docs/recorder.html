@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Record live TV with TivEPG Recorder | TivEPG</title>
+  <meta name="description" content="Record live TV with TivEPG, even when the app is closed. Set up the free TivEPG Recorder on a small rented server, your Mac or a Windows PC." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://tivepg.com/recorder" />
+  <meta name="theme-color" content="#FF8A24" />
+  <meta name="apple-itunes-app" content="app-id=6755161632" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="TivEPG" />
+  <meta property="og:url" content="https://tivepg.com/recorder" />
+  <meta property="og:title" content="Record live TV with TivEPG Recorder | TivEPG" />
+  <meta property="og:description" content="Record live TV with TivEPG, even when the app is closed. Set up the free TivEPG Recorder on a small rented server, your Mac or a Windows PC." />
+  <meta property="og:image" content="https://tivepg.com/og-image.jpg?v=2" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="favicon.png?v=2" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1RVT0SKV1F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1RVT0SKV1F');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "TivEPG",
+      "item": "https://tivepg.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "TivEPG Recorder",
+      "item": "https://tivepg.com/recorder"
+    }
+  ]
+}
+  </script>
+
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-condensed-800.woff2" crossorigin />
+  <link rel="stylesheet" href="/css/home.css?v=13" />
+  <link rel="stylesheet" href="/css/page.css?v=3" />
+  <style>
+    .cmd{position:relative;max-width:820px;margin-top:14px;border-radius:16px;background:linear-gradient(#171C21,#10151A);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+    .cmd pre{margin:0;padding:18px 100px 18px 18px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;color:#fff}
+    .cmd button{position:absolute;top:10px;right:10px;min-height:36px;padding:0 16px;border:0;border-radius:999px;background:#fff;color:#0A0E15;font:600 14px/1 Inter,sans-serif;cursor:pointer}
+    .note{max-width:820px;margin-top:28px;padding:24px 28px;border-radius:26px;background:linear-gradient(#171C21,#10151A);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+    .note p{margin-top:10px}.note p:first-child{margin-top:0}.note.pick{box-shadow:inset 0 0 0 1.5px rgba(251,122,26,.6)}
+    .steps>li>b:first-child{display:block;font-size:20px}
+    .prose h2{scroll-margin-top:0}.prose .more{margin-left:0}.prose .more summary{margin-left:0}
+    .qa details ul:not([class]){margin:0;padding-bottom:24px}.qa .cmd{margin:0 0 14px}
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="navwrap" data-nav>
+  <header class="nav wrap">
+    <a class="brand" href="/" aria-label="TivEPG home">
+      <img src="/media/logo-mark.webp" alt="" width="32" height="32" />
+      <span>Tiv<span class="epg">EPG</span></span>
+    </a>
+    <nav id="menu" aria-label="Main">
+      <a href="/sportshub">Sports Hub</a>
+      <a href="/#guide">TV Guide</a>
+      <a href="/apple-tv-iptv-app">Apple TV</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/help/">TivEPG Remote</a>
+    </nav>
+    <a class="pill-solid" href="https://apps.apple.com/app/tivepg-iptv-player-sports-hub/id6755161632">Get the app</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 8h18"/><path d="M3 16h18"/></svg>
+    </button>
+  </header>
+</div>
+
+<main id="main">
+
+<section class="stagey orange hero sub slim">
+  <div class="wrap">
+    <p class="name">TivEPG Recorder</p>
+    <h1 class="shout">Record live TV, <em>even with the app closed.</em></h1>
+    <p class="say">Your iPhone can't record while TivEPG is closed, so a small free program does it for you. Set it up once, then just press Record.</p>
+    <div class="hero-act">
+      <a class="ghost" href="#cloud">Rented server</a>
+      <a class="ghost" href="#mac">Mac</a>
+      <a class="ghost" href="#windows">Windows PC</a>
+    </div>
+  </div>
+</section>
+
+<article class="prose">
+    <h2>Where should it run?</h2>
+    <p>It needs somewhere that is always switched on. Pick one:</p>
+    <div class="table"><table>
+      <tr><th></th><th>Rented server</th><th>Your Mac</th><th>Windows PC</th></tr>
+      <tr><td>Setup</td><td>Easy, in the app</td><td>Easy</td><td>Longer</td></tr>
+      <tr><td>Cost</td><td>From about $3 a month</td><td>Free</td><td>Free</td></tr>
+      <tr><td>Watch</td><td>Anywhere</td><td>At home</td><td>At home</td></tr>
+    </table></div>
+    <p>Either way you need a TivEPG subscription, and a spare connection on your playlist. Each recording uses one connection while it runs.</p>
+
+    <h2 id="cloud">Use a rented server</h2>
+    <p>This is called a <b>VPS</b>. It's a small computer that a hosting company keeps switched on for you.</p>
+    <ol class="steps">
+      <li><b>Rent a VPS</b>Use any hosting company, or our pick below. Choose these:
+        <ul>
+          <li><b>Ubuntu 24.04 or newer</b> as the system.</li>
+          <li><b>100 GB of storage or more.</b> That holds about 30 hours of HD.</li>
+          <li><b>A password</b> to sign in with, not an SSH key.</li>
+        </ul>
+      </li>
+      <li><b>Find its address and password</b>The company emails them to you or shows them on its website. The address is four numbers, like <b>203.0.113.5</b>. The password is the server's own, often called the root password. It isn't your website login.</li>
+      <li><b>Enter them in TivEPG</b>On your iPhone or iPad, open <b>Settings → Recorder</b> and find <b>A Cloud Server</b>. Turn on <b>I understand</b>, enter the address and password, and tap <b>Set Up</b>.</li>
+      <li><b>Wait a few minutes</b>TivEPG installs everything and connects. Your Apple TV and other devices on the same Apple account connect by themselves.</li>
+    </ol>
+    <div class="note pick">
+      <p><b>Our pick: InterServer Storage VPS</b></p>
+      <p>Cheap, with lots of room: <b>1 TB for $3 a month</b>, enough for about 300 hours of HD. It's the one we use ourselves. The servers are in the US.</p>
+      <p><a href="https://www.interserver.net/vps/storage.html" target="_blank" rel="noopener">See it on InterServer's website</a></p>
+      <p class="fine">Price checked December 2026. We aren't paid to recommend it. Read <a href="https://www.interserver.net/terms-of-service.html" target="_blank" rel="noopener">their rules</a> first: they don't allow unlicensed films, music or TV.</p>
+    </div>
+    <div class="note"><p><b>Good to know before you pay.</b> The server isn't part of TivEPG, and we aren't responsible for it or what it costs. Your TV provider may block servers. Hosting companies have their own rules on what you can store, so read them first. Rent for one month to begin with.</p></div>
+    <p><b>To stop paying,</b> cancel the server on the company's website. Disconnecting it in TivEPG doesn't cancel it.</p>
+
+    <h2 id="mac">Use your Mac</h2>
+    <p>Free, and good if you have a Mac that stays switched on and plugged in. You watch recordings at home, on the same network.</p>
+    <ol class="steps">
+      <li><b>Download it</b><a href="https://github.com/TivEPG/recorder/releases/latest/download/TivEPG-Recorder.pkg">TivEPG Recorder for Mac</a>. It works on any Mac with macOS 11 or newer.</li>
+      <li><b>Open it and click Continue</b>Enter the Mac's password when it asks. There's nothing to choose.</li>
+      <li><b>Enter the code in TivEPG</b>Your browser opens a page with a 6-digit code. In TivEPG, open <b>Settings → Recorder</b> and enter it.</li>
+    </ol>
+    <p>That's it. It runs in the background, starts by itself, and stops the Mac going to sleep while it's plugged in. A MacBook still sleeps when you close its lid. Recordings are kept in your <b>Movies</b> folder.</p>
+
+    <h2 id="windows">Use a Windows PC</h2>
+    <p>Free too, but it takes longer to set up: allow half an hour. You need Windows 10 or 11, and a PC that stays switched on. If that sounds like a lot, a rented server is much easier.</p>
+    <details class="more">
+      <summary>Show the Windows steps <span aria-hidden="true">+</span></summary>
+      <div>
+      <h3>1. Install Docker Desktop</h3>
+      <p>Docker is the free app that runs the recorder. Get it from <a href="https://www.docker.com/products/docker-desktop/" target="_blank" rel="noopener">docker.com</a> and choose <b>Download for Windows</b>. Most PCs need the one marked <b>AMD64</b>.</p>
+      <p>Open the download, keep the options it suggests, and restart the PC if it asks. Then open <b>Docker Desktop</b> from the Start menu. You can skip signing in. Wait until it says it's running.</p>
+      <h3>2. Start the recorder</h3>
+      <p>Click <b>Start</b>, type <b>PowerShell</b> and open it. Copy this, right-click in the PowerShell window to paste it, and press Enter:</p>
+      <div class="cmd"><pre>docker run -d --name tivepg-recorder --restart unless-stopped -p 8460:8460 -v tivepg-recorder:/data ghcr.io/tivepg/recorder</pre><button type="button">Copy</button></div>
+      <p>It downloads for a minute or two. If Windows asks about network access, choose <b>Allow</b>.</p>
+      <h3>3. Enter the code in TivEPG</h3>
+      <p>Open <a href="http://localhost:8460" target="_blank" rel="noopener">localhost:8460</a> in the PC's browser. It shows a 6-digit code. In TivEPG, open <b>Settings → Recorder</b> and enter it.</p>
+      <h3>4. Keep the PC awake</h3>
+      <p>In Windows <b>Settings → System → Power</b>, set sleep to <b>Never</b> when plugged in. In Docker Desktop's settings, turn on <b>Start Docker Desktop when you sign in</b>.</p>
+      <p>After the PC restarts, sign in to Windows so the recorder starts again.</p>
+      <h3>If it says docker isn't recognised</h3>
+      <p>Close PowerShell, check that Docker Desktop is open and running, then open PowerShell and try again.</p>
+      </div>
+    </details>
+    <p>Have a Linux computer or a NAS that runs Docker? Use the same command as step 2 above.</p>
+
+    <h2>Record something</h2>
+    <p>Open a programme in the Guide and choose <b>Record</b>, or <b>Record Series</b> for every episode. You can then close TivEPG. Everything is in the <b>Recordings</b> tab, and you can start watching before it has finished.</p>
+
+    <h2>Questions</h2>
+    <div class="qa">
+      <details><summary><h3>Will any VPS work?</h3><span aria-hidden="true">+</span></summary>
+    <p>Most will, if they run Ubuntu and let you sign in with a password. Ordinary website hosting and Windows servers won't work. If TivEPG can't set yours up, it tells you why.</p>
+      </details>
+      <details><summary><h3>Am I allowed to record?</h3><span aria-hidden="true">+</span></summary>
+    <p>That depends on where you live and what you record. Only record what you have the right to, for your own use, and don't share recordings. TivEPG doesn't include any channels.</p>
+      </details>
+      <details><summary><h3>Is my server password safe?</h3><span aria-hidden="true">+</span></summary>
+    <p>TivEPG uses it once to sign in to your server, over an encrypted connection. It isn't saved or sent to us.</p>
+      </details>
+      <details><summary><h3>Can TivEPG see what I record?</h3><span aria-hidden="true">+</span></summary>
+    <p>No. Messages between the app and your recorder are encrypted, and the video goes straight from your recorder to you. Your channel links, which can include your playlist login, are kept on the recorder.</p>
+      </details>
+      <details><summary><h3>It connected, but recordings won't play</h3><span aria-hidden="true">+</span></summary>
+    <p>On a rented server, open the firewall page on the company's website and allow port <b>8460</b>. At home, check that you're on the same Wi-Fi as the recorder, and that TivEPG has <b>Local Network</b> turned on in your iPhone or iPad's privacy settings.</p>
+      </details>
+      <details><summary><h3>How do I update it?</h3><span aria-hidden="true">+</span></summary>
+    <p>Your recordings are kept. On your own computer, wait until nothing is recording.</p>
+    <ul>
+      <li><b>Rented server:</b> open <b>Settings → Recorder</b> in TivEPG and tap <b>Update or Repair Server</b>.</li>
+      <li><b>Mac:</b> download the recorder again and open it.</li>
+      <li><b>Windows:</b> run these two in PowerShell, then the command from step 2 again.</li>
+    </ul>
+    <div class="cmd"><pre>docker pull ghcr.io/tivepg/recorder</pre><button type="button">Copy</button></div>
+    <div class="cmd"><pre>docker rm -f tivepg-recorder</pre><button type="button">Copy</button></div>
+      </details>
+      <details><summary><h3>How do I remove it?</h3><span aria-hidden="true">+</span></summary>
+    <ul>
+      <li><b>Rented server:</b> cancel it on the company's website. That deletes its recordings too.</li>
+      <li><b>Mac:</b> download and open <a href="https://github.com/TivEPG/recorder/releases/latest/download/Remove-TivEPG-Recorder.pkg">the remover</a>. Your recordings stay in <b>Movies → TivEPG Recorder</b> until you delete that folder.</li>
+      <li><b>Windows:</b> in Docker Desktop, delete <b>tivepg-recorder</b> under Containers, then under Volumes. That deletes its recordings too.</li>
+    </ul>
+      </details>
+    </div>
+    <p><a href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Get help on Discord</a> or <a href="https://github.com/tivepg/recorder" target="_blank" rel="noopener">see the recorder's code</a>.</p>
+  <div class="guides">
+    <p>More guides</p>
+    <nav aria-label="More guides">
+<a href="/iphone-iptv-app">iPhone</a>
+<a href="/ipad-iptv-app">iPad</a>
+<a href="/apple-tv-iptv-app">Apple TV</a>
+<a href="/iptv-player-with-epg">EPG guide</a>
+<a href="/m3u-player-for-iphone">M3U player</a>
+<a href="/xtream-codes-player-ios">Xtream Codes</a>
+<a href="/tivimate-alternative">TiviMate alternative</a>
+<a href="/how-to-watch-iptv-on-iphone">Set-up guide</a>
+<a href="/best-iptv-player-for-iphone">Best IPTV players</a>
+</nav>
+  </div>
+</article>
+<div class="page-end"></div>
+
+<section class="final orange">
+  <img class="final-icon" src="/media/app-icon.webp" alt="" width="88" height="88" loading="lazy" />
+  <p class="shout">Never miss it again.</p>
+  <div class="final-act">
+    <a class="appstore" href="https://apps.apple.com/app/tivepg-iptv-player-sports-hub/id6755161632">
+          <svg aria-hidden="true" width="22" height="26" viewBox="0 0 384 470" fill="currentColor"><path d="M318 249c-1-55 45-82 47-83-26-37-65-42-79-43-34-3-66 20-83 20s-43-20-71-19c-37 1-71 21-90 54-38 66-10 164 28 218 18 26 40 56 68 55 27-1 38-18 71-18s42 18 71 17c29 0 48-27 66-53 21-30 29-59 30-61-1 0-57-22-58-87zM263 88c15-18 25-43 22-68-21 1-47 14-62 32-14 16-26 42-23 66 24 2 48-12 63-30z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+    <a class="ghost" href="https://discord.gg/CvKnmsVUdM" target="_blank" rel="noopener">Join the Discord</a>
+  </div>
+  <p class="fine">TivEPG is a player only. No channels, streams or subscriptions are included. Record only what you have the right to record.</p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <div class="brand"><img src="/media/logo-mark.webp" alt="" width="26" height="26" /><span>Tiv<span class="epg">EPG</span></span></div>
+      <p>TivEPG is a player and doesn't include channels. Add your own Xtream Codes login or M3U playlist.</p>
+    </div>
+    <nav aria-label="Guides">
+      <b>Guides</b>
+      <a href="/iphone-iptv-app">IPTV app for iPhone</a>
+      <a href="/ipad-iptv-app">IPTV app for iPad</a>
+      <a href="/apple-tv-iptv-app">TiviMate alternative for Apple TV</a>
+      <a href="/tivimate-alternative">TiviMate alternative for iOS</a>
+      <a href="/how-to-watch-iptv-on-iphone">How to watch IPTV on iPhone</a>
+      <a href="/best-iptv-player-for-iphone">Best IPTV players</a>
+      <a href="/iptv-player-with-epg">IPTV player with EPG</a>
+      <a href="/m3u-player-for-iphone">M3U player for iPhone</a>
+      <a href="/xtream-codes-player-ios">Xtream Codes player</a>
+    </nav>
+    <nav aria-label="TivEPG">
+      <b>TivEPG</b>
+      <a href="/sportshub">Sports Hub</a>
+      <a href="/help/">TivEPG Remote</a>
+      <a href="/support">Support</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/js/page.js?v=1" defer></script>
+<script>
+  document.querySelectorAll('.cmd button').forEach((b) => b.addEventListener('click', async () => {
+    const pre = b.previousElementSibling;
+    try { await navigator.clipboard.writeText(pre.textContent); b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy'; }, 2000); }
+    catch { getSelection().selectAllChildren(pre); }
+  }));
+</script>
+</body>
+</html>
