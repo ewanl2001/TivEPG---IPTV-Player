@@ -53,6 +53,42 @@
     }, { passive: true });
   });
 
+  // TivEPG Player: the same pan twice, once held to 50 pictures a second and once at every refresh of this screen
+  const motion = document.querySelector('[data-motion]');
+  if (motion) {
+    const lanes = [...motion.querySelectorAll('canvas')].map(c => ({ c, g: c.getContext('2d'), fps: +c.dataset.fps || 0 }));
+    const world = 960, speed = 620;
+    const men = [[90, .3, 7], [250, .7, 10], [430, .35, 4], [600, .74, 9], [790, .42, 11]];
+    const size = () => lanes.forEach(l => {
+      const d = Math.min(devicePixelRatio || 1, 2);
+      l.w = l.c.clientWidth; l.h = l.c.clientHeight;
+      l.c.width = l.w * d; l.c.height = l.h * d; l.g.setTransform(d, 0, 0, d, 0, 0);
+    });
+    const draw = (l, ms) => {
+      const { g, w, h } = l, r = h * .15;
+      const t = l.fps ? Math.floor(ms * l.fps / 1000) / l.fps : ms / 1000;
+      g.fillStyle = '#1F7A3C'; g.fillRect(0, 0, w, h);
+      g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `700 ${r * 1.1}px "Inter Tight",sans-serif`;
+      for (let x = -((t * speed) % world); x < w + r; x += world) {
+        g.fillStyle = '#25894A'; for (let i = 0; i < 4; i++) g.fillRect(x + i * 240, 0, 120, h);
+        g.fillStyle = 'rgba(255,255,255,.85)'; g.fillRect(x + 340, 0, 4, h);
+        men.forEach(([mx, my, n], i) => {
+          g.fillStyle = i % 2 ? '#fff' : '#E0243D'; g.beginPath(); g.arc(x + mx, h * my, r, 0, 7); g.fill();
+          g.fillStyle = i % 2 ? '#140A04' : '#fff'; g.fillText(n, x + mx, h * my + r * .06);
+        });
+      }
+    };
+    let raf = 0;
+    const loop = ms => { lanes.forEach(l => draw(l, ms)); raf = requestAnimationFrame(loop); };
+    const still = () => { size(); lanes.forEach(l => draw(l, 0)); };
+    still();
+    addEventListener('resize', still);
+    if (!reduce) new IntersectionObserver(es => {
+      cancelAnimationFrame(raf);
+      if (es[es.length - 1].isIntersecting) raf = requestAnimationFrame(loop);
+    }).observe(motion);
+  }
+
   // Feature gallery arrows
   const rail = document.querySelector('[data-rail]');
   const arrows = [...document.querySelectorAll('[data-gal]')];

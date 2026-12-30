@@ -116,7 +116,7 @@
   }
   </script>
   <script>if(matchMedia("(max-width:760px)").matches)document.documentElement.dataset.device="iphone"</script>
-  <link rel="stylesheet" href="/css/home.css?v=13" />
+  <link rel="stylesheet" href="/css/home.css?v=14" />
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -250,6 +250,44 @@
       <li class="screen land"><img src="/media/feature/live-phone-today-1400.webp" srcset="/media/feature/live-phone-today-900.webp 900w, /media/feature/live-phone-today-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 1140px" alt="SportsHub Live on iPhone with today&rsquo;s fixtures beside the game" width="1400" height="696" loading="lazy" /></li>
       <li class="screen land"><img src="/media/feature/live-phone-cricket-1400.webp" srcset="/media/feature/live-phone-cricket-900.webp 900w, /media/feature/live-phone-cricket-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 1140px" alt="SportsHub Live on iPhone with a full cricket scorecard" width="1400" height="696" loading="lazy" /></li>
     </ul>
+  </div>
+</section>
+
+<section id="player" class="stagey orange">
+  <div class="wrap">
+    <p class="name">The TivEPG Player</p>
+    <h2 class="shout">50fps channels. <br /><em>Butter smooth.</em></h2>
+    <p class="say">Most European channels run at 50 pictures a second. iPhone and iPad screens run at 60 or more, so fast sport can stutter. Our own player redraws the movement to fit your screen, live, as you watch.</p>
+    <!-- Remove this line when the player is in the App Store (iOS 1.21, tvOS 1.20) -->
+    <p class="soon">Beta · Coming in the next update</p>
+    <div class="motion" data-motion role="img" aria-label="The same moving pitch twice. A 50fps channel stutters on a 60Hz screen, and with Motion Smoothing it glides.">
+      <div aria-hidden="true"><p>50fps channel, 60Hz screen</p><canvas data-fps="50"></canvas></div>
+      <div aria-hidden="true"><p>With Motion Smoothing</p><canvas></canvas></div>
+    </div>
+    <p class="motion-note">An illustration, drawn live in your browser. Watch the shirt numbers.</p>
+    <ul class="powers">
+      <li>
+        <div><h3>Pick your commentary</h3><p>Watch the UHD picture with the commentary from another channel, lined up for you. Or turn the commentators off and keep the crowd.</p></div>
+        <div class="pv pv-mix" aria-hidden="true"><p><span>Picture</span><b>UHD channel</b></p><p class="on"><span>Commentary</span><b>Your pick</b></p></div>
+      </li>
+      <li>
+        <div><h3>AI subtitles</h3><p>No subtitles on the channel? TivEPG listens to the speech and writes them as you watch, on your device.</p></div>
+        <div class="pv pv-subs" aria-hidden="true"><p><span>He&rsquo;s gone past two,</span><br /><span>and he&rsquo;s found the top corner!</span></p></div>
+      </li>
+      <li>
+        <div><h3>AI upscaling</h3><p>Makes HD channels look sharper on a bigger screen, while they play.</p></div>
+        <div class="pv pv-up" aria-hidden="true"><svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid slice"><path fill="#FF8427" d="M0 120V100H20V80H40V60H80V40H160V120Z"/><path fill="#FF8427" d="M160 120V34C215 34 270 48 320 100V120Z"/><path stroke="#fff" stroke-width="2" d="M160 0V120"/></svg></div>
+      </li>
+      <li>
+        <div><h3>Clear Voices</h3><p>Lifts speech above the crowd and the music, so you catch every word. Low, Medium or High.</p></div>
+        <div class="pv pv-voice" aria-hidden="true"><i style="height:18%"></i><i style="height:30%"></i><i style="height:24%"></i><i class=v style="height:70%"></i><i class=v style="height:96%"></i><i class=v style="height:78%"></i><i class=v style="height:100%"></i><i class=v style="height:62%"></i><i class=v style="height:88%"></i><i class=v style="height:44%"></i><i style="height:22%"></i><i style="height:30%"></i><i style="height:16%"></i><i style="height:26%"></i><i class=v style="height:58%"></i><i class=v style="height:92%"></i><i class=v style="height:74%"></i><i class=v style="height:98%"></i><i class=v style="height:66%"></i><i style="height:34%"></i><i style="height:20%"></i><i style="height:28%"></i></div>
+      </li>
+      <li class="wide">
+        <div><h3>Dolby Atmos and surround sound</h3><p>The crowd behind you, the commentary in front. Dolby Atmos goes to your TV, soundbar or headphones untouched, and 5.1 and 7.1 play in full surround.</p></div>
+        <div class="pv" aria-hidden="true"><svg viewBox="0 0 320 136"><path fill="none" stroke="#5A504A" stroke-width="2" d="M98 122A62 62 0 0 1 222 122"/><circle cx="102" cy="101" r="6" fill="#FF8427"/><circle cx="124" cy="71" r="6" fill="#FF8427"/><circle cx="160" cy="60" r="6" fill="#FF8427"/><circle cx="196" cy="71" r="6" fill="#FF8427"/><circle cx="218" cy="101" r="6" fill="#FF8427"/><path fill="none" stroke="#5A504A" stroke-width="2" d="M56 122A104 104 0 0 1 264 122"/><circle cx="58" cy="100" r="6" fill="#FF8427"/><circle cx="78" cy="58" r="6" fill="#FF8427"/><circle cx="114" cy="29" r="6" fill="#FF8427"/><circle cx="160" cy="18" r="6" fill="#FF8427"/><circle cx="206" cy="29" r="6" fill="#FF8427"/><circle cx="242" cy="58" r="6" fill="#FF8427"/><circle cx="262" cy="100" r="6" fill="#FF8427"/><circle cx="160" cy="116" r="13" fill="#fff"/></svg></div>
+      </li>
+    </ul>
+    <p class="motion-note">AI subtitles need iOS 26 or tvOS 26 and a supported device and language. AI upscaling depends on your device. Commentary from another channel uses a second connection. Dolby Atmos and surround need a channel or film that has them, and a TV, soundbar or headphones that support them.</p>
   </div>
 </section>
 
@@ -399,6 +437,6 @@
   <video controls playsinline preload="none" poster="media/film-poster.jpg" width="1280" height="720"></video>
 </dialog>
 
-<script src="/js/home.js?v=9" defer></script>
+<script src="/js/home.js?v=10" defer></script>
 </body>
 </html>
